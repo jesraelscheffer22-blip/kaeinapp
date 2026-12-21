@@ -1,7 +1,7 @@
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path'), { spawn } = require('child_process');
 const dir = __dirname;
-const tl = JSON.parse(fs.readFileSync(path.join(dir, 'timeline.json')));
+const tl = JSON.parse(fs.readFileSync(path.join(dir, process.env.TLFILE || 'timeline.json')));
 (async () => {
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });

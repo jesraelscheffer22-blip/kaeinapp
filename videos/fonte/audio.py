@@ -1,7 +1,7 @@
 import json, wave, sys, os
 import numpy as np
 D = os.path.dirname(os.path.abspath(__file__))
-TL = json.load(open(os.path.join(D, 'timeline.json')))
+TL = json.load(open(os.path.join(D, os.environ.get('TLFILE', 'timeline.json'))))
 SR = 44100
 SY = TL.get('sync')
 A = SY['anchors'] if SY else [[0, 0], [TL['duration'], TL['duration']]]
@@ -100,6 +100,9 @@ SFX = dict(whoosh=whoosh, boom=boom, impact=impact, slam=slam, tick=tick, glitch
 t = np.arange(N) / SR
 def note(m): return 440 * 2 ** ((m - 69) / 12)
 chords = [[57, 60, 64], [53, 57, 60], [50, 53, 57], [52, 56, 59]]  # Am F Dm E
+MU = TL.get('music')
+ARP = MU['arp'] if MU else [5, 44.5]
+PUL = MU['pulse'] if MU else [45, 57.8]
 mus = np.zeros(N)
 beat = 60 / 84
 for k in range(int(DUR / (beat * 4)) + 1):
@@ -115,27 +118,33 @@ for k in range(int(DUR / (beat * 4)) + 1):
     # pluck arpeggio (lighter section)
     for s in range(8):
         ts = st + s * beat / 2
-        if M(5) < ts < M(44.5):
+        if M(ARP[0]) < ts < M(ARP[1]):
             mm = ch[[0, 1, 2, 1, 0, 2, 1, 2][s]] + 12
             pt = np.arange(int(.5 * SR)) / SR
             p = np.sin(2 * np.pi * note(mm) * pt) * np.exp(-pt * 7) * .07
             ii = int(ts * SR); jj = min(N, ii + len(p)); mus[ii:jj] += p[:jj - ii]
 # low pulse in dark section
-for ts in np.arange(M(45), M(57.8), beat):
+for ts in np.arange(M(PUL[0]), M(PUL[1]), beat):
     pt = np.arange(int(.4 * SR)) / SR; p = np.sin(2 * np.pi * 45 * pt) * np.exp(-pt * 9) * .35
     ii = int(ts * SR); mus[ii:ii + len(p)] += p[:max(0, min(len(p), N - ii))]
 gain = np.ones(N)
 def ramp(a, b, v0, v1):
     i, j = int(M(a) * SR), int(M(b) * SR); gain[i:j] = np.linspace(v0, v1, j - i)
 gain[:] = .9
-ramp(0, 3.6, .5, .9)
-ramp(57.6, 57.8, .9, 0); gain[int(M(57.8) * SR):int(M(58.3) * SR)] = 0; ramp(58.3, 59.5, 0, .7)
-ramp(69.6, 70.0, .7, 0); gain[int(M(70) * SR):int(M(71) * SR)] = 0; ramp(71, 72, 0, .6)
+if MU:
+    ramp(0, MU['intro'], .5, .9)
+    for a_, b_ in MU['silence']:
+        ramp(a_ - .3, a_, .9, 0); gain[int(M(a_) * SR):int(M(b_) * SR)] = 0; ramp(b_, b_ + 1, 0, .6)
+else:
+    ramp(0, 3.6, .5, .9)
+    ramp(57.6, 57.8, .9, 0); gain[int(M(57.8) * SR):int(M(58.3) * SR)] = 0; ramp(58.3, 59.5, 0, .7)
+    ramp(69.6, 70.0, .7, 0); gain[int(M(70) * SR):int(M(71) * SR)] = 0; ramp(71, 72, 0, .6)
 mus *= gain
 L += mus; R += mus
 # rain ambience
-ra = band(noise(M(57.8) - M(45)), 2000, 9000) * .05
-add(ra * np.minimum(1, np.arange(len(ra)) / SR / .5), M(45.0))
+if not MU:
+  ra = band(noise(M(57.8) - M(45)), 2000, 9000) * .05
+  add(ra * np.minimum(1, np.arange(len(ra)) / SR / .5), M(45.0))
 
 for name, ts in TL['sfx']:
     if name in SFX:
@@ -156,6 +165,6 @@ if vp and SY:
 L = np.tanh(L * 1.1); R = np.tanh(R * 1.1)
 mx = max(np.abs(L).max(), np.abs(R).max()); L /= mx / .9; R /= mx / .9
 st = (np.stack([L, R], 1) * 32767).astype(np.int16)
-with wave.open(os.path.join(D, 'audio.wav'), 'w') as w:
+with wave.open(os.environ.get('AUDIO_OUT', os.path.join(D, 'audio.wav')), 'w') as w:
     w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(st.tobytes())
 print('ok', N / SR)

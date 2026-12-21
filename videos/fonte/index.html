@@ -348,12 +348,13 @@ window.draw=function(t,T){if(T===undefined)T=t;
   const vg=X.createRadialGradient(540,960,500,540,960,1250);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(0,0,0,.5)');X.fillStyle=vg;X.fillRect(0,0,W,H);
   if(fx.flash){X.fillStyle=`rgba(${fx.flashCol||'235,240,255'},${fx.flash})`;X.fillRect(0,0,W,H);}
   // impact red flash at hook
-  if(t>3.6&&t<3.9){X.fillStyle=`rgba(255,40,70,${.5*(1-prog(t,3.6,3.9))})`;X.fillRect(0,0,W,H);}
-  if(t>33.3&&t<33.6){X.fillStyle=`rgba(255,255,255,${.8*(1-prog(t,33.3,33.6))})`;X.fillRect(0,0,W,H);}
+  const CH1=!TL.chapter||TL.chapter===1;
+  if(CH1&&t>3.6&&t<3.9){X.fillStyle=`rgba(255,40,70,${.5*(1-prog(t,3.6,3.9))})`;X.fillRect(0,0,W,H);}
+  if(CH1&&t>33.3&&t<33.6){X.fillStyle=`rgba(255,255,255,${.8*(1-prog(t,33.3,33.6))})`;X.fillRect(0,0,W,H);}
   if(fx.black){X.fillStyle=`rgba(0,0,0,${fx.black})`;X.fillRect(0,0,W,H);}
   // grain
   X.globalAlpha=.05;for(let k=0;k<160;k++){X.fillStyle=k%2?'#fff':'#000';X.fillRect(rnd(k+t*97)*W,rnd(k*3+t*31)*H,3,3);}X.globalAlpha=1;
-  if(t<71)drawCaps(X,T);
+  if(t<(TL.capEnd||71))drawCaps(X,T);
 };
-window.init=async function(tl){TL=tl;buildCaps();await document.fonts.load('700 80px Fredoka');await document.fonts.load('700 80px Caveat');return true;};
+window.init=async function(tl){TL=tl;if(tl.script){await new Promise((ok,er)=>{const e=document.createElement('script');e.src=tl.script;e.onload=ok;e.onerror=er;document.body.appendChild(e);});}buildCaps();await document.fonts.load('700 80px Fredoka');await document.fonts.load('700 80px Caveat');return true;};
 </script></body></html>
