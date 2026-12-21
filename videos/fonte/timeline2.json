@@ -1,46 +1,913 @@
 {
-  "chapter": 2,
-  "script": "cap2.js",
-  "fps": 30,
-  "duration": 78,
-  "capEnd": 74.4,
-  "music": {"arp": [12.0, 47.0], "pulse": [47.0, 69.5], "silence": [[73.6, 74.4]], "intro": 3.0},
-  "captions": [
-    {"t": 0.3, "e": 3.0, "text": "Com sete pontos... você perde *tudo."},
-    {"t": 3.3, "e": 6.0, "text": "Em uma semana, eu perdi a minha *casa..."},
-    {"t": 6.2, "e": 7.9, "text": "a minha *escola..."},
-    {"t": 8.2, "e": 9.9, "text": "e os meus *amigos."},
-    {"t": 12.2, "e": 15.4, "text": "A gente teve que *descer o morro."},
-    {"t": 15.7, "e": 18.4, "text": "Minha mãe dizia que estava tudo bem."},
-    {"t": 18.6, "e": 21.1, "text": "Mas eu ouvia ela *chorar de noite."},
-    {"t": 21.5, "e": 26.0, "text": "Na Zona Baixa, ninguém olha nos seus olhos. Todo mundo olha pro seu *número."},
-    {"t": 26.3, "e": 28.6, "text": "Até que alguém olhou *pra *mim."},
-    {"t": 28.9, "e": 30.7, "text": "O nome dela era *Lia."},
-    {"t": 31.0, "e": 34.6, "text": "E em cima da cabeça dela... não tinha *número *nenhum."},
-    {"t": 34.9, "e": 37.6, "text": "Ela disse: *Ele *também *apagou *o *meu."},
-    {"t": 37.9, "e": 41.0, "text": "Ela tinha visto o encapuzado. *Três *vezes."},
-    {"t": 41.3, "e": 44.6, "text": "E toda vez, ele voltava pro *mesmo *lugar."},
-    {"t": 44.9, "e": 46.8, "text": "*Lá *pra *cima."},
-    {"t": 47.1, "e": 50.0, "text": "Naquela noite, a gente *subiu."},
-    {"t": 50.3, "e": 53.2, "text": "O portão do Bairro Mil estava *aberto."},
-    {"t": 53.5, "e": 57.6, "text": "E dentro da maior casa... tinha uma sala cheia de *telas."},
-    {"t": 57.9, "e": 61.0, "text": "Em cada tela, uma pessoa. E um número *caindo."},
-    {"t": 61.3, "e": 63.4, "text": "Até que a Lia apontou pra *última *tela."},
-    {"t": 63.7, "e": 65.2, "text": "Era *eu."},
-    {"t": 65.5, "e": 69.2, "text": "E embaixo do meu nome, estava escrito: *ESCOLHIDO."},
-    {"t": 69.6, "e": 73.6, "text": "Aí uma voz atrás da gente disse: *Finalmente... *você *chegou."}
+ "chapter": 2,
+ "script": "cap2.js",
+ "fps": 30,
+ "duration": 78,
+ "capEnd": 74.4,
+ "music": {
+  "arp": [
+   12.0,
+   47.0
   ],
-  "sfx": [
-    ["boom", 0.0], ["drone", 0.3], ["glitch", 1.6], ["impact", 1.62], ["glitch", 2.0], ["impact", 2.02], ["glitch", 2.4], ["impact", 2.42],
-    ["whoosh", 2.95], ["slam", 4.6], ["whoosh", 5.95], ["buzz", 6.6], ["slam", 6.9],
-    ["whoosh", 7.95], ["whoosh", 8.6], ["whoosh", 9.9], ["slam", 10.15],
-    ["whoosh", 12.0], ["drone", 15.6], ["heart", 19.0], ["heart", 20.0],
-    ["whoosh", 21.2], ["drone", 22.0], ["heart", 24.2], ["heart", 25.0], ["riser", 24.6], ["impact", 26.2],
-    ["freeze", 28.8], ["glitch", 31.8], ["glitch", 33.2], ["impact", 33.6],
-    ["whoosh", 34.7], ["pop", 35.2], ["whoosh", 37.7], ["pop", 40.0], ["pop", 40.4], ["pop", 40.8],
-    ["whoosh", 41.1], ["tick", 41.8], ["tick", 42.6], ["tick", 43.4], ["whoosh", 44.7], ["shimmer", 45.6],
-    ["whoosh", 46.9], ["slam", 48.4], ["thunder", 50.2], ["slam", 51.0], ["drone", 53.4], ["riser", 56.2],
-    ["glitch", 58.6], ["glitch", 59.8], ["glitch", 60.6], ["whoosh", 61.1], ["whoosh", 63.4], ["impact", 63.7],
-    ["glitch", 65.6], ["boom", 67.6], ["heart", 69.6], ["heart", 70.5], ["heart", 71.4], ["riser", 71.6], ["impact", 73.0], ["boom", 74.4], ["slam", 75.0]
+  "pulse": [
+   47.0,
+   69.5
+  ],
+  "silence": [
+   [
+    73.6,
+    74.4
+   ]
+  ],
+  "intro": 3.0
+ },
+ "captions": [
+  {
+   "t": 0.3,
+   "e": 3.0,
+   "text": "Com sete pontos... você perde *tudo."
+  },
+  {
+   "t": 3.3,
+   "e": 6.0,
+   "text": "Em uma semana, eu perdi a minha *casa..."
+  },
+  {
+   "t": 6.2,
+   "e": 7.9,
+   "text": "a minha *escola..."
+  },
+  {
+   "t": 8.2,
+   "e": 9.9,
+   "text": "e os meus *amigos."
+  },
+  {
+   "t": 12.2,
+   "e": 15.4,
+   "text": "A gente teve que *descer o morro."
+  },
+  {
+   "t": 15.7,
+   "e": 18.4,
+   "text": "Minha mãe dizia que estava tudo bem."
+  },
+  {
+   "t": 18.6,
+   "e": 21.1,
+   "text": "Mas eu ouvia ela *chorar de noite."
+  },
+  {
+   "t": 21.5,
+   "e": 26.0,
+   "text": "Na Zona Baixa, ninguém olha nos seus olhos. Todo mundo olha pro seu *número."
+  },
+  {
+   "t": 26.3,
+   "e": 28.6,
+   "text": "Até que alguém olhou *pra *mim."
+  },
+  {
+   "t": 28.9,
+   "e": 30.7,
+   "text": "O nome dela era *Lia."
+  },
+  {
+   "t": 31.0,
+   "e": 34.6,
+   "text": "E em cima da cabeça dela... não tinha *número *nenhum."
+  },
+  {
+   "t": 34.9,
+   "e": 37.6,
+   "text": "Ela disse: *Ele *também *apagou *o *meu."
+  },
+  {
+   "t": 37.9,
+   "e": 41.0,
+   "text": "Ela tinha visto o encapuzado. *Três *vezes."
+  },
+  {
+   "t": 41.3,
+   "e": 44.6,
+   "text": "E toda vez, ele voltava pro *mesmo *lugar."
+  },
+  {
+   "t": 44.9,
+   "e": 46.8,
+   "text": "*Lá *pra *cima."
+  },
+  {
+   "t": 47.1,
+   "e": 50.0,
+   "text": "Naquela noite, a gente *subiu."
+  },
+  {
+   "t": 50.3,
+   "e": 53.2,
+   "text": "O portão do Bairro Mil estava *aberto."
+  },
+  {
+   "t": 53.5,
+   "e": 57.6,
+   "text": "E dentro da maior casa... tinha uma sala cheia de *telas."
+  },
+  {
+   "t": 57.9,
+   "e": 61.0,
+   "text": "Em cada tela, uma pessoa. E um número *caindo."
+  },
+  {
+   "t": 61.3,
+   "e": 63.4,
+   "text": "Até que a Lia apontou pra *última *tela."
+  },
+  {
+   "t": 63.7,
+   "e": 65.2,
+   "text": "Era *eu."
+  },
+  {
+   "t": 65.5,
+   "e": 69.2,
+   "text": "E embaixo do meu nome, estava escrito: *ESCOLHIDO."
+  },
+  {
+   "t": 69.6,
+   "e": 73.6,
+   "text": "Aí uma voz atrás da gente disse: *Finalmente... *você *chegou."
+  }
+ ],
+ "sfx": [
+  [
+   "boom",
+   0.0
+  ],
+  [
+   "drone",
+   0.3
+  ],
+  [
+   "glitch",
+   1.6
+  ],
+  [
+   "impact",
+   1.62
+  ],
+  [
+   "glitch",
+   2.0
+  ],
+  [
+   "impact",
+   2.02
+  ],
+  [
+   "glitch",
+   2.4
+  ],
+  [
+   "impact",
+   2.42
+  ],
+  [
+   "whoosh",
+   2.95
+  ],
+  [
+   "slam",
+   4.6
+  ],
+  [
+   "whoosh",
+   5.95
+  ],
+  [
+   "buzz",
+   6.6
+  ],
+  [
+   "slam",
+   6.9
+  ],
+  [
+   "whoosh",
+   7.95
+  ],
+  [
+   "whoosh",
+   8.6
+  ],
+  [
+   "whoosh",
+   9.9
+  ],
+  [
+   "slam",
+   10.15
+  ],
+  [
+   "whoosh",
+   12.0
+  ],
+  [
+   "drone",
+   15.6
+  ],
+  [
+   "heart",
+   19.0
+  ],
+  [
+   "heart",
+   20.0
+  ],
+  [
+   "whoosh",
+   21.2
+  ],
+  [
+   "drone",
+   22.0
+  ],
+  [
+   "heart",
+   24.2
+  ],
+  [
+   "heart",
+   25.0
+  ],
+  [
+   "riser",
+   24.6
+  ],
+  [
+   "impact",
+   26.2
+  ],
+  [
+   "freeze",
+   28.8
+  ],
+  [
+   "glitch",
+   31.8
+  ],
+  [
+   "glitch",
+   33.2
+  ],
+  [
+   "impact",
+   33.6
+  ],
+  [
+   "whoosh",
+   34.7
+  ],
+  [
+   "pop",
+   35.2
+  ],
+  [
+   "whoosh",
+   37.7
+  ],
+  [
+   "pop",
+   40.0
+  ],
+  [
+   "pop",
+   40.4
+  ],
+  [
+   "pop",
+   40.8
+  ],
+  [
+   "whoosh",
+   41.1
+  ],
+  [
+   "tick",
+   41.8
+  ],
+  [
+   "tick",
+   42.6
+  ],
+  [
+   "tick",
+   43.4
+  ],
+  [
+   "whoosh",
+   44.7
+  ],
+  [
+   "shimmer",
+   45.6
+  ],
+  [
+   "whoosh",
+   46.9
+  ],
+  [
+   "slam",
+   48.4
+  ],
+  [
+   "thunder",
+   50.2
+  ],
+  [
+   "slam",
+   51.0
+  ],
+  [
+   "drone",
+   53.4
+  ],
+  [
+   "riser",
+   56.2
+  ],
+  [
+   "glitch",
+   58.6
+  ],
+  [
+   "glitch",
+   59.8
+  ],
+  [
+   "glitch",
+   60.6
+  ],
+  [
+   "whoosh",
+   61.1
+  ],
+  [
+   "whoosh",
+   63.4
+  ],
+  [
+   "impact",
+   63.7
+  ],
+  [
+   "glitch",
+   65.6
+  ],
+  [
+   "boom",
+   67.6
+  ],
+  [
+   "heart",
+   69.6
+  ],
+  [
+   "heart",
+   70.5
+  ],
+  [
+   "heart",
+   71.4
+  ],
+  [
+   "riser",
+   71.6
+  ],
+  [
+   "impact",
+   73.0
+  ],
+  [
+   "boom",
+   74.4
+  ],
+  [
+   "slam",
+   75.0
   ]
+ ],
+ "sync": {
+  "anchors": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.3,
+    0.3
+   ],
+   [
+    3.0,
+    3.65
+   ],
+   [
+    3.3,
+    3.9499999999999997
+   ],
+   [
+    6.0,
+    6.25
+   ],
+   [
+    6.2,
+    6.5
+   ],
+   [
+    7.9,
+    7.605
+   ],
+   [
+    8.2,
+    7.904999999999999
+   ],
+   [
+    9.9,
+    9.01
+   ],
+   [
+    12.2,
+    11.309999999999999
+   ],
+   [
+    15.4,
+    13.39
+   ],
+   [
+    15.7,
+    13.69
+   ],
+   [
+    18.4,
+    15.444999999999999
+   ],
+   [
+    18.6,
+    15.694999999999999
+   ],
+   [
+    21.1,
+    17.384999999999998
+   ],
+   [
+    21.5,
+    17.784999999999997
+   ],
+   [
+    26.0,
+    22.074999999999996
+   ],
+   [
+    26.3,
+    22.374999999999996
+   ],
+   [
+    28.6,
+    23.869999999999997
+   ],
+   [
+    28.9,
+    24.169999999999995
+   ],
+   [
+    30.7,
+    25.339999999999996
+   ],
+   [
+    31.0,
+    25.639999999999997
+   ],
+   [
+    34.6,
+    28.49
+   ],
+   [
+    34.9,
+    28.789999999999996
+   ],
+   [
+    37.6,
+    31.019999999999996
+   ],
+   [
+    37.9,
+    31.319999999999993
+   ],
+   [
+    41.0,
+    33.8
+   ],
+   [
+    41.3,
+    34.099999999999994
+   ],
+   [
+    44.6,
+    36.49999999999999
+   ],
+   [
+    44.9,
+    36.79999999999999
+   ],
+   [
+    46.8,
+    38.03499999999999
+   ],
+   [
+    47.1,
+    38.334999999999994
+   ],
+   [
+    50.0,
+    40.21999999999999
+   ],
+   [
+    50.3,
+    40.51999999999999
+   ],
+   [
+    53.2,
+    42.404999999999994
+   ],
+   [
+    53.5,
+    42.70499999999999
+   ],
+   [
+    57.6,
+    45.99499999999999
+   ],
+   [
+    57.9,
+    46.29499999999999
+   ],
+   [
+    61.0,
+    49.274999999999984
+   ],
+   [
+    61.3,
+    49.57499999999998
+   ],
+   [
+    63.4,
+    51.55499999999998
+   ],
+   [
+    63.7,
+    51.85499999999998
+   ],
+   [
+    65.2,
+    52.829999999999984
+   ],
+   [
+    65.5,
+    53.12999999999998
+   ],
+   [
+    69.2,
+    56.16999999999998
+   ],
+   [
+    69.6,
+    56.56999999999997
+   ],
+   [
+    73.6,
+    60.879999999999974
+   ],
+   [
+    78,
+    65.27999999999997
+   ]
+  ],
+  "duration": 65.28,
+  "voice": [
+   [
+    0.0,
+    3.35,
+    0.3
+   ],
+   [
+    4.01,
+    6.31,
+    3.9499999999999997
+   ],
+   [
+    6.69,
+    7.49,
+    6.5
+   ],
+   [
+    7.99,
+    8.98,
+    7.904999999999999
+   ],
+   [
+    10.47,
+    12.4,
+    11.309999999999999
+   ],
+   [
+    12.9,
+    14.64,
+    13.69
+   ],
+   [
+    15.15,
+    16.84,
+    15.694999999999999
+   ],
+   [
+    17.26,
+    21.55,
+    17.784999999999997
+   ],
+   [
+    21.91,
+    23.2,
+    22.374999999999996
+   ],
+   [
+    23.45,
+    24.59,
+    24.169999999999995
+   ],
+   [
+    24.83,
+    27.68,
+    25.639999999999997
+   ],
+   [
+    27.99,
+    30.22,
+    28.789999999999996
+   ],
+   [
+    30.62,
+    33.1,
+    31.319999999999993
+   ],
+   [
+    33.33,
+    35.73,
+    34.099999999999994
+   ],
+   [
+    35.97,
+    36.83,
+    36.79999999999999
+   ],
+   [
+    37.15,
+    38.83,
+    38.334999999999994
+   ],
+   [
+    39.1,
+    40.98,
+    40.51999999999999
+   ],
+   [
+    41.27,
+    44.56,
+    42.70499999999999
+   ],
+   [
+    44.82,
+    47.8,
+    46.29499999999999
+   ],
+   [
+    48.07,
+    50.05,
+    49.57499999999998
+   ],
+   [
+    50.48,
+    51.08,
+    51.85499999999998
+   ],
+   [
+    51.37,
+    54.41,
+    53.12999999999998
+   ],
+   [
+    54.79,
+    59.1,
+    56.56999999999997
+   ]
+  ],
+  "captions": [
+   {
+    "t": 0.3,
+    "e": 2.57,
+    "end_speech": 2.06,
+    "text": "Com sete pontos..."
+   },
+   {
+    "t": 2.57,
+    "e": 4.25,
+    "end_speech": 3.65,
+    "text": "você perde *tudo."
+   },
+   {
+    "t": 3.95,
+    "e": 6.85,
+    "end_speech": 6.25,
+    "text": "Em uma semana, eu perdi a minha *casa..."
+   },
+   {
+    "t": 6.5,
+    "e": 7.9,
+    "end_speech": 7.3,
+    "text": "a minha *escola..."
+   },
+   {
+    "t": 7.905,
+    "e": 9.495,
+    "end_speech": 8.895,
+    "text": "e os meus *amigos."
+   },
+   {
+    "t": 11.31,
+    "e": 13.84,
+    "end_speech": 13.24,
+    "text": "A gente teve que *descer o morro."
+   },
+   {
+    "t": 13.69,
+    "e": 16.03,
+    "end_speech": 15.43,
+    "text": "Minha mãe dizia que estava tudo bem."
+   },
+   {
+    "t": 15.695,
+    "e": 17.985,
+    "end_speech": 17.385,
+    "text": "Mas eu ouvia ela *chorar de noite."
+   },
+   {
+    "t": 17.785,
+    "e": 18.875,
+    "end_speech": 18.665,
+    "text": "Na Zona Baixa,"
+   },
+   {
+    "t": 18.875,
+    "e": 20.615,
+    "end_speech": 20.295,
+    "text": "ninguém olha nos seus olhos."
+   },
+   {
+    "t": 20.615,
+    "e": 22.675,
+    "end_speech": 22.075,
+    "text": "Todo mundo olha pro seu *número."
+   },
+   {
+    "t": 22.375,
+    "e": 24.265,
+    "end_speech": 23.665,
+    "text": "Até que alguém olhou *pra *mim."
+   },
+   {
+    "t": 24.17,
+    "e": 25.91,
+    "end_speech": 25.31,
+    "text": "O nome dela era *Lia."
+   },
+   {
+    "t": 25.64,
+    "e": 27.33,
+    "end_speech": 27.09,
+    "text": "E em cima da cabeça dela..."
+   },
+   {
+    "t": 27.33,
+    "e": 29.09,
+    "end_speech": 28.49,
+    "text": "não tinha *número *nenhum."
+   },
+   {
+    "t": 28.79,
+    "e": 29.71,
+    "end_speech": 29.4,
+    "text": "Ela disse:"
+   },
+   {
+    "t": 29.71,
+    "e": 31.62,
+    "end_speech": 31.02,
+    "text": "*Ele *também *apagou *o *meu."
+   },
+   {
+    "t": 31.32,
+    "e": 33.03,
+    "end_speech": 32.77,
+    "text": "Ela tinha visto o encapuzado."
+   },
+   {
+    "t": 33.03,
+    "e": 34.4,
+    "end_speech": 33.8,
+    "text": "*Três *vezes."
+   },
+   {
+    "t": 34.1,
+    "e": 37.1,
+    "end_speech": 36.5,
+    "text": "E toda vez, ele voltava pro *mesmo *lugar."
+   },
+   {
+    "t": 36.8,
+    "e": 38.26,
+    "end_speech": 37.66,
+    "text": "*Lá *pra *cima."
+   },
+   {
+    "t": 38.335,
+    "e": 40.615,
+    "end_speech": 40.015,
+    "text": "Naquela noite, a gente *subiu."
+   },
+   {
+    "t": 40.52,
+    "e": 43.0,
+    "end_speech": 42.4,
+    "text": "O portão do Bairro Mil estava *aberto."
+   },
+   {
+    "t": 42.705,
+    "e": 46.595,
+    "end_speech": 45.995,
+    "text": "E dentro da maior casa... tinha uma sala cheia de *telas."
+   },
+   {
+    "t": 46.295,
+    "e": 48.215,
+    "end_speech": 47.945,
+    "text": "Em cada tela, uma pessoa."
+   },
+   {
+    "t": 48.215,
+    "e": 49.875,
+    "end_speech": 49.275,
+    "text": "E um número *caindo."
+   },
+   {
+    "t": 49.575,
+    "e": 52.155,
+    "end_speech": 51.555,
+    "text": "Até que a Lia apontou pra *última *tela."
+   },
+   {
+    "t": 51.855,
+    "e": 53.055,
+    "end_speech": 52.455,
+    "text": "Era *eu."
+   },
+   {
+    "t": 53.13,
+    "e": 55.38,
+    "end_speech": 55.13,
+    "text": "E embaixo do meu nome, estava escrito:"
+   },
+   {
+    "t": 55.38,
+    "e": 56.77,
+    "end_speech": 56.17,
+    "text": "*ESCOLHIDO."
+   },
+   {
+    "t": 56.57,
+    "e": 58.72,
+    "end_speech": 58.41,
+    "text": "Aí uma voz atrás da gente disse:"
+   },
+   {
+    "t": 58.72,
+    "e": 59.93,
+    "end_speech": 59.59,
+    "text": "*Finalmente..."
+   },
+   {
+    "t": 59.93,
+    "e": 61.48,
+    "end_speech": 60.88,
+    "text": "*você *chegou."
+   }
+  ]
+ }
 }
