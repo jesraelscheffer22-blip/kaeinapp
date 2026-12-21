@@ -1,0 +1,34 @@
+const { chromium } = require('playwright');
+const fs = require('fs'), path = require('path'), { spawn } = require('child_process');
+const dir = __dirname;
+const tl = JSON.parse(fs.readFileSync(path.join(dir, 'timeline.json')));
+(async () => {
+  const b = await chromium.launch();
+  const p = await b.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
+  p.on('pageerror', e => console.error('PAGEERR', e.message));
+  p.on('console', m => console.log('console:', m.text()));
+  await p.goto('file://' + path.join(dir, 'index.html'));
+  await p.evaluate(t => window.init(t), tl);
+  const mode = process.argv[2];
+  if (mode === 'preview') {
+    const times = process.argv.slice(3).map(Number);
+    fs.mkdirSync(path.join(dir, 'prev'), { recursive: true });
+    for (const t of times) {
+      const d = await p.evaluate(t => { window.draw(t); return document.getElementById('cv').toDataURL('image/jpeg', .85); }, t);
+      fs.writeFileSync(path.join(dir, 'prev', `f_${t.toFixed(2)}.jpg`), Buffer.from(d.split(',')[1], 'base64'));
+    }
+  } else {
+    const out = process.argv[3] || path.join(dir, 'video_noaudio.mp4');
+    const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(tl.fps), '-c:v', 'mjpeg', '-i', '-',
+      '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', out], { stdio: ['pipe', 'inherit', 'inherit'] });
+    const N = Math.round(tl.duration * tl.fps);
+    for (let f = 0; f < N; f++) {
+      const d = await p.evaluate(t => { window.draw(t); return document.getElementById('cv').toDataURL('image/jpeg', .93); }, f / tl.fps);
+      const buf = Buffer.from(d.split(',')[1], 'base64');
+      if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
+      if (f % 300 === 0) console.log('frame', f, '/', N);
+    }
+    ff.stdin.end(); await new Promise(r => ff.on('close', r));
+  }
+  await b.close();
+})();

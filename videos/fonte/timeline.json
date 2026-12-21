@@ -1,0 +1,39 @@
+{
+  "fps": 30,
+  "duration": 74,
+  "captions": [
+    {"t": 0.3, "e": 2.9, "text": "No dia em que eu nasci, eu tinha *mil *pontos."},
+    {"t": 3.1, "e": 5.2, "text": "Hoje... eu tenho *sete."},
+    {"t": 5.5, "e": 7.6, "text": "Deixa eu te explicar *o *meu *mundo."},
+    {"t": 9.6, "e": 12.4, "text": "Aqui, todo mundo nasce com um *número em cima da cabeça."},
+    {"t": 12.7, "e": 15.2, "text": "Ajudou alguém? O número *sobe."},
+    {"t": 15.5, "e": 18.0, "text": "Mentiu? Ele *desce."},
+    {"t": 18.3, "e": 20.6, "text": "E o número *decide *tudo."},
+    {"t": 20.9, "e": 25.0, "text": "Quem tem muitos pontos mora lá no *topo, onde o sol bate o dia inteiro."},
+    {"t": 25.3, "e": 29.0, "text": "Quem tem poucos... mora *aqui *embaixo, onde o sol quase não chega."},
+    {"t": 29.3, "e": 33.0, "text": "Até o portão da escola lê o seu número. Abaixo de *cem... você *não *entra."},
+    {"t": 33.4, "e": 35.8, "text": "Eu sou o *Caio."},
+    {"t": 36.1, "e": 40.8, "text": "E até os meus dez anos, eu era o garoto com *mais *pontos da rua."},
+    {"t": 41.1, "e": 44.8, "text": "Minha mãe dizia que um dia a gente ia morar *lá *em *cima."},
+    {"t": 45.1, "e": 48.8, "text": "Até a noite em que eu vi uma coisa que eu *não *devia."},
+    {"t": 49.1, "e": 53.8, "text": "Alguém estava *apagando os números das pessoas."},
+    {"t": 54.1, "e": 57.8, "text": "E quando ele se virou... ele olhou *direto *pra *mim."},
+    {"t": 58.2, "e": 61.8, "text": "No dia seguinte, eu acordei com *sete *pontos."},
+    {"t": 62.1, "e": 65.6, "text": "E eu *não *tinha *feito *nada."},
+    {"t": 66.2, "e": 70.0, "text": "Ou pelo menos... era isso que eu *achava."}
+  ],
+  "sfx": [
+    ["boom", 0.0], ["tick", 0.6], ["glitch", 1.4], ["glitch", 2.9], ["impact", 3.6],
+    ["whoosh", 5.0], ["slam", 7.6], ["whoosh", 9.3],
+    ["pop", 10.4], ["pop", 10.8], ["pop", 11.2],
+    ["whoosh", 12.5], ["ding", 14.0],
+    ["whoosh", 15.3], ["buzz", 16.8],
+    ["impact", 18.3], ["whoosh", 20.7], ["shimmer", 21.6], ["whoosh", 25.1], ["drone", 25.6],
+    ["whoosh", 29.1], ["beep", 30.4], ["beep", 31.6], ["buzz", 32.3], ["slam", 32.5],
+    ["freeze", 33.3], ["whoosh", 35.9], ["cheer", 36.6], ["whoosh", 40.9], ["shimmer", 42.0],
+    ["thunder", 45.0], ["thunder", 47.6], ["whoosh", 48.9], ["glitch", 51.0], ["glitch", 52.2],
+    ["heart", 54.0], ["heart", 54.9], ["heart", 55.8], ["riser", 55.6], ["impact", 57.0],
+    ["silence", 57.8], ["alarm", 58.2], ["glitch", 60.0], ["impact", 62.0],
+    ["heart", 63.0], ["heart", 64.0], ["heart", 65.0], ["riser", 66.5], ["boom", 70.0], ["slam", 71.0]
+  ]
+}
