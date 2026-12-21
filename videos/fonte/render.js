@@ -21,9 +21,11 @@ const tl = JSON.parse(fs.readFileSync(path.join(dir, 'timeline.json')));
     const out = process.argv[3] || path.join(dir, 'video_noaudio.mp4');
     const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(tl.fps), '-c:v', 'mjpeg', '-i', '-',
       '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', out], { stdio: ['pipe', 'inherit', 'inherit'] });
-    const N = Math.round(tl.duration * tl.fps);
+    const A = tl.sync ? tl.sync.anchors : [[0, 0], [tl.duration, tl.duration]];
+    const inv = T => { for (let i = 0; i < A.length - 1; i++) { const [o0, n0] = A[i], [o1, n1] = A[i + 1]; if (T <= n1) return n1 > n0 ? o0 + (o1 - o0) * (T - n0) / (n1 - n0) : o0; } return A[A.length - 1][0]; };
+    const N = Math.round((tl.sync ? tl.sync.duration : tl.duration) * tl.fps);
     for (let f = 0; f < N; f++) {
-      const d = await p.evaluate(t => { window.draw(t); return document.getElementById('cv').toDataURL('image/jpeg', .93); }, f / tl.fps);
+      const T = f / tl.fps; const d = await p.evaluate(([t, T]) => { window.draw(t, T); return document.getElementById('cv').toDataURL('image/jpeg', .93); }, [inv(T), T]);
       const buf = Buffer.from(d.split(',')[1], 'base64');
       if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
       if (f % 300 === 0) console.log('frame', f, '/', N);

@@ -312,11 +312,11 @@ const SC=[
 
 // ---------- captions ----------
 let CAPS=[];
-function buildCaps(){CAPS=[];for(const cp of TL.captions){const words=cp.text.split(' ').map(w=>({k:w.startsWith('*'),w:w.replace(/^\*/,'')}));
-  const n=words.length;const dt=(cp.e-cp.t)/n;words.forEach((w,i)=>w.t=cp.t+i*dt);
+function buildCaps(){CAPS=[];const src=TL.sync?TL.sync.captions:TL.captions;for(const cp of src){const words=cp.text.split(' ').map(w=>({k:w.startsWith('*'),w:w.replace(/^\*/,'')}));
+  const se=cp.end_speech||cp.e;const tot=words.reduce((a,w)=>a+w.w.length+1,0);let acc=0;words.forEach(w=>{w.t=cp.t+(se-cp.t)*acc/tot;acc+=w.w.length+1;});
   // chunk
   let ch=[],chunks=[];words.forEach((w,i)=>{ch.push(w);if(ch.length>=3||/[.,?!…]$/.test(w.w)&&ch.length>=1){chunks.push(ch);ch=[];}});if(ch.length)chunks.push(ch);
-  chunks.forEach((c,i)=>{const end=i<chunks.length-1?chunks[i+1][0].t:cp.e+.15;CAPS.push({ws:c,t:c[0].t,e:end});});}}
+  chunks.forEach((c,i)=>{const end=i<chunks.length-1?chunks[i+1][0].t:cp.e;CAPS.push({ws:c,t:c[0].t,e:end});});}}
 function drawCaps(c,t){const cp=CAPS.find(k=>t>=k.t&&t<k.e);if(!cp)return;
   c.font='700 84px Fredoka';const sp=34;const ws=cp.ws.filter(w=>t>=w.t);
   const widths=cp.ws.map(w=>c.measureText(w.w).width);let tot=widths.reduce((a,b)=>a+b,0)+sp*(cp.ws.length-1);
@@ -329,7 +329,7 @@ function shake(t){let a=0;for(const [k,s] of TL.sfx){const amp={impact:26,boom:3
   return [Math.sin(t*90)*a,Math.cos(t*77)*a];}
 
 // ---------- frame ----------
-window.draw=function(t){
+window.draw=function(t,T){if(T===undefined)T=t;
   let i=SC.findIndex(s=>t>=s.a&&t<s.b);if(i<0)i=SC.length-1;const S=SC[i];const lt=t-S.a,dur=S.b-S.a;
   const cam=Object.assign({r:0},S.cam(lt));const [sx,sy]=shake(t);
   // whip offsets
@@ -353,7 +353,7 @@ window.draw=function(t){
   if(fx.black){X.fillStyle=`rgba(0,0,0,${fx.black})`;X.fillRect(0,0,W,H);}
   // grain
   X.globalAlpha=.05;for(let k=0;k<160;k++){X.fillStyle=k%2?'#fff':'#000';X.fillRect(rnd(k+t*97)*W,rnd(k*3+t*31)*H,3,3);}X.globalAlpha=1;
-  if(t<71)drawCaps(X,t);
+  if(t<71)drawCaps(X,T);
 };
 window.init=async function(tl){TL=tl;buildCaps();await document.fonts.load('700 80px Fredoka');await document.fonts.load('700 80px Caveat');return true;};
 </script></body></html>

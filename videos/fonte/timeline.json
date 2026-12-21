@@ -1,39 +1,759 @@
 {
-  "fps": 30,
-  "duration": 74,
-  "captions": [
-    {"t": 0.3, "e": 2.9, "text": "No dia em que eu nasci, eu tinha *mil *pontos."},
-    {"t": 3.1, "e": 5.2, "text": "Hoje... eu tenho *sete."},
-    {"t": 5.5, "e": 7.6, "text": "Deixa eu te explicar *o *meu *mundo."},
-    {"t": 9.6, "e": 12.4, "text": "Aqui, todo mundo nasce com um *número em cima da cabeça."},
-    {"t": 12.7, "e": 15.2, "text": "Ajudou alguém? O número *sobe."},
-    {"t": 15.5, "e": 18.0, "text": "Mentiu? Ele *desce."},
-    {"t": 18.3, "e": 20.6, "text": "E o número *decide *tudo."},
-    {"t": 20.9, "e": 25.0, "text": "Quem tem muitos pontos mora lá no *topo, onde o sol bate o dia inteiro."},
-    {"t": 25.3, "e": 29.0, "text": "Quem tem poucos... mora *aqui *embaixo, onde o sol quase não chega."},
-    {"t": 29.3, "e": 33.0, "text": "Até o portão da escola lê o seu número. Abaixo de *cem... você *não *entra."},
-    {"t": 33.4, "e": 35.8, "text": "Eu sou o *Caio."},
-    {"t": 36.1, "e": 40.8, "text": "E até os meus dez anos, eu era o garoto com *mais *pontos da rua."},
-    {"t": 41.1, "e": 44.8, "text": "Minha mãe dizia que um dia a gente ia morar *lá *em *cima."},
-    {"t": 45.1, "e": 48.8, "text": "Até a noite em que eu vi uma coisa que eu *não *devia."},
-    {"t": 49.1, "e": 53.8, "text": "Alguém estava *apagando os números das pessoas."},
-    {"t": 54.1, "e": 57.8, "text": "E quando ele se virou... ele olhou *direto *pra *mim."},
-    {"t": 58.2, "e": 61.8, "text": "No dia seguinte, eu acordei com *sete *pontos."},
-    {"t": 62.1, "e": 65.6, "text": "E eu *não *tinha *feito *nada."},
-    {"t": 66.2, "e": 70.0, "text": "Ou pelo menos... era isso que eu *achava."}
+ "fps": 30,
+ "duration": 74,
+ "captions": [
+  {
+   "t": 0.3,
+   "e": 2.9,
+   "text": "No dia em que eu nasci, eu tinha *mil *pontos."
+  },
+  {
+   "t": 3.1,
+   "e": 5.2,
+   "text": "Hoje... eu tenho *sete."
+  },
+  {
+   "t": 5.5,
+   "e": 7.6,
+   "text": "Deixa eu te explicar *o *meu *mundo."
+  },
+  {
+   "t": 9.6,
+   "e": 12.4,
+   "text": "Aqui, todo mundo nasce com um *número em cima da cabeça."
+  },
+  {
+   "t": 12.7,
+   "e": 15.2,
+   "text": "Ajudou alguém? O número *sobe."
+  },
+  {
+   "t": 15.5,
+   "e": 18.0,
+   "text": "Mentiu? Ele *desce."
+  },
+  {
+   "t": 18.3,
+   "e": 20.6,
+   "text": "E o número *decide *tudo."
+  },
+  {
+   "t": 20.9,
+   "e": 25.0,
+   "text": "Quem tem muitos pontos mora lá no *topo, onde o sol bate o dia inteiro."
+  },
+  {
+   "t": 25.3,
+   "e": 29.0,
+   "text": "Quem tem poucos... mora *aqui *embaixo, onde o sol quase não chega."
+  },
+  {
+   "t": 29.3,
+   "e": 33.0,
+   "text": "Até o portão da escola lê o seu número. Abaixo de *cem... você *não *entra."
+  },
+  {
+   "t": 33.4,
+   "e": 35.8,
+   "text": "Eu sou o *Caio."
+  },
+  {
+   "t": 36.1,
+   "e": 40.8,
+   "text": "E até os meus dez anos, eu era o garoto com *mais *pontos da rua."
+  },
+  {
+   "t": 41.1,
+   "e": 44.8,
+   "text": "Minha mãe dizia que um dia a gente ia morar *lá *em *cima."
+  },
+  {
+   "t": 45.1,
+   "e": 48.8,
+   "text": "Até a noite em que eu vi uma coisa que eu *não *devia."
+  },
+  {
+   "t": 49.1,
+   "e": 53.8,
+   "text": "Alguém estava *apagando os números das pessoas."
+  },
+  {
+   "t": 54.1,
+   "e": 57.8,
+   "text": "E quando ele se virou... ele olhou *direto *pra *mim."
+  },
+  {
+   "t": 58.2,
+   "e": 61.8,
+   "text": "No dia seguinte, eu acordei com *sete *pontos."
+  },
+  {
+   "t": 62.1,
+   "e": 65.6,
+   "text": "E eu *não *tinha *feito *nada."
+  },
+  {
+   "t": 66.2,
+   "e": 70.0,
+   "text": "Ou pelo menos... era isso que eu *achava."
+  }
+ ],
+ "sfx": [
+  [
+   "boom",
+   0.0
   ],
-  "sfx": [
-    ["boom", 0.0], ["tick", 0.6], ["glitch", 1.4], ["glitch", 2.9], ["impact", 3.6],
-    ["whoosh", 5.0], ["slam", 7.6], ["whoosh", 9.3],
-    ["pop", 10.4], ["pop", 10.8], ["pop", 11.2],
-    ["whoosh", 12.5], ["ding", 14.0],
-    ["whoosh", 15.3], ["buzz", 16.8],
-    ["impact", 18.3], ["whoosh", 20.7], ["shimmer", 21.6], ["whoosh", 25.1], ["drone", 25.6],
-    ["whoosh", 29.1], ["beep", 30.4], ["beep", 31.6], ["buzz", 32.3], ["slam", 32.5],
-    ["freeze", 33.3], ["whoosh", 35.9], ["cheer", 36.6], ["whoosh", 40.9], ["shimmer", 42.0],
-    ["thunder", 45.0], ["thunder", 47.6], ["whoosh", 48.9], ["glitch", 51.0], ["glitch", 52.2],
-    ["heart", 54.0], ["heart", 54.9], ["heart", 55.8], ["riser", 55.6], ["impact", 57.0],
-    ["silence", 57.8], ["alarm", 58.2], ["glitch", 60.0], ["impact", 62.0],
-    ["heart", 63.0], ["heart", 64.0], ["heart", 65.0], ["riser", 66.5], ["boom", 70.0], ["slam", 71.0]
+  [
+   "tick",
+   0.6
+  ],
+  [
+   "glitch",
+   1.4
+  ],
+  [
+   "glitch",
+   2.9
+  ],
+  [
+   "impact",
+   3.6
+  ],
+  [
+   "whoosh",
+   5.0
+  ],
+  [
+   "slam",
+   7.6
+  ],
+  [
+   "whoosh",
+   9.3
+  ],
+  [
+   "pop",
+   10.4
+  ],
+  [
+   "pop",
+   10.8
+  ],
+  [
+   "pop",
+   11.2
+  ],
+  [
+   "whoosh",
+   12.5
+  ],
+  [
+   "ding",
+   14.0
+  ],
+  [
+   "whoosh",
+   15.3
+  ],
+  [
+   "buzz",
+   16.8
+  ],
+  [
+   "impact",
+   18.3
+  ],
+  [
+   "whoosh",
+   20.7
+  ],
+  [
+   "shimmer",
+   21.6
+  ],
+  [
+   "whoosh",
+   25.1
+  ],
+  [
+   "drone",
+   25.6
+  ],
+  [
+   "whoosh",
+   29.1
+  ],
+  [
+   "beep",
+   30.4
+  ],
+  [
+   "beep",
+   31.6
+  ],
+  [
+   "buzz",
+   32.3
+  ],
+  [
+   "slam",
+   32.5
+  ],
+  [
+   "freeze",
+   33.3
+  ],
+  [
+   "whoosh",
+   35.9
+  ],
+  [
+   "cheer",
+   36.6
+  ],
+  [
+   "whoosh",
+   40.9
+  ],
+  [
+   "shimmer",
+   42.0
+  ],
+  [
+   "thunder",
+   45.0
+  ],
+  [
+   "thunder",
+   47.6
+  ],
+  [
+   "whoosh",
+   48.9
+  ],
+  [
+   "glitch",
+   51.0
+  ],
+  [
+   "glitch",
+   52.2
+  ],
+  [
+   "heart",
+   54.0
+  ],
+  [
+   "heart",
+   54.9
+  ],
+  [
+   "heart",
+   55.8
+  ],
+  [
+   "riser",
+   55.6
+  ],
+  [
+   "impact",
+   57.0
+  ],
+  [
+   "silence",
+   57.8
+  ],
+  [
+   "alarm",
+   58.2
+  ],
+  [
+   "glitch",
+   60.0
+  ],
+  [
+   "impact",
+   62.0
+  ],
+  [
+   "heart",
+   63.0
+  ],
+  [
+   "heart",
+   64.0
+  ],
+  [
+   "heart",
+   65.0
+  ],
+  [
+   "riser",
+   66.5
+  ],
+  [
+   "boom",
+   70.0
+  ],
+  [
+   "slam",
+   71.0
   ]
+ ],
+ "sync": {
+  "anchors": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.3,
+    0.3
+   ],
+   [
+    2.9,
+    3.9299999999999997
+   ],
+   [
+    3.1,
+    4.18
+   ],
+   [
+    5.2,
+    6.03
+   ],
+   [
+    5.5,
+    6.33
+   ],
+   [
+    7.6,
+    7.695
+   ],
+   [
+    9.6,
+    9.695
+   ],
+   [
+    12.4,
+    12.635
+   ],
+   [
+    12.7,
+    12.934999999999999
+   ],
+   [
+    15.2,
+    14.674999999999999
+   ],
+   [
+    15.5,
+    14.975
+   ],
+   [
+    18.0,
+    16.6
+   ],
+   [
+    18.3,
+    16.900000000000002
+   ],
+   [
+    20.6,
+    18.910000000000004
+   ],
+   [
+    20.9,
+    19.21
+   ],
+   [
+    25.0,
+    22.98
+   ],
+   [
+    25.3,
+    23.28
+   ],
+   [
+    29.0,
+    27.05
+   ],
+   [
+    29.3,
+    27.35
+   ],
+   [
+    33.0,
+    31.710000000000004
+   ],
+   [
+    33.4,
+    32.11
+   ],
+   [
+    35.8,
+    33.67
+   ],
+   [
+    36.1,
+    33.970000000000006
+   ],
+   [
+    40.8,
+    37.24
+   ],
+   [
+    41.1,
+    37.540000000000006
+   ],
+   [
+    44.8,
+    40.28000000000001
+   ],
+   [
+    45.1,
+    40.58000000000001
+   ],
+   [
+    48.8,
+    43.09000000000002
+   ],
+   [
+    49.1,
+    43.39000000000002
+   ],
+   [
+    53.8,
+    46.44500000000002
+   ],
+   [
+    54.1,
+    46.745000000000026
+   ],
+   [
+    57.8,
+    49.425000000000026
+   ],
+   [
+    58.2,
+    49.82500000000003
+   ],
+   [
+    61.8,
+    52.43500000000003
+   ],
+   [
+    62.1,
+    52.735000000000035
+   ],
+   [
+    65.6,
+    55.01000000000003
+   ],
+   [
+    66.2,
+    55.61000000000004
+   ],
+   [
+    70.0,
+    58.28000000000004
+   ],
+   [
+    74,
+    62.28000000000004
+   ]
+  ],
+  "duration": 62.28,
+  "voice": [
+   [
+    0.0,
+    3.63,
+    0.3
+   ],
+   [
+    4.34,
+    6.19,
+    4.18
+   ],
+   [
+    6.74,
+    7.94,
+    6.33
+   ],
+   [
+    8.15,
+    11.09,
+    9.695
+   ],
+   [
+    11.41,
+    13.15,
+    12.934999999999999
+   ],
+   [
+    13.44,
+    14.91,
+    14.975
+   ],
+   [
+    15.22,
+    17.23,
+    16.900000000000002
+   ],
+   [
+    17.61,
+    21.38,
+    19.21
+   ],
+   [
+    21.67,
+    25.44,
+    23.28
+   ],
+   [
+    25.81,
+    30.17,
+    27.35
+   ],
+   [
+    30.49,
+    31.17,
+    32.11
+   ],
+   [
+    31.42,
+    34.69,
+    33.970000000000006
+   ],
+   [
+    34.96,
+    37.7,
+    37.540000000000006
+   ],
+   [
+    38.05,
+    40.56,
+    40.58000000000001
+   ],
+   [
+    40.91,
+    43.48,
+    43.39000000000002
+   ],
+   [
+    43.8,
+    46.48,
+    46.745000000000026
+   ],
+   [
+    47.2,
+    49.81,
+    49.82500000000003
+   ],
+   [
+    50.1,
+    51.43,
+    52.735000000000035
+   ],
+   [
+    51.77,
+    54.44,
+    55.61000000000004
+   ]
+  ],
+  "captions": [
+   {
+    "t": 0.3,
+    "e": 2.34,
+    "end_speech": 1.74,
+    "text": "No dia em que eu nasci,"
+   },
+   {
+    "t": 2.42,
+    "e": 4.53,
+    "end_speech": 3.93,
+    "text": "eu tinha *mil *pontos."
+   },
+   {
+    "t": 4.18,
+    "e": 5.13,
+    "end_speech": 4.7,
+    "text": "Hoje..."
+   },
+   {
+    "t": 5.13,
+    "e": 6.63,
+    "end_speech": 6.03,
+    "text": "eu tenho *sete."
+   },
+   {
+    "t": 6.33,
+    "e": 8.13,
+    "end_speech": 7.53,
+    "text": "Deixa eu te explicar *o *meu *mundo."
+   },
+   {
+    "t": 9.695,
+    "e": 10.395,
+    "end_speech": 10.195,
+    "text": "Aqui,"
+   },
+   {
+    "t": 10.395,
+    "e": 13.235,
+    "end_speech": 12.635,
+    "text": "todo mundo nasce com um *número em cima da cabeça."
+   },
+   {
+    "t": 12.935,
+    "e": 13.905,
+    "end_speech": 13.635,
+    "text": "Ajudou alguém?"
+   },
+   {
+    "t": 13.905,
+    "e": 15.275,
+    "end_speech": 14.675,
+    "text": "O número *sobe."
+   },
+   {
+    "t": 14.975,
+    "e": 15.825,
+    "end_speech": 15.515,
+    "text": "Mentiu?"
+   },
+   {
+    "t": 15.825,
+    "e": 17.045,
+    "end_speech": 16.445,
+    "text": "Ele *desce."
+   },
+   {
+    "t": 16.9,
+    "e": 17.81,
+    "end_speech": 17.6,
+    "text": "E o número..."
+   },
+   {
+    "t": 17.81,
+    "e": 18.53,
+    "end_speech": 18.33,
+    "text": "*decide"
+   },
+   {
+    "t": 18.53,
+    "e": 19.51,
+    "end_speech": 18.91,
+    "text": "*tudo."
+   },
+   {
+    "t": 19.21,
+    "e": 23.58,
+    "end_speech": 22.98,
+    "text": "Quem tem muitos pontos mora lá no *topo, onde o sol bate o dia inteiro."
+   },
+   {
+    "t": 23.28,
+    "e": 24.5,
+    "end_speech": 24.28,
+    "text": "Quem tem poucos..."
+   },
+   {
+    "t": 24.5,
+    "e": 25.64,
+    "end_speech": 25.42,
+    "text": "mora *aqui *embaixo,"
+   },
+   {
+    "t": 25.64,
+    "e": 27.65,
+    "end_speech": 27.05,
+    "text": "onde o sol quase não chega."
+   },
+   {
+    "t": 27.35,
+    "e": 29.73,
+    "end_speech": 29.38,
+    "text": "Até o portão da escola lê o seu número."
+   },
+   {
+    "t": 29.73,
+    "e": 30.91,
+    "end_speech": 30.62,
+    "text": "Abaixo de *cem..."
+   },
+   {
+    "t": 30.91,
+    "e": 32.31,
+    "end_speech": 31.71,
+    "text": "você *não *entra."
+   },
+   {
+    "t": 32.11,
+    "e": 33.39,
+    "end_speech": 32.79,
+    "text": "Eu sou o *Caio."
+   },
+   {
+    "t": 33.97,
+    "e": 37.84,
+    "end_speech": 37.24,
+    "text": "E até os meus dez anos, eu era o garoto com *mais *pontos da rua."
+   },
+   {
+    "t": 37.54,
+    "e": 40.88,
+    "end_speech": 40.28,
+    "text": "Minha mãe dizia que um dia a gente ia morar *lá *em *cima."
+   },
+   {
+    "t": 40.58,
+    "e": 43.69,
+    "end_speech": 43.09,
+    "text": "Até a noite em que eu vi uma coisa que eu *não *devia."
+   },
+   {
+    "t": 43.39,
+    "e": 46.56,
+    "end_speech": 45.96,
+    "text": "Alguém estava *apagando os números das pessoas."
+   },
+   {
+    "t": 46.745,
+    "e": 48.245,
+    "end_speech": 47.805,
+    "text": "E quando ele se virou..."
+   },
+   {
+    "t": 48.245,
+    "e": 50.025,
+    "end_speech": 49.425,
+    "text": "ele olhou *direto *pra *mim."
+   },
+   {
+    "t": 49.825,
+    "e": 53.035,
+    "end_speech": 52.435,
+    "text": "No dia seguinte, eu acordei com *sete *pontos."
+   },
+   {
+    "t": 52.735,
+    "e": 54.665,
+    "end_speech": 54.065,
+    "text": "E eu *não *tinha *feito *nada."
+   },
+   {
+    "t": 55.61,
+    "e": 56.92,
+    "end_speech": 56.52,
+    "text": "Ou pelo menos..."
+   },
+   {
+    "t": 56.92,
+    "e": 58.88,
+    "end_speech": 58.28,
+    "text": "era isso que eu *achava."
+   }
+  ]
+ }
 }

@@ -3,7 +3,14 @@ import numpy as np
 D = os.path.dirname(os.path.abspath(__file__))
 TL = json.load(open(os.path.join(D, 'timeline.json')))
 SR = 44100
-N = int(TL['duration'] * SR)
+SY = TL.get('sync')
+A = SY['anchors'] if SY else [[0, 0], [TL['duration'], TL['duration']]]
+DUR = SY['duration'] if SY else TL['duration']
+def M(t):
+    for (o0, n0), (o1, n1) in zip(A, A[1:]):
+        if t <= o1: return n0 + (n1 - n0) * (t - o0) / (o1 - o0) if o1 > o0 else n0
+    return A[-1][1]
+N = int(DUR * SR)
 rng = np.random.default_rng(7)
 L = np.zeros(N); R = np.zeros(N)
 
@@ -95,7 +102,7 @@ def note(m): return 440 * 2 ** ((m - 69) / 12)
 chords = [[57, 60, 64], [53, 57, 60], [50, 53, 57], [52, 56, 59]]  # Am F Dm E
 mus = np.zeros(N)
 beat = 60 / 84
-for k in range(int(TL['duration'] / (beat * 4)) + 1):
+for k in range(int(DUR / (beat * 4)) + 1):
     st = k * beat * 4; ch = chords[k % 4]; i0 = int(st * SR); i1 = min(N, int((st + beat * 4) * SR))
     if i0 >= N: break
     tl_ = np.arange(i1 - i0) / SR; seg = np.zeros(i1 - i0)
@@ -108,41 +115,45 @@ for k in range(int(TL['duration'] / (beat * 4)) + 1):
     # pluck arpeggio (lighter section)
     for s in range(8):
         ts = st + s * beat / 2
-        if 5 < ts < 44.5:
+        if M(5) < ts < M(44.5):
             mm = ch[[0, 1, 2, 1, 0, 2, 1, 2][s]] + 12
             pt = np.arange(int(.5 * SR)) / SR
             p = np.sin(2 * np.pi * note(mm) * pt) * np.exp(-pt * 7) * .07
             ii = int(ts * SR); jj = min(N, ii + len(p)); mus[ii:jj] += p[:jj - ii]
 # low pulse in dark section
-for ts in np.arange(45, 57.8, beat):
+for ts in np.arange(M(45), M(57.8), beat):
     pt = np.arange(int(.4 * SR)) / SR; p = np.sin(2 * np.pi * 45 * pt) * np.exp(-pt * 9) * .35
     ii = int(ts * SR); mus[ii:ii + len(p)] += p[:max(0, min(len(p), N - ii))]
 gain = np.ones(N)
 def ramp(a, b, v0, v1):
-    i, j = int(a * SR), int(b * SR); gain[i:j] = np.linspace(v0, v1, j - i)
+    i, j = int(M(a) * SR), int(M(b) * SR); gain[i:j] = np.linspace(v0, v1, j - i)
 gain[:] = .9
 ramp(0, 3.6, .5, .9)
-ramp(57.6, 57.8, .9, 0); gain[int(57.8 * SR):int(58.3 * SR)] = 0; ramp(58.3, 59.5, 0, .7)
-ramp(69.6, 70.0, .7, 0); gain[int(70 * SR):int(71 * SR)] = 0; ramp(71, 72, 0, .6)
+ramp(57.6, 57.8, .9, 0); gain[int(M(57.8) * SR):int(M(58.3) * SR)] = 0; ramp(58.3, 59.5, 0, .7)
+ramp(69.6, 70.0, .7, 0); gain[int(M(70) * SR):int(M(71) * SR)] = 0; ramp(71, 72, 0, .6)
 mus *= gain
 L += mus; R += mus
 # rain ambience
-ra = band(noise(13.0), 2000, 9000) * .05
-add(ra * np.minimum(1, np.arange(len(ra)) / SR / .5), 45.0)
+ra = band(noise(M(57.8) - M(45)), 2000, 9000) * .05
+add(ra * np.minimum(1, np.arange(len(ra)) / SR / .5), M(45.0))
 
 for name, ts in TL['sfx']:
     if name in SFX:
         g = {'whoosh': .55, 'cheer': .8, 'thunder': .9, 'boom': 1.0}.get(name, .8)
-        add(SFX[name](), ts, g, pan=float(rng.uniform(-.2, .2)))
+        add(SFX[name](), M(ts), g, pan=float(rng.uniform(-.2, .2)))
 
-# voice track if present
-vp = os.path.join(D, 'voice.wav')
-if os.path.exists(vp) and '--voice' in sys.argv:
+# narration
+L *= .42; R *= .42
+vp = sys.argv[1] if len(sys.argv) > 1 else None
+if vp and SY:
     with wave.open(vp) as w:
         v = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(float) / 32768
-        if w.getnchannels() == 2: v = v[::2]
-    L *= .55; R *= .55; add(v * 1.0, 0, 1.0)
-
+    v = v / np.abs(v).max() * .95
+    for s0, f0, n0 in SY['voice']:
+        a0, b0 = int(max(0, s0 - .05) * SR), int((f0 + .2) * SR)
+        seg = v[a0:b0].copy(); fl = int(.03 * SR); seg[:fl] *= np.linspace(0, 1, fl); seg[-fl:] *= np.linspace(1, 0, fl)
+        add(seg, max(0, n0 - .05), 1.0)
+L = np.tanh(L * 1.1); R = np.tanh(R * 1.1)
 mx = max(np.abs(L).max(), np.abs(R).max()); L /= mx / .9; R /= mx / .9
 st = (np.stack([L, R], 1) * 32767).astype(np.int16)
 with wave.open(os.path.join(D, 'audio.wav'), 'w') as w:
