@@ -6,21 +6,21 @@
   "a3.js"
  ],
  "fps": 30,
- "duration": 84.5,
- "capEnd": 81.0,
+ "duration": 80.5,
+ "capEnd": 78.8,
  "music": {
   "arp": [
-   40.0,
-   74.0
+   37.8,
+   71.8
   ],
   "pulse": [
-   8.4,
-   40.0
+   6.2,
+   37.8
   ],
   "silence": [
    [
-    80.8,
-    81.3
+    78.6,
+    79.1
    ]
   ],
   "intro": 3.0
@@ -37,98 +37,98 @@
    "text": "E *nunca me contou."
   },
   {
-   "t": 8.4,
-   "e": 11.8,
+   "t": 6.2,
+   "e": 9.6,
    "text": "Mas antes de eu falar com ela... o Ricardo me *pegou."
   },
   {
-   "t": 12.0,
-   "e": 15.6,
+   "t": 9.8,
+   "e": 13.4,
    "text": "Ele disse: se você contar pra alguém, a sua mãe *perde *tudo."
   },
   {
-   "t": 15.9,
-   "e": 19.6,
+   "t": 13.7,
+   "e": 17.4,
    "text": "Eu corri até a casa da Bia. E ela já estava me esperando. *Chorando."
   },
   {
-   "t": 19.9,
-   "e": 23.8,
+   "t": 17.7,
+   "e": 21.6,
    "text": "A avó dela, dona Célia, estava doente. E tinha escrito uma *carta."
   },
   {
-   "t": 24.1,
-   "e": 28.0,
+   "t": 21.9,
+   "e": 25.8,
    "text": "Na carta, ela contava: quando eu nasci, eu tinha um problema no *coração."
   },
   {
-   "t": 28.3,
-   "e": 32.0,
+   "t": 26.1,
+   "e": 29.8,
    "text": "E o Ricardo não queria uma herdeira *doente."
   },
   {
-   "t": 32.3,
-   "e": 35.6,
+   "t": 30.1,
+   "e": 33.4,
    "text": "Então pagou pra me trocar... pela bebê *saudável do lado."
   },
   {
-   "t": 35.9,
-   "e": 39.8,
+   "t": 33.7,
+   "e": 37.6,
    "text": "A minha mãe, Rosa, vendeu a casa dela pra pagar a minha *cirurgia."
   },
   {
-   "t": 40.1,
-   "e": 43.2,
+   "t": 37.9,
+   "e": 41.0,
    "text": "Ela nunca soube. E me amou *mesmo *assim."
   },
   {
-   "t": 43.5,
-   "e": 47.4,
+   "t": 41.3,
+   "e": 45.2,
    "text": "No aniversário da Valentina, com a cidade inteira olhando..."
   },
   {
-   "t": 47.7,
-   "e": 50.6,
+   "t": 45.5,
+   "e": 48.4,
    "text": "a Bia subiu no palco com a *carta."
   },
   {
-   "t": 50.9,
-   "e": 54.6,
+   "t": 48.7,
+   "e": 52.4,
    "text": "A Helena leu. E pela primeira vez... ela olhou *pra *mim."
   },
   {
-   "t": 54.9,
-   "e": 58.4,
+   "t": 52.7,
+   "e": 56.2,
    "text": "Ela viu a cicatriz no meu peito. *Igual *à *dela."
   },
   {
-   "t": 58.7,
-   "e": 62.0,
+   "t": 56.5,
+   "e": 59.8,
    "text": "O Ricardo saiu daquela festa *algemado."
   },
   {
-   "t": 62.3,
-   "e": 66.4,
+   "t": 60.1,
+   "e": 64.2,
    "text": "Hoje eu tenho duas mães. O sangue me fez filha de uma..."
   },
   {
-   "t": 66.7,
-   "e": 70.0,
+   "t": 64.5,
+   "e": 67.8,
    "text": "e o *amor me fez filha da *outra."
   },
   {
-   "t": 70.4,
-   "e": 73.8,
+   "t": 68.2,
+   "e": 71.6,
    "text": "Mas ontem, o Seu Jorge me entregou uma caixinha."
   },
   {
-   "t": 74.1,
-   "e": 77.6,
+   "t": 71.9,
+   "e": 75.4,
    "text": "Uma terceira pulseira. Escrito: *Bebê *3."
   },
   {
-   "t": 77.9,
-   "e": 80.6,
+   "t": 75.7,
+   "e": 78.4,
    "text": "Naquela noite... *não *nasceram *só *duas."
   }
  ],
@@ -155,195 +155,175 @@
   ],
   [
    "slam",
-   6.4
-  ],
-  [
-   "whoosh",
-   8.3
-  ],
-  [
-   "slam",
-   9.0
+   6.8
   ],
   [
    "impact",
-   10.4
+   8.2
   ],
   [
    "boom",
-   12.3
+   10.1
   ],
   [
    "drone",
-   12.5
+   10.3
   ],
   [
    "whoosh",
-   15.7
+   13.5
   ],
   [
    "thunder",
-   16.2
+   14.0
   ],
   [
    "whoosh",
-   19.7
+   17.5
   ],
   [
    "heart",
-   21.4
+   19.2
   ],
   [
    "shimmer",
-   21.4
+   19.2
   ],
   [
    "whoosh",
-   23.9
+   21.7
   ],
   [
    "heart",
-   26.6
+   24.4
   ],
   [
    "impact",
-   27.0
+   24.8
   ],
   [
    "whoosh",
-   28.1
+   25.9
   ],
   [
    "slam",
+   27.8
+  ],
+  [
+   "glitch",
    30.0
   ],
   [
-   "glitch",
-   32.2
+   "whoosh",
+   31.0
   ],
   [
    "whoosh",
-   33.2
-  ],
-  [
-   "whoosh",
-   35.7
+   33.5
   ],
   [
    "slam",
-   36.6
+   34.4
   ],
   [
    "shimmer",
-   40.2
+   38.0
   ],
   [
    "whoosh",
-   43.3
+   41.1
   ],
   [
    "cheer",
-   43.6
+   41.4
   ],
   [
    "pop",
-   45.0
+   42.8
   ],
   [
    "whoosh",
-   47.5
+   45.3
   ],
   [
    "riser",
-   48.6
+   46.4
   ],
   [
    "impact",
-   50.0
+   47.8
   ],
   [
    "whoosh",
-   50.7
+   48.5
   ],
   [
    "heart",
-   52.8
+   50.6
   ],
   [
    "heart",
-   53.6
+   51.4
   ],
   [
    "whoosh",
-   54.7
+   52.5
   ],
   [
    "impact",
-   56.4
+   54.2
   ],
   [
    "shimmer",
-   56.5
+   54.3
   ],
   [
    "whoosh",
-   58.5
+   56.3
   ],
   [
    "cheer",
-   59.4
+   57.2
   ],
   [
    "slam",
-   60.0
+   57.8
   ],
   [
    "whoosh",
-   62.1
+   59.9
   ],
   [
    "shimmer",
-   63.0
+   60.8
   ],
   [
    "shimmer",
-   67.6
+   65.4
   ],
   [
    "whoosh",
-   70.2
+   68.0
   ],
   [
    "pop",
-   72.0
+   69.8
   ],
   [
    "drone",
-   74.0
+   71.8
   ],
   [
    "boom",
-   76.1
+   73.9
   ],
   [
    "glitch",
-   76.1
+   73.9
   ],
   [
    "riser",
-   78.5
-  ],
-  [
-   "impact",
-   80.6
-  ],
-  [
-   "boom",
-   81.0
-  ],
-  [
-   "slam",
-   81.5
+   76.3
   ]
  ]
 }

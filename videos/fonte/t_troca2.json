@@ -5,21 +5,21 @@
   "a2.js"
  ],
  "fps": 30,
- "duration": 79,
- "capEnd": 75.5,
+ "duration": 74.9,
+ "capEnd": 73.3,
  "music": {
   "arp": [
-   9.0,
-   44.4
+   6.8,
+   42.2
   ],
   "pulse": [
-   44.5,
-   75.0
+   42.3,
+   72.8
   ],
   "silence": [
    [
-    75.0,
-    75.7
+    72.8,
+    73.5
    ]
   ],
   "intro": 3.0
@@ -36,93 +36,93 @@
    "text": "sabia de tudo há *um *ano."
   },
   {
-   "t": 9.0,
-   "e": 12.6,
+   "t": 6.8,
+   "e": 10.4,
    "text": "Ela me contou que comprava bolo da minha mãe toda semana."
   },
   {
-   "t": 12.9,
-   "e": 15.8,
+   "t": 10.7,
+   "e": 13.6,
    "text": "Só pra ver o rosto da *mãe *dela."
   },
   {
-   "t": 16.1,
-   "e": 19.6,
+   "t": 13.9,
+   "e": 17.4,
    "text": "Aí ela me pediu uma coisa *louca: trocar de lugar."
   },
   {
-   "t": 19.9,
-   "e": 22.4,
+   "t": 17.7,
+   "e": 20.2,
    "text": "Só por *uma *semana."
   },
   {
-   "t": 22.7,
-   "e": 26.4,
+   "t": 20.5,
+   "e": 24.2,
    "text": "Na mansão, eu tinha um quarto do tamanho da minha casa."
   },
   {
-   "t": 26.7,
-   "e": 30.2,
+   "t": 24.5,
+   "e": 28.0,
    "text": "Mas a Helena... nem tirava os olhos do *celular."
   },
   {
-   "t": 30.5,
-   "e": 33.6,
+   "t": 28.3,
+   "e": 31.4,
    "text": "Só o Seu Jorge, o mordomo, *sorria pra mim."
   },
   {
-   "t": 33.9,
-   "e": 37.6,
+   "t": 31.7,
+   "e": 35.4,
    "text": "Enquanto isso, na minha casa, a Valentina *chorava..."
   },
   {
-   "t": 37.8,
-   "e": 40.4,
+   "t": 35.6,
+   "e": 38.2,
    "text": "de *felicidade."
   },
   {
-   "t": 40.7,
-   "e": 44.2,
+   "t": 38.5,
+   "e": 42.0,
    "text": "Porque a minha mãe dava *abraço *de *verdade."
   },
   {
-   "t": 44.5,
-   "e": 48.4,
+   "t": 42.3,
+   "e": 46.2,
    "text": "Na terceira noite, eu entrei escondida no escritório do Ricardo, marido da Helena."
   },
   {
-   "t": 48.7,
-   "e": 52.0,
+   "t": 46.5,
+   "e": 49.8,
    "text": "E achei uma pasta escrita: *TROCA."
   },
   {
-   "t": 52.3,
-   "e": 56.2,
+   "t": 50.1,
+   "e": 54.0,
    "text": "Dentro, um recibo. Pagamento pra uma enfermeira. *Cinquenta *mil *reais."
   },
   {
-   "t": 56.5,
-   "e": 59.4,
+   "t": 54.3,
+   "e": 57.2,
    "text": "A troca *não *foi *um *acidente."
   },
   {
-   "t": 59.7,
-   "e": 63.6,
+   "t": 57.5,
+   "e": 61.4,
    "text": "Alguém *pagou pra trocar a gente."
   },
   {
-   "t": 63.9,
-   "e": 67.0,
+   "t": 61.7,
+   "e": 64.8,
    "text": "E o nome da enfermeira era..."
   },
   {
-   "t": 67.3,
-   "e": 70.8,
+   "t": 65.1,
+   "e": 68.6,
    "text": "*Célia *Santos."
   },
   {
-   "t": 71.1,
-   "e": 75.0,
+   "t": 68.9,
+   "e": 72.8,
    "text": "O mesmo sobrenome da minha melhor amiga. *Bia *Santos."
   }
  ],
@@ -160,168 +160,148 @@
    5.5
   ],
   [
-   "slam",
-   7.0
-  ],
-  [
-   "whoosh",
-   8.9
+   "heart",
+   11.3
   ],
   [
    "heart",
-   13.5
-  ],
-  [
-   "heart",
-   14.4
+   12.2
   ],
   [
    "whoosh",
-   15.9
+   13.7
   ],
   [
    "pop",
-   17.1
+   14.9
   ],
   [
    "impact",
-   18.2
+   16.0
   ],
   [
    "whoosh",
-   20.0
+   17.8
   ],
   [
    "whoosh",
-   20.6
+   18.4
   ],
   [
    "slam",
-   21.1
+   18.9
   ],
   [
    "whoosh",
-   22.5
+   20.3
   ],
   [
    "shimmer",
-   23.0
+   20.8
   ],
   [
    "whoosh",
-   26.5
+   24.3
   ],
   [
    "tick",
-   27.0
+   24.8
   ],
   [
    "tick",
-   28.0
+   25.8
   ],
   [
    "tick",
-   29.0
+   26.8
   ],
   [
    "whoosh",
-   30.3
+   28.1
   ],
   [
    "pop",
-   31.9
+   29.7
   ],
   [
    "whoosh",
-   33.7
+   31.5
   ],
   [
    "heart",
-   35.5
+   33.3
   ],
   [
    "shimmer",
-   38.0
+   35.8
   ],
   [
    "whoosh",
-   40.5
+   38.3
   ],
   [
    "shimmer",
-   41.2
+   39.0
   ],
   [
    "whoosh",
-   44.3
+   42.1
   ],
   [
    "drone",
-   44.6
+   42.4
   ],
   [
    "thunder",
-   48.6
+   46.4
   ],
   [
    "slam",
-   51.2
+   49.0
   ],
   [
    "whoosh",
-   52.1
+   49.9
   ],
   [
    "impact",
-   54.7
+   52.5
   ],
   [
    "glitch",
-   56.4
+   54.2
   ],
   [
    "impact",
-   56.6
+   54.4
   ],
   [
    "whoosh",
-   59.5
+   57.3
   ],
   [
    "whoosh",
-   61.0
+   58.8
   ],
   [
    "riser",
-   64.0
+   61.8
   ],
   [
    "boom",
-   67.2
+   65.0
   ],
   [
    "glitch",
-   67.3
+   65.1
   ],
   [
    "whoosh",
-   70.9
+   68.7
   ],
   [
    "impact",
-   72.9
-  ],
-  [
-   "heart",
-   74.0
-  ],
-  [
-   "slam",
-   74.2
-  ],
-  [
-   "boom",
-   75.5
+   70.7
   ]
  ]
 }
