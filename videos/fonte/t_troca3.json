@@ -1,0 +1,349 @@
+{
+ "chapter": "troca3",
+ "script": [
+  "troca.js",
+  "a2.js",
+  "a3.js"
+ ],
+ "fps": 30,
+ "duration": 84.5,
+ "capEnd": 81.0,
+ "music": {
+  "arp": [
+   40.0,
+   74.0
+  ],
+  "pulse": [
+   8.4,
+   40.0
+  ],
+  "silence": [
+   [
+    80.8,
+    81.3
+   ]
+  ],
+  "intro": 3.0
+ },
+ "captions": [
+  {
+   "t": 0.3,
+   "e": 3.4,
+   "text": "A minha melhor amiga sabia de *tudo."
+  },
+  {
+   "t": 3.6,
+   "e": 6.0,
+   "text": "E *nunca me contou."
+  },
+  {
+   "t": 8.4,
+   "e": 11.8,
+   "text": "Mas antes de eu falar com ela... o Ricardo me *pegou."
+  },
+  {
+   "t": 12.0,
+   "e": 15.6,
+   "text": "Ele disse: se você contar pra alguém, a sua mãe *perde *tudo."
+  },
+  {
+   "t": 15.9,
+   "e": 19.6,
+   "text": "Eu corri até a casa da Bia. E ela já estava me esperando. *Chorando."
+  },
+  {
+   "t": 19.9,
+   "e": 23.8,
+   "text": "A avó dela, dona Célia, estava doente. E tinha escrito uma *carta."
+  },
+  {
+   "t": 24.1,
+   "e": 28.0,
+   "text": "Na carta, ela contava: quando eu nasci, eu tinha um problema no *coração."
+  },
+  {
+   "t": 28.3,
+   "e": 32.0,
+   "text": "E o Ricardo não queria uma herdeira *doente."
+  },
+  {
+   "t": 32.3,
+   "e": 35.6,
+   "text": "Então pagou pra me trocar... pela bebê *saudável do lado."
+  },
+  {
+   "t": 35.9,
+   "e": 39.8,
+   "text": "A minha mãe, Rosa, vendeu a casa dela pra pagar a minha *cirurgia."
+  },
+  {
+   "t": 40.1,
+   "e": 43.2,
+   "text": "Ela nunca soube. E me amou *mesmo *assim."
+  },
+  {
+   "t": 43.5,
+   "e": 47.4,
+   "text": "No aniversário da Valentina, com a cidade inteira olhando..."
+  },
+  {
+   "t": 47.7,
+   "e": 50.6,
+   "text": "a Bia subiu no palco com a *carta."
+  },
+  {
+   "t": 50.9,
+   "e": 54.6,
+   "text": "A Helena leu. E pela primeira vez... ela olhou *pra *mim."
+  },
+  {
+   "t": 54.9,
+   "e": 58.4,
+   "text": "Ela viu a cicatriz no meu peito. *Igual *à *dela."
+  },
+  {
+   "t": 58.7,
+   "e": 62.0,
+   "text": "O Ricardo saiu daquela festa *algemado."
+  },
+  {
+   "t": 62.3,
+   "e": 66.4,
+   "text": "Hoje eu tenho duas mães. O sangue me fez filha de uma..."
+  },
+  {
+   "t": 66.7,
+   "e": 70.0,
+   "text": "e o *amor me fez filha da *outra."
+  },
+  {
+   "t": 70.4,
+   "e": 73.8,
+   "text": "Mas ontem, o Seu Jorge me entregou uma caixinha."
+  },
+  {
+   "t": 74.1,
+   "e": 77.6,
+   "text": "Uma terceira pulseira. Escrito: *Bebê *3."
+  },
+  {
+   "t": 77.9,
+   "e": 80.6,
+   "text": "Naquela noite... *não *nasceram *só *duas."
+  }
+ ],
+ "sfx": [
+  [
+   "boom",
+   0.0
+  ],
+  [
+   "drone",
+   0.3
+  ],
+  [
+   "heart",
+   1.6
+  ],
+  [
+   "impact",
+   3.6
+  ],
+  [
+   "heart",
+   4.4
+  ],
+  [
+   "slam",
+   6.4
+  ],
+  [
+   "whoosh",
+   8.3
+  ],
+  [
+   "slam",
+   9.0
+  ],
+  [
+   "impact",
+   10.4
+  ],
+  [
+   "boom",
+   12.3
+  ],
+  [
+   "drone",
+   12.5
+  ],
+  [
+   "whoosh",
+   15.7
+  ],
+  [
+   "thunder",
+   16.2
+  ],
+  [
+   "whoosh",
+   19.7
+  ],
+  [
+   "heart",
+   21.4
+  ],
+  [
+   "shimmer",
+   21.4
+  ],
+  [
+   "whoosh",
+   23.9
+  ],
+  [
+   "heart",
+   26.6
+  ],
+  [
+   "impact",
+   27.0
+  ],
+  [
+   "whoosh",
+   28.1
+  ],
+  [
+   "slam",
+   30.0
+  ],
+  [
+   "glitch",
+   32.2
+  ],
+  [
+   "whoosh",
+   33.2
+  ],
+  [
+   "whoosh",
+   35.7
+  ],
+  [
+   "slam",
+   36.6
+  ],
+  [
+   "shimmer",
+   40.2
+  ],
+  [
+   "whoosh",
+   43.3
+  ],
+  [
+   "cheer",
+   43.6
+  ],
+  [
+   "pop",
+   45.0
+  ],
+  [
+   "whoosh",
+   47.5
+  ],
+  [
+   "riser",
+   48.6
+  ],
+  [
+   "impact",
+   50.0
+  ],
+  [
+   "whoosh",
+   50.7
+  ],
+  [
+   "heart",
+   52.8
+  ],
+  [
+   "heart",
+   53.6
+  ],
+  [
+   "whoosh",
+   54.7
+  ],
+  [
+   "impact",
+   56.4
+  ],
+  [
+   "shimmer",
+   56.5
+  ],
+  [
+   "whoosh",
+   58.5
+  ],
+  [
+   "cheer",
+   59.4
+  ],
+  [
+   "slam",
+   60.0
+  ],
+  [
+   "whoosh",
+   62.1
+  ],
+  [
+   "shimmer",
+   63.0
+  ],
+  [
+   "shimmer",
+   67.6
+  ],
+  [
+   "whoosh",
+   70.2
+  ],
+  [
+   "pop",
+   72.0
+  ],
+  [
+   "drone",
+   74.0
+  ],
+  [
+   "boom",
+   76.1
+  ],
+  [
+   "glitch",
+   76.1
+  ],
+  [
+   "riser",
+   78.5
+  ],
+  [
+   "impact",
+   80.6
+  ],
+  [
+   "boom",
+   81.0
+  ],
+  [
+   "slam",
+   81.5
+  ]
+ ]
+}

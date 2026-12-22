@@ -1,0 +1,311 @@
+{
+ "chapter": "troca1",
+ "script": [
+  "troca.js",
+  "a1.js"
+ ],
+ "fps": 30,
+ "duration": 77,
+ "capEnd": 72.9,
+ "music": {
+  "arp": [
+   8.8,
+   41.0
+  ],
+  "pulse": [
+   41.3,
+   72.6
+  ],
+  "silence": [
+   [
+    72.6,
+    73.3
+   ]
+  ],
+  "intro": 3.0
+ },
+ "captions": [
+  {
+   "t": 0.3,
+   "e": 3.4,
+   "text": "No meu aniversário de treze anos..."
+  },
+  {
+   "t": 3.6,
+   "e": 6.4,
+   "text": "eu descobri que a minha mãe... *não *é *minha *mãe."
+  },
+  {
+   "t": 8.8,
+   "e": 11.2,
+   "text": "Meu nome é *Maya."
+  },
+  {
+   "t": 11.4,
+   "e": 15.0,
+   "text": "Minha mãe, Rosa, vende *bolo na porta de casa pra pagar as contas."
+  },
+  {
+   "t": 15.2,
+   "e": 18.2,
+   "text": "E o Téo, meu irmão, é a pessoa mais *fofa do mundo."
+  },
+  {
+   "t": 18.4,
+   "e": 21.2,
+   "text": "A gente não tinha dinheiro. Mas tinha *tudo."
+  },
+  {
+   "t": 21.5,
+   "e": 25.4,
+   "text": "Até a aula de ciências, quando a professora pediu o *tipo *sanguíneo da família."
+  },
+  {
+   "t": 25.7,
+   "e": 29.4,
+   "text": "Minha mãe: tipo O. Meu pai: tipo O. Eu..."
+  },
+  {
+   "t": 29.6,
+   "e": 31.4,
+   "text": "tipo *AB."
+  },
+  {
+   "t": 31.7,
+   "e": 34.6,
+   "text": "E isso... é *impossível."
+  },
+  {
+   "t": 34.9,
+   "e": 38.4,
+   "text": "Minha melhor amiga, Bia, gritou: *Você *é *adotada!"
+  },
+  {
+   "t": 38.6,
+   "e": 41.0,
+   "text": "E a sala inteira *riu junto."
+  },
+  {
+   "t": 41.3,
+   "e": 45.0,
+   "text": "Naquela noite, eu abri a caixa de fotos da minha mãe."
+  },
+  {
+   "t": 45.3,
+   "e": 49.4,
+   "text": "E achei uma pulseira de hospital... com outro nome: *Bebê *de *Helena *Vasconcelos."
+  },
+  {
+   "t": 49.7,
+   "e": 53.6,
+   "text": "Helena Vasconcelos. A mulher mais *rica da cidade."
+  },
+  {
+   "t": 53.9,
+   "e": 58.2,
+   "text": "Que teve uma filha no *mesmo *dia, no *mesmo *hospital que eu."
+  },
+  {
+   "t": 58.5,
+   "e": 62.0,
+   "text": "O nome dela é Valentina. E ela é a cara da *minha *mãe."
+  },
+  {
+   "t": 62.3,
+   "e": 65.2,
+   "text": "No dia seguinte, eu fui até a mansão."
+  },
+  {
+   "t": 65.5,
+   "e": 68.4,
+   "text": "O portão abriu... e ela estava lá."
+  },
+  {
+   "t": 68.7,
+   "e": 72.6,
+   "text": "Ela me olhou e disse: *Eu *sabia *que *você *ia *aparecer."
+  }
+ ],
+ "sfx": [
+  [
+   "boom",
+   0.0
+  ],
+  [
+   "shimmer",
+   0.6
+  ],
+  [
+   "whoosh",
+   2.9
+  ],
+  [
+   "drone",
+   3.4
+  ],
+  [
+   "glitch",
+   5.0
+  ],
+  [
+   "impact",
+   5.05
+  ],
+  [
+   "slam",
+   6.8
+  ],
+  [
+   "freeze",
+   8.7
+  ],
+  [
+   "whoosh",
+   11.3
+  ],
+  [
+   "pop",
+   13.0
+  ],
+  [
+   "whoosh",
+   15.1
+  ],
+  [
+   "pop",
+   15.8
+  ],
+  [
+   "pop",
+   16.3
+  ],
+  [
+   "whoosh",
+   18.3
+  ],
+  [
+   "whoosh",
+   21.4
+  ],
+  [
+   "tick",
+   26.0
+  ],
+  [
+   "tick",
+   27.2
+  ],
+  [
+   "tick",
+   28.4
+  ],
+  [
+   "impact",
+   29.6
+  ],
+  [
+   "drone",
+   30.0
+  ],
+  [
+   "glitch",
+   31.8
+  ],
+  [
+   "impact",
+   33.0
+  ],
+  [
+   "whoosh",
+   34.7
+  ],
+  [
+   "cheer",
+   38.6
+  ],
+  [
+   "heart",
+   39.5
+  ],
+  [
+   "heart",
+   40.3
+  ],
+  [
+   "whoosh",
+   41.2
+  ],
+  [
+   "drone",
+   41.5
+  ],
+  [
+   "shimmer",
+   45.6
+  ],
+  [
+   "impact",
+   47.6
+  ],
+  [
+   "whoosh",
+   49.5
+  ],
+  [
+   "pop",
+   50.6
+  ],
+  [
+   "whoosh",
+   53.7
+  ],
+  [
+   "impact",
+   56.0
+  ],
+  [
+   "whoosh",
+   58.3
+  ],
+  [
+   "impact",
+   60.5
+  ],
+  [
+   "whoosh",
+   62.1
+  ],
+  [
+   "drone",
+   62.5
+  ],
+  [
+   "riser",
+   64.0
+  ],
+  [
+   "slam",
+   65.6
+  ],
+  [
+   "heart",
+   68.6
+  ],
+  [
+   "heart",
+   69.4
+  ],
+  [
+   "riser",
+   70.6
+  ],
+  [
+   "boom",
+   72.6
+  ],
+  [
+   "slam",
+   73.4
+  ]
+ ]
+}

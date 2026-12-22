@@ -356,5 +356,5 @@ window.draw=function(t,T){if(T===undefined)T=t;
   X.globalAlpha=.05;for(let k=0;k<160;k++){X.fillStyle=k%2?'#fff':'#000';X.fillRect(rnd(k+t*97)*W,rnd(k*3+t*31)*H,3,3);}X.globalAlpha=1;
   if(t<(TL.capEnd||71))drawCaps(X,T);
 };
-window.init=async function(tl){TL=tl;if(tl.script){await new Promise((ok,er)=>{const e=document.createElement('script');e.src=tl.script;e.onload=ok;e.onerror=er;document.body.appendChild(e);});}buildCaps();await document.fonts.load('700 80px Fredoka');await document.fonts.load('700 80px Caveat');return true;};
+window.init=async function(tl){TL=tl;if(tl.script){for(const src of [].concat(tl.script)){await new Promise((ok,er)=>{const e=document.createElement('script');e.src=src;e.onload=ok;e.onerror=er;document.body.appendChild(e);});}}buildCaps();await document.fonts.load('700 80px Fredoka');await document.fonts.load('700 80px Caveat');return true;};
 </script></body></html>
