@@ -325,7 +325,7 @@ function drawCaps(c,t){const cp=CAPS.find(k=>t>=k.t&&t<k.e);if(!cp)return;
     txt(c,w.w,0,0,84,w.k?'#ffd23f':'#fff',OL,16);c.restore();}x+=widths[i]+sp;});}
 
 // ---------- shake ----------
-function shake(t){let a=0;for(const [k,s] of TL.sfx){const amp={impact:26,boom:34,slam:22,thunder:14,glitch:8}[k];if(!amp||t<s)continue;const d=t-s;if(d>.6)continue;a+=amp*Math.exp(-d*8);}
+function shake(t){let a=0;for(const [k,s] of TL.sfx){const amp=(TL.shakeMap||{impact:26,boom:34,slam:22,thunder:14,glitch:8})[k];if(!amp||t<s)continue;const d=t-s;if(d>.6)continue;a+=amp*Math.exp(-d*8);}
   return [Math.sin(t*90)*a,Math.cos(t*77)*a];}
 
 // ---------- frame ----------
@@ -343,6 +343,12 @@ window.draw=function(t,T){if(T===undefined)T=t;
   const fx=S.fx?S.fx(lt):{};
   X.setTransform(1,0,0,1,0,0);X.filter=`${blur>0.5?`blur(${blur}px)`:''} ${fx.grey?`grayscale(${fx.grey})`:''}`.trim()||'none';
   X.drawImage(off,0,0);X.filter='none';
+  if(fx.ghost){const g=fx.ghost;X.globalCompositeOperation='screen';X.globalAlpha=.42;X.filter='sepia(1) saturate(6) hue-rotate(-50deg)';X.drawImage(off,-g,0);X.filter='sepia(1) saturate(6) hue-rotate(150deg)';X.drawImage(off,g,0);X.filter='none';X.globalAlpha=1;X.globalCompositeOperation='source-over';}
+  const bl=fx.bloom!==undefined?fx.bloom:(TL.bloom||0);
+  if(bl>0){if(!window.SMB){window.SMB=document.createElement('canvas');SMB.width=270;SMB.height=480;window.SMC=SMB.getContext('2d');}
+    SMC.filter='brightness(.75) contrast(2.4) saturate(1.4) blur(6px)';SMC.clearRect(0,0,270,480);SMC.drawImage(off,0,0,270,480);SMC.filter='none';
+    X.globalCompositeOperation='screen';X.globalAlpha=bl;X.drawImage(SMB,0,0,W,H);X.globalAlpha=1;X.globalCompositeOperation='source-over';}
+  if(S.over){X.save();S.over(X,lt,t);X.restore();}
   if(fx.red){X.fillStyle=`rgba(200,0,30,${fx.red})`;X.fillRect(0,0,W,H);}
   // vignette
   const vg=X.createRadialGradient(540,960,500,540,960,1250);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(0,0,0,.5)');X.fillStyle=vg;X.fillRect(0,0,W,H);

@@ -1,0 +1,812 @@
+{
+ "chapter": "eco1",
+ "script": [
+  "eco.js",
+  "e1.js"
+ ],
+ "fps": 30,
+ "crf": 15,
+ "preset": "slow",
+ "jpegq": 0.96,
+ "bloom": 0,
+ "duration": 75.6,
+ "capEnd": 74.1,
+ "shakeMap": {
+  "impact_big": 36,
+  "impact": 22,
+  "slam": 20,
+  "shockwave": 18,
+  "thunder": 10,
+  "glitch": 6,
+  "lockers": 10,
+  "bump": 10
+ },
+ "captions": [
+  {
+   "t": 0.15,
+   "e": 1.85,
+   "text": "Nesse mundo, cada vez que alguém grita o seu *nome..."
+  },
+  {
+   "t": 1.9,
+   "e": 3.5,
+   "text": "você fica mais *FORTE!"
+  },
+  {
+   "t": 3.8,
+   "e": 6.5,
+   "text": "Já eu... *nasci *sem *nome."
+  },
+  {
+   "t": 6.8,
+   "e": 9.2,
+   "text": "E quem não tem nome... *ninguém *pode *chamar."
+  },
+  {
+   "t": 9.5,
+   "e": 12.4,
+   "text": "Aqui, cada vez que dizem o seu nome, você ganha um *eco."
+  },
+  {
+   "t": 12.7,
+   "e": 15.9,
+   "text": "Cem ecos, você solta *faísca. Dez mil, levanta um *carro."
+  },
+  {
+   "t": 16.2,
+   "e": 18.5,
+   "text": "Um milhão... você *voa."
+  },
+  {
+   "t": 18.8,
+   "e": 21.4,
+   "text": "E os famosos? Viram *deuses."
+  },
+  {
+   "t": 21.8,
+   "e": 24.6,
+   "text": "Mas quem ninguém chama... vai *sumindo."
+  },
+  {
+   "t": 25.0,
+   "e": 28.0,
+   "text": "No orfanato, me chamavam de *\"ei, *você\"."
+  },
+  {
+   "t": 28.4,
+   "e": 31.0,
+   "text": "Dezesseis anos. *Zero *ecos."
+  },
+  {
+   "t": 31.4,
+   "e": 34.4,
+   "text": "Na escola tinha o *Breno. Doze mil ecos."
+  },
+  {
+   "t": 34.8,
+   "e": 37.6,
+   "text": "Ele me levantou no ar na frente da escola *inteira."
+  },
+  {
+   "t": 38.0,
+   "e": 40.8,
+   "text": "E perguntou: qual é o seu nome? Ah, é... *você *não *tem."
+  },
+  {
+   "t": 41.2,
+   "e": 44.0,
+   "text": "Então eu vou te dar *um."
+  },
+  {
+   "t": 44.35,
+   "e": 46.4,
+   "text": "*ZERO!"
+  },
+  {
+   "t": 46.8,
+   "e": 49.8,
+   "text": "E a escola inteira começou a *gritar."
+  },
+  {
+   "t": 50.2,
+   "e": 52.8,
+   "text": "Só uma garota não riu. A *Luna."
+  },
+  {
+   "t": 53.2,
+   "e": 56.4,
+   "text": "O vídeo bombou. *Três *milhões de pessoas falando esse apelido."
+  },
+  {
+   "t": 56.8,
+   "e": 59.6,
+   "text": "Naquela noite, eu senti uma coisa *queimando aqui dentro."
+  },
+  {
+   "t": 60.0,
+   "e": 62.6,
+   "text": "Porque esse mundo tem uma regra..."
+  },
+  {
+   "t": 62.95,
+   "e": 65.0,
+   "text": "*Nome *é *nome."
+  },
+  {
+   "t": 65.4,
+   "e": 68.4,
+   "text": "Eles me deram esse nome pra me *humilhar..."
+  },
+  {
+   "t": 68.8,
+   "e": 71.4,
+   "text": "mas agora, cada vez que gritam... eu fico *mais *forte."
+  },
+  {
+   "t": 71.8,
+   "e": 74.0,
+   "text": "Pode falar *de *novo."
+  }
+ ],
+ "sfx": [
+  [
+   "impact_big",
+   0.0
+  ],
+  [
+   "braam",
+   0.0
+  ],
+  [
+   "chant:LEO",
+   0.05
+  ],
+  [
+   "riser_short",
+   0.9
+  ],
+  [
+   "electric",
+   1.0
+  ],
+  [
+   "whoosh",
+   1.85
+  ],
+  [
+   "impact_big",
+   2.9
+  ],
+  [
+   "shockwave",
+   2.9
+  ],
+  [
+   "electric",
+   2.5
+  ],
+  [
+   "tapestop",
+   3.3
+  ],
+  [
+   "thunder",
+   4.65
+  ],
+  [
+   "heartbeat",
+   5.2
+  ],
+  [
+   "heartbeat",
+   6.0
+  ],
+  [
+   "whoosh_soft",
+   6.65
+  ],
+  [
+   "glitch_small",
+   8.1
+  ],
+  [
+   "glitch_small",
+   8.6
+  ],
+  [
+   "heartbeat",
+   7.2
+  ],
+  [
+   "heartbeat",
+   8.2
+  ],
+  [
+   "whoosh",
+   9.35
+  ],
+  [
+   "pop",
+   9.8
+  ],
+  [
+   "name_fly",
+   10.4
+  ],
+  [
+   "eco_ding",
+   11.35
+  ],
+  [
+   "whoosh",
+   12.55
+  ],
+  [
+   "spark",
+   13.0
+  ],
+  [
+   "electric",
+   13.2
+  ],
+  [
+   "eco_ding",
+   13.6
+  ],
+  [
+   "whoosh",
+   14.25
+  ],
+  [
+   "lift",
+   14.5
+  ],
+  [
+   "impact",
+   14.75
+  ],
+  [
+   "whoosh",
+   16.05
+  ],
+  [
+   "fly_by",
+   16.3
+  ],
+  [
+   "wind",
+   16.2
+  ],
+  [
+   "whoosh",
+   18.65
+  ],
+  [
+   "choir_swell",
+   18.7
+  ],
+  [
+   "chant:AUREA",
+   19.2
+  ],
+  [
+   "eco_ding",
+   20.3
+  ],
+  [
+   "whoosh",
+   21.65
+  ],
+  [
+   "wind_soft",
+   21.8
+  ],
+  [
+   "fade_shimmer",
+   22.6
+  ],
+  [
+   "whoosh",
+   24.85
+  ],
+  [
+   "pop",
+   25.25
+  ],
+  [
+   "eco_ding",
+   25.85
+  ],
+  [
+   "pop",
+   25.85
+  ],
+  [
+   "eco_ding",
+   26.45
+  ],
+  [
+   "pop",
+   26.8
+  ],
+  [
+   "sting_sad",
+   26.8
+  ],
+  [
+   "whoosh",
+   28.25
+  ],
+  [
+   "footsteps",
+   28.4
+  ],
+  [
+   "bump",
+   30.05
+  ],
+  [
+   "whoosh",
+   31.25
+  ],
+  [
+   "chant:BRENO",
+   31.4
+  ],
+  [
+   "slam",
+   32.25
+  ],
+  [
+   "lockers",
+   32.25
+  ],
+  [
+   "electric",
+   32.3
+  ],
+  [
+   "stinger",
+   31.55
+  ],
+  [
+   "whoosh",
+   34.65
+  ],
+  [
+   "lift",
+   34.9
+  ],
+  [
+   "electric",
+   35.0
+  ],
+  [
+   "crowd_laugh",
+   35.6
+  ],
+  [
+   "camera",
+   35.9
+  ],
+  [
+   "camera",
+   36.4
+  ],
+  [
+   "camera",
+   37.1
+  ],
+  [
+   "whoosh",
+   37.85
+  ],
+  [
+   "pop",
+   38.1
+  ],
+  [
+   "crowd_laugh",
+   39.6
+  ],
+  [
+   "pop",
+   39.6
+  ],
+  [
+   "riser_long",
+   41.3
+  ],
+  [
+   "heartbeat",
+   42.4
+  ],
+  [
+   "heartbeat",
+   43.2
+  ],
+  [
+   "heartbeat",
+   43.75
+  ],
+  [
+   "impact_big",
+   44.3
+  ],
+  [
+   "braam",
+   44.3
+  ],
+  [
+   "glitch",
+   44.35
+  ],
+  [
+   "impact_big",
+   45.05
+  ],
+  [
+   "slam",
+   45.05
+  ],
+  [
+   "crowd_gasp",
+   45.2
+  ],
+  [
+   "whoosh",
+   46.65
+  ],
+  [
+   "chant:ZERO",
+   46.75
+  ],
+  [
+   "crowd_laugh",
+   47.0
+  ],
+  [
+   "camera",
+   47.4
+  ],
+  [
+   "camera",
+   48.3
+  ],
+  [
+   "camera",
+   49.1
+  ],
+  [
+   "whoosh_soft",
+   50.05
+  ],
+  [
+   "sting_sad",
+   50.3
+  ],
+  [
+   "heartbeat",
+   51.4
+  ],
+  [
+   "whoosh",
+   53.05
+  ],
+  [
+   "notif_burst",
+   53.3
+  ],
+  [
+   "glitch",
+   55.0
+  ],
+  [
+   "zoom_out",
+   55.4
+  ],
+  [
+   "whoosh_soft",
+   56.65
+  ],
+  [
+   "notif",
+   56.85
+  ],
+  [
+   "notif",
+   57.07
+  ],
+  [
+   "notif",
+   57.29
+  ],
+  [
+   "notif",
+   57.51
+  ],
+  [
+   "notif",
+   57.73
+  ],
+  [
+   "notif",
+   57.95
+  ],
+  [
+   "heartbeat",
+   58.3
+  ],
+  [
+   "electric",
+   58.4
+  ],
+  [
+   "heartbeat",
+   58.9
+  ],
+  [
+   "heartbeat",
+   59.4
+  ],
+  [
+   "riser_long",
+   59.95
+  ],
+  [
+   "eco_ding",
+   60.9
+  ],
+  [
+   "eco_ding",
+   61.25
+  ],
+  [
+   "eco_ding",
+   61.6
+  ],
+  [
+   "glitch_small",
+   61.95
+  ],
+  [
+   "eco_ding",
+   61.95
+  ],
+  [
+   "glitch",
+   62.3
+  ],
+  [
+   "electric",
+   62.3
+  ],
+  [
+   "reverse",
+   62.1
+  ],
+  [
+   "impact_big",
+   62.9
+  ],
+  [
+   "braam",
+   62.9
+  ],
+  [
+   "shockwave",
+   62.9
+  ],
+  [
+   "shatter",
+   62.95
+  ],
+  [
+   "electric",
+   63.1
+  ],
+  [
+   "power_hum",
+   63.0
+  ],
+  [
+   "whoosh",
+   65.25
+  ],
+  [
+   "beam",
+   65.3
+  ],
+  [
+   "thunder",
+   65.6
+  ],
+  [
+   "whoosh",
+   66.95
+  ],
+  [
+   "impact",
+   67.0
+  ],
+  [
+   "glitch",
+   67.7
+  ],
+  [
+   "braam_low",
+   67.0
+  ],
+  [
+   "whoosh",
+   68.65
+  ],
+  [
+   "pop",
+   68.95
+  ],
+  [
+   "name_fly",
+   69.4
+  ],
+  [
+   "impact_big",
+   70.15
+  ],
+  [
+   "shockwave",
+   70.15
+  ],
+  [
+   "eco_ding",
+   70.15
+  ],
+  [
+   "crowd_gasp",
+   70.3
+  ],
+  [
+   "lockers",
+   70.15
+  ],
+  [
+   "drone_dark",
+   71.7
+  ],
+  [
+   "heartbeat",
+   72.4
+  ],
+  [
+   "heartbeat",
+   73.2
+  ],
+  [
+   "power_hum_short",
+   72.0
+  ],
+  [
+   "impact_big",
+   74.15
+  ],
+  [
+   "sub_drop",
+   74.2
+  ]
+ ],
+ "score": [
+  [
+   "hype",
+   0,
+   3.3,
+   150
+  ],
+  [
+   "sad",
+   3.6,
+   9.3,
+   0
+  ],
+  [
+   "groove",
+   9.3,
+   21.6,
+   96
+  ],
+  [
+   "sad",
+   21.6,
+   31.2,
+   0
+  ],
+  [
+   "tension",
+   31.2,
+   44.1,
+   140
+  ],
+  [
+   "chant",
+   46.6,
+   50.0,
+   120
+  ],
+  [
+   "sadlp",
+   50.0,
+   53.0,
+   0
+  ],
+  [
+   "viral",
+   53.0,
+   56.6,
+   150
+  ],
+  [
+   "build",
+   56.6,
+   62.85,
+   0
+  ],
+  [
+   "epic",
+   62.85,
+   71.6,
+   150
+  ],
+  [
+   "drone",
+   71.6,
+   74.15,
+   0
+  ]
+ ],
+ "amb": [
+  [
+   "crowd_stadium",
+   0,
+   3.3
+  ],
+  [
+   "rain",
+   3.6,
+   9.3
+  ],
+  [
+   "city",
+   9.3,
+   21.6
+  ],
+  [
+   "park",
+   21.6,
+   24.9
+  ],
+  [
+   "rain_in",
+   24.9,
+   28.3
+  ],
+  [
+   "hall",
+   28.3,
+   53.0
+  ],
+  [
+   "rain_in",
+   56.6,
+   65.3
+  ],
+  [
+   "city_night",
+   65.3,
+   66.9
+  ],
+  [
+   "hall",
+   68.7,
+   71.6
+  ]
+ ]
+}
