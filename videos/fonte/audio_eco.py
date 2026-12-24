@@ -387,6 +387,7 @@ def timp_roll(d):
     t = tt(d); s = lp(noise(d), 180, 4) * (.3 + .7 * (t / d) ** 2) * 2.0; return s + np.sin(2 * np.pi * 65 * t) * .2 * (t / d) ** 2
 CHN = {'C': (60, 64, 67), 'Am': (57, 60, 64), 'F': (53, 57, 60), 'G': (55, 59, 62), 'Em': (52, 55, 59), 'Dm': (50, 53, 57)}
 def natal_section(kind, d, bpm):
+    if kind == 'n_storm': return n_storm_section(d)
     out = np.zeros((2, int(d * SR) + 3 * SR))
     def P(sig, t, g=1., pan=0.):
         if t * SR >= out.shape[1]: return
@@ -442,6 +443,15 @@ def natal_section(kind, d, bpm):
         for k, n in enumerate((72, 76, 79, 84, 79, 76, 72, 84)): P(celesta(note(n), 2.0), .3 + k * .45, .5, (-.4, .4)[k % 2])
         P(bell(note(84), 3.0) * .5, 3.2, .6)
     return out
+
+def n_storm_section(d):
+    out = np.zeros((2, int(d * SR) + 3 * SR)); t = tt(d); B = 60 / 120
+    dr = sum(osc(note(n), d, 'saw') for n in (38, 45, 50)) * (1 + np.sin(2 * np.pi * 10 * t)) / 6
+    dr = lp(dr, 700) * .5; out[0, :len(dr)] += dr; out[1, :len(dr)] += dr
+    for k in range(int(d / B) + 1):
+        i = int(k * B * SR); tk = taiko() * (.5 if k % 2 else .8); j = min(out.shape[1], i + len(tk)); out[:, i:j] += tk[:j - i] * .5
+        if k % 2: p = pizz(note([62, 65, 63, 61][(k // 2) % 4]), .3) * .6; j = min(out.shape[1], i + len(p)); out[:, i:j] += p[:j - i]
+    return out
 def natal_amb(kind, d):
     t = tt(d)
     if kind == 'wind_out':
@@ -450,6 +460,9 @@ def natal_amb(kind, d):
         return s
     if kind == 'fire':
         s = lp(noise(d), 400) * .25; cr = (rng.random(len(t)) < .0012).astype(float); s += bp(np.convolve(cr, np.exp(-np.arange(200) / 30), 'same') * rng.uniform(-1, 1, len(t)), 1500, 6000) * 2.5
+        return s
+    if kind == 'storm':
+        s = sweep_bp(noise(d), 200, 1400, .4, 12) * (.7 + .3 * np.sin(2 * np.pi * .3 * t)) * .5 + lp(noise(d), 120) * .4
         return s
     if kind == 'room': return lp(noise(d), 300) * .08 + np.sin(2 * np.pi * 60 * t) * .01
     return amb(kind, d)
@@ -526,7 +539,7 @@ NATAL_SFX = {'jingle': (jingle, .55, .2), 'whoosh_long': (lambda: whoosh(1.2, 30
   'crash_snow': (crash_snow, 1.0, .25), 'boing': (boing, .5, .15), 'twinkle': (twinkle, .45, .35), 'sting_cute': (sting_cute, .5, .2), 'ding_soft': (lambda: celesta(note(84), 1.2), .5, .3),
   'pencil': (pencil, .5, .05), 'magic_up': (magic_up, .55, .35), 'snow_steps': (snow_steps, .6, .05), 'tick_tock': (tick_tock, .5, .1), 'page_flip': (page_flip, .5, .1),
   'chime_big': (chime_big, .5, .4), 'magic_swirl': (magic_swirl, .55, .3), 'slurp': (slurp, .5, .05), 'giggle': (giggle, .45, .15), 'poof': (poof, .7, .15), 'meow': (meow, .45, .15),
-  'sizzle': (sizzle, .5, .05), 'tiptoe': (tiptoe, .45, .2), 'empty_sack': (empty_sack, .5, .2), 'magic_burst': (magic_burst, .75, .35), 'crash_soft': (crash_soft, .6, .15), 'bell_ring': (bell_ring, .6, .35)}
+  'sizzle': (sizzle, .5, .05), 'tiptoe': (tiptoe, .45, .2), 'empty_sack': (empty_sack, .5, .2), 'magic_burst': (magic_burst, .75, .35), 'crash_soft': (crash_soft, .6, .15), 'bell_ring': (bell_ring, .6, .35), 'riser': (lambda: timp_roll(2.0) * .8 + np.pad(hp(sweep_bp(noise(2.0), 400, 6000, .3), 300) * np.linspace(0, 1, int(2.0 * SR)) * .4, (0, 0)), .6, .2)}
 
 # ---------- build ----------
 for kind, a, b, bpm in TL.get('score', []):

@@ -6,162 +6,228 @@
   "n1.js"
  ],
  "fps": 30,
- "crf": 16,
+ "crf": 17,
  "preset": "slow",
- "jpegq": 0.95,
+ "jpegq": 0.94,
  "bloom": 0.25,
- "duration": 121.0,
- "capEnd": 119.3,
+ "duration": 178.9,
+ "capEnd": 177.20000000000002,
  "shakeMap": {
   "crash_snow": 28,
   "crash_soft": 10,
-  "magic_burst": 10
+  "magic_burst": 12,
+  "thunder": 14
  },
  "captions": [
   {
    "t": 0.2,
-   "e": 3.4,
+   "e": 3.35,
    "text": "Na véspera de Natal, o Papai Noel caiu... *no *meu *quintal."
   },
   {
-   "t": 3.7,
-   "e": 6.4,
+   "t": 3.75,
+   "e": 6.35,
    "text": "E eu tinha só *nove *anos."
   },
   {
-   "t": 6.8,
-   "e": 10.2,
-   "text": "Meu nome é *Bento. Eu moro com a minha *vó *Dita."
+   "t": 6.75,
+   "e": 10.55,
+   "text": "Eu moro com a minha *vó *Dita. Ela costura pros vizinhos *a *noite *inteira."
   },
   {
-   "t": 10.6,
-   "e": 14.0,
-   "text": "A gente não tinha muito. A nossa árvore tinha *três *bolinhas."
+   "t": 10.95,
+   "e": 14.75,
+   "text": "Os óculos dela são colados com *fita. Ela nunca compra nada *pra *ela."
   },
   {
-   "t": 14.4,
-   "e": 18.4,
-   "text": "Naquele ano, eu escrevi pro Papai Noel. Mas não pedi *nada *pra *mim."
+   "t": 15.15,
+   "e": 19.35,
+   "text": "Na minha carta, eu pedi *óculos *novos pra ela... e presentes pras crianças do *hospital."
   },
   {
-   "t": 18.8,
-   "e": 22.0,
-   "text": "Eu pedi pra *minha *vó... e pras crianças do *hospital."
+   "t": 19.75,
+   "e": 22.75,
+   "text": "Pra mim, eu não pedi *nada."
   },
   {
-   "t": 22.4,
-   "e": 25.6,
-   "text": "E agora ele tava ali. No meu quintal. *De *verdade."
+   "t": 23.15,
+   "e": 26.75,
+   "text": "Naquela noite, apareceu no céu uma nevasca *cinza... e *gelada."
   },
   {
-   "t": 26.0,
-   "e": 29.6,
-   "text": "Com o pé *torcido... e a rena *tonta."
+   "t": 27.15,
+   "e": 30.35,
+   "text": "Um raio acertou o trenó *em *cheio."
   },
   {
-   "t": 30.0,
-   "e": 33.6,
-   "text": "E faltavam *oito *horas pra entregar os presentes do *mundo *inteiro."
+   "t": 30.75,
+   "e": 34.35,
+   "text": "Eu corri pro quintal. O trenó tava *quebrado, e a rena *Pipoca, tonta."
   },
   {
-   "t": 34.0,
-   "e": 37.8,
+   "t": 34.75,
+   "e": 38.55,
+   "text": "E o Papai Noel tava com o pé *torcido. Ele não conseguia *nem *levantar."
+  },
+  {
+   "t": 38.95,
+   "e": 42.55,
+   "text": "A nevasca rasgou o saco, e as cartas voaram *pra *todo *lado."
+  },
+  {
+   "t": 42.95,
+   "e": 46.95,
+   "text": "Eu peguei uma do chão. Era de um menino chamado *Davi."
+  },
+  {
+   "t": 47.35,
+   "e": 51.95,
+   "text": "Ele disse: se eu não entregar até o sol nascer, as crianças do mundo inteiro vão ficar *sem *presente."
+  },
+  {
+   "t": 52.35,
+   "e": 56.15,
+   "text": "Vão acordar achando que *ninguém *lembrou *delas."
+  },
+  {
+   "t": 56.55,
+   "e": 59.75,
+   "text": "E faltavam só *oito *horas."
+  },
+  {
+   "t": 60.15,
+   "e": 63.75,
    "text": "Aí o livro dourado dele começou a *brilhar..."
   },
   {
-   "t": 38.2,
-   "e": 41.4,
+   "t": 64.15,
+   "e": 67.35,
    "text": "em cima da *minha *carta."
   },
   {
-   "t": 41.8,
-   "e": 45.4,
-   "text": "Ele sorriu e disse: quem pede pros outros tem o coração *do *tamanho *do *meu."
+   "t": 67.75,
+   "e": 71.75,
+   "text": "Só quem pede pros outros pode usar o gorro dele. E eu *podia."
   },
   {
-   "t": 45.8,
-   "e": 49.6,
+   "t": 72.15,
+   "e": 75.95,
    "text": "Ele colocou o gorro na minha cabeça... e eu *virei *o *Papai *Noel."
   },
   {
-   "t": 50.0,
-   "e": 53.8,
-   "text": "Com a elfa *Nina e a rena *Pipoca, a gente decolou."
+   "t": 76.35,
+   "e": 80.15,
+   "text": "Mas o gorro tinha regras. Primeira: entregar tudo antes do *sol *nascer."
   },
   {
-   "t": 54.2,
-   "e": 58.0,
-   "text": "Primeiro, a minha cidade. Um presente em *cada *chaminé."
+   "t": 80.55,
+   "e": 84.55,
+   "text": "Segunda: *ninguém *pode *te *ver. Terceira: *um *presente pra cada criança."
   },
   {
-   "t": 58.4,
-   "e": 62.4,
+   "t": 84.95,
+   "e": 89.15,
+   "text": "A elfa *Nina saiu da neve e consertou o trenó. A Pipoca me deu uma *lambida."
+  },
+  {
+   "t": 89.55,
+   "e": 93.15,
+   "text": "E a gente decolou! Primeiro, a minha cidade."
+  },
+  {
+   "t": 93.55,
+   "e": 97.15,
    "text": "Descer pela chaminé é bem mais *apertado do que parece."
   },
   {
-   "t": 62.8,
-   "e": 66.8,
-   "text": "Depois o mundo inteiro. No Rio, tava *quarenta *graus!"
+   "t": 97.55,
+   "e": 101.15,
+   "text": "Depois, o mundo. No Rio, tava *quarenta *graus!"
   },
   {
-   "t": 67.2,
-   "e": 71.0,
-   "text": "Em todo lugar, criancinhas *dormindo e sonhando."
+   "t": 101.55,
+   "e": 105.35,
+   "text": "Mas a nevasca *voltou. Ela queria *apagar *o *Natal."
   },
   {
-   "t": 71.4,
-   "e": 75.4,
-   "text": "No hospital, uma menina *acordou. Ela disse: você é *pequenininho!"
+   "t": 105.75,
+   "e": 109.75,
+   "text": "Eu gritei: *vai, *Pipoca! E a gente atravessou *a *tempestade."
   },
   {
-   "t": 75.8,
-   "e": 79.8,
-   "text": "Ela não pediu brinquedo. Pediu pra mãe dela *não *ficar *triste."
+   "t": 110.15,
+   "e": 113.95,
+   "text": "Casa por casa, o mundo inteiro foi *acendendo."
   },
   {
-   "t": 80.2,
-   "e": 84.0,
-   "text": "Só que o saco ficou *vazio. E ainda faltava *uma *criança: o *Davi."
+   "t": 114.35,
+   "e": 118.15,
+   "text": "No hospital, uma menina *acordou... e *me *viu."
   },
   {
-   "t": 84.4,
-   "e": 88.4,
-   "text": "Só sobrou um presente... e ele tinha *o *meu *nome."
+   "t": 118.55,
+   "e": 122.35,
+   "text": "A Nina gritou. Se alguém me visse, *a *magia *sumia."
   },
   {
-   "t": 88.8,
-   "e": 92.6,
-   "text": "Eu olhei pro Davi... e deixei o meu presente *pra *ele."
+   "t": 122.75,
+   "e": 127.35,
+   "text": "Mas a Lia só pediu que a mãe dela *não *ficasse *triste. E o gorro *brilhou *mais *forte."
   },
   {
-   "t": 93.0,
-   "e": 97.2,
-   "text": "Na mesma hora, o saco *brilhou... e a cidade inteira *acendeu."
+   "t": 127.75,
+   "e": 131.75,
+   "text": "O sol já tava nascendo. O saco, *vazio. E ainda faltava *o *Davi."
   },
   {
-   "t": 97.6,
-   "e": 101.4,
-   "text": "A gente voltou pra casa no *último *minuto."
+   "t": 132.15,
+   "e": 135.75,
+   "text": "Só sobrou um presente... *com *o *meu *nome."
   },
   {
-   "t": 101.8,
-   "e": 105.8,
-   "text": "O Papai Noel me abraçou e disse: o Natal nunca foi sobre *ganhar."
+   "t": 136.15,
+   "e": 139.95,
+   "text": "O Davi tava sozinho, esperando alguém *lembrar *dele."
   },
   {
-   "t": 106.2,
-   "e": 110.2,
-   "text": "De manhã, a minha vó ganhou o presente *que *eu *pedi."
+   "t": 140.35,
+   "e": 144.35,
+   "text": "Eu deixei o meu presente pra ele, com um bilhete: *eu *lembrei *de *você."
   },
   {
-   "t": 110.6,
-   "e": 114.6,
-   "text": "E no meu bolso tinha um *sininho... que toca *sozinho."
+   "t": 144.75,
+   "e": 148.95,
+   "text": "Na mesma hora, o saco *brilhou... e o céu inteiro *acendeu."
   },
   {
-   "t": 115.0,
-   "e": 119.2,
-   "text": "Então, se hoje à noite você ouvir um sininho... *olha *pro *céu."
+   "t": 149.35,
+   "e": 153.15,
+   "text": "A gente pousou em casa no *último *segundo, com o sol nascendo."
+  },
+  {
+   "t": 153.55,
+   "e": 158.55,
+   "text": "O Papai Noel me abraçou e disse: o Natal nunca foi sobre *ganhar. É sobre *lembrar *dos *outros."
+  },
+  {
+   "t": 158.95,
+   "e": 163.15,
+   "text": "De manhã, a minha vó ganhou *óculos *novos. E chorou *de *alegria."
+  },
+  {
+   "t": 163.55,
+   "e": 167.55,
+   "text": "E no meu bolso tinha um *sininho dourado... que *toca *sozinho."
+  },
+  {
+   "t": 167.95,
+   "e": 171.95,
+   "text": "Dizem que ele só toca quando o Natal *precisa *de *alguém."
+  },
+  {
+   "t": 172.35,
+   "e": 177.15,
+   "text": "Então, se hoje à noite você ouvir um sininho... talvez seja *a *sua *vez."
   }
  ],
  "sfx": [
@@ -190,451 +256,685 @@
    2.6
   ],
   [
+   "whoosh_soft",
+   3.45
+  ],
+  [
+   "whoosh_soft",
+   6.45
+  ],
+  [
+   "whoosh_soft",
+   10.65
+  ],
+  [
+   "whoosh_soft",
+   14.85
+  ],
+  [
+   "whoosh_soft",
+   19.45
+  ],
+  [
+   "whoosh_soft",
+   22.85
+  ],
+  [
+   "whoosh_soft",
+   26.85
+  ],
+  [
+   "whoosh_soft",
+   30.45
+  ],
+  [
+   "whoosh_soft",
+   34.45
+  ],
+  [
+   "whoosh_soft",
+   38.65
+  ],
+  [
+   "whoosh_soft",
+   42.65
+  ],
+  [
+   "whoosh_soft",
+   47.05
+  ],
+  [
+   "whoosh_soft",
+   52.05
+  ],
+  [
+   "whoosh_soft",
+   56.25
+  ],
+  [
+   "whoosh_soft",
+   59.85
+  ],
+  [
+   "whoosh_soft",
+   63.85
+  ],
+  [
+   "whoosh_soft",
+   67.45
+  ],
+  [
+   "whoosh_soft",
+   71.85
+  ],
+  [
+   "whoosh_soft",
+   76.05
+  ],
+  [
+   "whoosh_soft",
+   80.25
+  ],
+  [
+   "whoosh_soft",
+   84.65
+  ],
+  [
+   "whoosh_soft",
+   89.25
+  ],
+  [
+   "whoosh_soft",
+   93.25
+  ],
+  [
+   "whoosh_soft",
+   97.25
+  ],
+  [
+   "whoosh_soft",
+   101.25
+  ],
+  [
+   "whoosh_soft",
+   105.45
+  ],
+  [
+   "whoosh_soft",
+   109.85
+  ],
+  [
+   "whoosh_soft",
+   114.05
+  ],
+  [
+   "whoosh_soft",
+   118.25
+  ],
+  [
+   "whoosh_soft",
+   122.45
+  ],
+  [
+   "whoosh_soft",
+   127.45
+  ],
+  [
+   "whoosh_soft",
+   131.85
+  ],
+  [
+   "whoosh_soft",
+   135.85
+  ],
+  [
+   "whoosh_soft",
+   140.05
+  ],
+  [
+   "whoosh_soft",
+   144.45
+  ],
+  [
+   "whoosh_soft",
+   149.05
+  ],
+  [
+   "whoosh_soft",
+   153.25
+  ],
+  [
+   "whoosh_soft",
+   158.65
+  ],
+  [
+   "whoosh_soft",
+   163.25
+  ],
+  [
+   "whoosh_soft",
+   167.65
+  ],
+  [
+   "whoosh_soft",
+   172.05
+  ],
+  [
    "sting_cute",
-   3.6
-  ],
-  [
-   "whoosh_soft",
-   3.55
+   3.5
   ],
   [
    "pop",
-   7.0
+   6.75
   ],
   [
    "pop",
-   8.2
-  ],
-  [
-   "whoosh_soft",
-   10.35
-  ],
-  [
-   "ding_soft",
-   10.6
-  ],
-  [
-   "ding_soft",
-   11.6
-  ],
-  [
-   "ding_soft",
-   12.6
-  ],
-  [
-   "pencil",
-   14.5
-  ],
-  [
-   "whoosh_soft",
-   14.15
-  ],
-  [
-   "magic_up",
-   18.8
-  ],
-  [
-   "twinkle",
-   19.8
-  ],
-  [
-   "whoosh_soft",
-   22.15
-  ],
-  [
-   "snow_steps",
-   22.3
-  ],
-  [
-   "boing",
-   25.85
-  ],
-  [
-   "pop",
-   26.2
-  ],
-  [
-   "pop",
-   27.6
+   7.75
   ],
   [
    "tick_tock",
-   29.8
-  ],
-  [
-   "whoosh_soft",
-   29.75
-  ],
-  [
-   "magic_up",
-   33.9
-  ],
-  [
-   "page_flip",
-   34.0
-  ],
-  [
-   "page_flip",
-   34.35
-  ],
-  [
-   "page_flip",
-   34.7
-  ],
-  [
-   "page_flip",
-   35.0
-  ],
-  [
-   "page_flip",
-   35.35
-  ],
-  [
-   "page_flip",
-   35.7
-  ],
-  [
-   "page_flip",
-   36.0
-  ],
-  [
-   "chime_big",
-   37.1
-  ],
-  [
-   "twinkle",
-   38.1
-  ],
-  [
-   "whoosh_soft",
-   39.8
+   6.8
   ],
   [
    "pop",
-   41.8
-  ],
-  [
-   "pop",
-   43.6
-  ],
-  [
-   "whoosh_soft",
-   45.55
-  ],
-  [
-   "magic_swirl",
-   46.6
-  ],
-  [
-   "chime_big",
-   47.2
-  ],
-  [
-   "jingle",
-   47.25
-  ],
-  [
-   "whoosh_soft",
-   49.75
-  ],
-  [
-   "boing",
-   49.9
-  ],
-  [
-   "pop",
-   50.6
-  ],
-  [
-   "slurp",
-   51.0
-  ],
-  [
-   "giggle",
-   51.2
-  ],
-  [
-   "magic_up",
-   52.0
-  ],
-  [
-   "jingle",
-   53.9
-  ],
-  [
-   "whoosh_long",
-   54.1
-  ],
-  [
-   "twinkle",
-   55.5
-  ],
-  [
-   "twinkle",
-   56.1
-  ],
-  [
-   "twinkle",
-   56.7
-  ],
-  [
-   "twinkle",
-   57.3
-  ],
-  [
-   "whoosh_soft",
-   58.15
-  ],
-  [
-   "falling_short",
-   58.2
-  ],
-  [
-   "poof",
-   58.7
-  ],
-  [
-   "meow",
-   59.0
-  ],
-  [
-   "pop",
-   61.0
-  ],
-  [
-   "whoosh_long",
-   62.6
-  ],
-  [
-   "jingle",
-   63.0
-  ],
-  [
-   "sizzle",
-   64.0
-  ],
-  [
-   "whoosh_soft",
-   66.95
-  ],
-  [
-   "twinkle",
-   67.4
-  ],
-  [
-   "twinkle",
-   67.9
-  ],
-  [
-   "twinkle",
-   68.4
-  ],
-  [
-   "whoosh_soft",
-   71.15
-  ],
-  [
-   "tiptoe",
-   71.3
-  ],
-  [
-   "pop",
-   72.8
-  ],
-  [
-   "giggle",
-   74.0
-  ],
-  [
-   "whoosh_soft",
-   75.55
-  ],
-  [
-   "chime_big",
-   78.2
-  ],
-  [
-   "whoosh_soft",
-   79.95
-  ],
-  [
-   "empty_sack",
-   80.2
-  ],
-  [
-   "pop",
-   80.7
-  ],
-  [
-   "sting_sad",
-   82.8
-  ],
-  [
-   "whoosh_soft",
-   84.15
-  ],
-  [
-   "wind_soft",
-   84.3
-  ],
-  [
-   "whoosh_soft",
-   88.55
+   11.25
   ],
   [
    "ding_soft",
-   90.3
+   13.0
   ],
   [
-   "magic_burst",
-   92.8
-  ],
-  [
-   "chime_big",
-   92.85
-  ],
-  [
-   "jingle",
-   93.0
-  ],
-  [
-   "twinkle",
-   94.0
-  ],
-  [
-   "twinkle",
-   94.8
-  ],
-  [
-   "twinkle",
-   95.6
-  ],
-  [
-   "twinkle",
-   96.4
-  ],
-  [
-   "whoosh_long",
-   97.4
-  ],
-  [
-   "jingle",
-   97.6
-  ],
-  [
-   "crash_soft",
-   99.8
-  ],
-  [
-   "whoosh_soft",
-   101.55
+   "pencil",
+   15.2
   ],
   [
    "magic_up",
-   104.0
+   19.7
   ],
   [
-   "whoosh_soft",
-   105.95
+   "wind_soft",
+   22.9
+  ],
+  [
+   "thunder",
+   24.7
+  ],
+  [
+   "thunder",
+   28.1
+  ],
+  [
+   "crash_snow",
+   28.1
+  ],
+  [
+   "falling",
+   28.2
+  ],
+  [
+   "snow_steps",
+   30.6
+  ],
+  [
+   "boing",
+   34.8
   ],
   [
    "pop",
-   107.2
+   36.6
   ],
   [
-   "twinkle",
-   107.3
+   "wind_soft",
+   38.7
   ],
   [
-   "whoosh_soft",
-   110.35
+   "page_flip",
+   39.3
   ],
   [
-   "bell_ring",
-   111.6
+   "page_flip",
+   40.1
   ],
   [
-   "bell_ring",
-   112.2
+   "page_flip",
+   40.9
   ],
   [
-   "bell_ring",
-   112.8
+   "ding_soft",
+   43.0
   ],
   [
-   "jingle",
-   113.0
+   "sting_sad",
+   45.7
   ],
   [
-   "whoosh_soft",
-   114.75
+   "pop",
+   47.3
   ],
   [
-   "jingle",
-   115.0
+   "sting_sad",
+   49.6
+  ],
+  [
+   "empty_sack",
+   52.5
+  ],
+  [
+   "tick_tock",
+   56.3
+  ],
+  [
+   "magic_up",
+   60.0
+  ],
+  [
+   "page_flip",
+   60.1
+  ],
+  [
+   "page_flip",
+   60.43
+  ],
+  [
+   "page_flip",
+   60.76
+  ],
+  [
+   "page_flip",
+   61.09
+  ],
+  [
+   "page_flip",
+   61.42
+  ],
+  [
+   "page_flip",
+   61.75
+  ],
+  [
+   "page_flip",
+   62.08
+  ],
+  [
+   "page_flip",
+   62.41
+  ],
+  [
+   "page_flip",
+   62.74
   ],
   [
    "chime_big",
-   116.2
+   63.2
   ],
   [
    "twinkle",
-   116.4
+   64.0
+  ],
+  [
+   "pop",
+   67.7
+  ],
+  [
+   "pop",
+   69.7
+  ],
+  [
+   "magic_swirl",
+   72.0
+  ],
+  [
+   "chime_big",
+   73.5
+  ],
+  [
+   "jingle",
+   73.55
+  ],
+  [
+   "magic_up",
+   76.1
+  ],
+  [
+   "ding_soft",
+   77.5
+  ],
+  [
+   "ding_soft",
+   80.6
+  ],
+  [
+   "ding_soft",
+   81.7
+  ],
+  [
+   "poof",
+   84.7
+  ],
+  [
+   "boing",
+   84.8
+  ],
+  [
+   "pop",
+   85.5
+  ],
+  [
+   "slurp",
+   85.9
+  ],
+  [
+   "giggle",
+   86.1
+  ],
+  [
+   "magic_up",
+   86.9
+  ],
+  [
+   "whoosh_long",
+   88.3
+  ],
+  [
+   "jingle",
+   89.3
+  ],
+  [
+   "twinkle",
+   90.8
+  ],
+  [
+   "twinkle",
+   91.4
+  ],
+  [
+   "twinkle",
+   92.0
+  ],
+  [
+   "falling_short",
+   93.3
+  ],
+  [
+   "poof",
+   93.8
+  ],
+  [
+   "meow",
+   94.1
+  ],
+  [
+   "pop",
+   96.0
+  ],
+  [
+   "jingle",
+   97.5
+  ],
+  [
+   "sizzle",
+   98.3
+  ],
+  [
+   "thunder",
+   101.4
+  ],
+  [
+   "wind_soft",
+   101.3
+  ],
+  [
+   "thunder",
+   103.3
+  ],
+  [
+   "pop",
+   102.7
+  ],
+  [
+   "riser",
+   105.5
+  ],
+  [
+   "magic_burst",
+   107.5
+  ],
+  [
+   "jingle",
+   107.6
+  ],
+  [
+   "twinkle",
+   110.3
+  ],
+  [
+   "twinkle",
+   111.1
+  ],
+  [
+   "twinkle",
+   111.9
+  ],
+  [
+   "tiptoe",
+   114.2
+  ],
+  [
+   "pop",
+   115.6
+  ],
+  [
+   "giggle",
+   117.0
+  ],
+  [
+   "glitch",
+   118.4
+  ],
+  [
+   "pop",
+   118.6
+  ],
+  [
+   "glitch",
+   120.5
+  ],
+  [
+   "chime_big",
+   125.4
+  ],
+  [
+   "magic_up",
+   125.9
+  ],
+  [
+   "empty_sack",
+   127.7
+  ],
+  [
+   "pop",
+   128.9
+  ],
+  [
+   "sting_sad",
+   130.1
+  ],
+  [
+   "twinkle",
+   133.1
+  ],
+  [
+   "wind_soft",
+   135.9
+  ],
+  [
+   "ding_soft",
+   141.9
+  ],
+  [
+   "pop",
+   142.1
+  ],
+  [
+   "magic_burst",
+   144.5
+  ],
+  [
+   "chime_big",
+   144.55
+  ],
+  [
+   "jingle",
+   144.7
+  ],
+  [
+   "twinkle",
+   145.5
+  ],
+  [
+   "twinkle",
+   146.3
+  ],
+  [
+   "twinkle",
+   147.1
+  ],
+  [
+   "twinkle",
+   147.9
+  ],
+  [
+   "whoosh_long",
+   149.1
+  ],
+  [
+   "jingle",
+   149.3
+  ],
+  [
+   "crash_soft",
+   151.5
+  ],
+  [
+   "magic_up",
+   155.9
+  ],
+  [
+   "pop",
+   160.1
+  ],
+  [
+   "twinkle",
+   160.2
+  ],
+  [
+   "bell_ring",
+   164.5
+  ],
+  [
+   "bell_ring",
+   165.1
+  ],
+  [
+   "bell_ring",
+   165.7
+  ],
+  [
+   "jingle",
+   165.9
+  ],
+  [
+   "bell_ring",
+   168.3
+  ],
+  [
+   "jingle",
+   168.7
+  ],
+  [
+   "jingle",
+   172.3
+  ],
+  [
+   "chime_big",
+   173.5
+  ],
+  [
+   "twinkle",
+   173.7
   ]
  ],
  "score": [
   [
    "n_mystery",
    0,
-   3.55,
+   3.5,
    0
   ],
   [
    "n_cozy",
-   3.6,
-   22.2,
+   3.5,
+   22.9,
    0
   ],
   [
-   "n_bounce",
-   22.2,
-   33.8,
-   0
-  ],
-  [
-   "n_wonder",
-   33.8,
-   49.8,
-   0
-  ],
-  [
-   "n_fly",
-   49.8,
-   71.2,
+   "n_storm",
+   22.9,
+   42.7,
    0
   ],
   [
    "n_tender",
-   71.2,
-   92.8,
+   42.7,
+   59.9,
+   0
+  ],
+  [
+   "n_wonder",
+   59.9,
+   84.7,
+   0
+  ],
+  [
+   "n_fly",
+   84.7,
+   101.3,
+   0
+  ],
+  [
+   "n_storm",
+   101.3,
+   105.5,
+   0
+  ],
+  [
+   "n_fly",
+   105.5,
+   114.1,
+   0
+  ],
+  [
+   "n_tender",
+   114.1,
+   144.5,
    0
   ],
   [
    "n_magic",
-   92.8,
-   106.0,
+   144.5,
+   158.7,
    0
   ],
   [
    "n_cozy",
-   106.0,
-   114.8,
+   158.7,
+   167.7,
    0
   ],
   [
    "n_finale",
-   114.8,
-   119.6,
+   167.7,
+   177.5,
    0
   ]
  ],
@@ -642,57 +942,67 @@
   [
    "wind_out",
    0,
-   3.6
+   6.5
   ],
   [
    "fire",
-   6.6,
-   18.6
+   6.5,
+   19.5
+  ],
+  [
+   "storm",
+   19.5,
+   42.7
   ],
   [
    "wind_out",
-   18.6,
-   58.2
+   42.7,
+   89.3
   ],
   [
    "fire",
-   58.2,
-   62.6
+   93.3,
+   97.3
   ],
   [
    "wind_out",
-   62.6,
-   71.2
+   97.3,
+   101.3
+  ],
+  [
+   "storm",
+   101.3,
+   109.9
   ],
   [
    "room",
-   71.2,
-   80.0
+   114.1,
+   127.5
   ],
   [
    "wind_out",
-   80.0,
-   88.6
+   127.5,
+   140.1
   ],
   [
    "room",
-   88.6,
-   92.8
+   140.1,
+   144.5
   ],
   [
    "wind_out",
-   92.8,
-   106.0
+   144.5,
+   158.7
   ],
   [
    "fire",
-   106.0,
-   114.8
+   158.7,
+   167.7
   ],
   [
    "wind_out",
-   114.8,
-   119.4
+   167.7,
+   177.3
   ]
  ]
 }
