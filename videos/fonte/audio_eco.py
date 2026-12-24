@@ -361,12 +361,179 @@ def section(kind, d, bpm):
         P(pad([note(33), note(40), note(45)], d, 500, .4), 0, .9); P(bell(note(88), 2.5) * .15, .5, 1)
     return out
 
+# ---------- NATAL: instrumentos ----------
+def mbox(f, d=1.2):
+    t = tt(d); s = np.zeros_like(t)
+    for r, a, k in ((1, 1, 3.5), (3.0, .35, 7), (5.2, .15, 12), (7.1, .08, 18)): s += np.sin(2 * np.pi * f * r * t) * a * np.exp(-t * k)
+    return s * adsr(len(t), .002) * .45
+def celesta(f, d=1.4):
+    t = tt(d); return (np.sin(2 * np.pi * f * t) + .4 * np.sin(2 * np.pi * f * 4 * t) * np.exp(-t * 6)) * np.exp(-t * 3) * adsr(len(t), .002) * .4
+def pizz(f, d=.45):
+    t = tt(d); s = np.zeros_like(t)
+    for k in range(1, 7): s += np.sin(2 * np.pi * f * k * t) / k ** 1.4 * np.exp(-t * (9 + k * 3))
+    return s * .55
+def sleighbells(d=.18, g=1.):
+    t = tt(d); s = np.zeros_like(t)
+    for k in range(6):
+        o = rng.uniform(0, .03); m = t >= o
+        for f in (5200, 6900, 8800): s[m] += np.sin(2 * np.pi * f * rng.uniform(.97, 1.03) * (t[m] - o)) * np.exp(-(t[m] - o) * 40) * .06
+    s += hp(noise(d), 6000) * np.exp(-t * 30) * .15
+    return s * g
+def harp_gliss(notes, d=1.0, up=True):
+    s = np.zeros(int((d + 1.2) * SR)); ns = notes if up else notes[::-1]
+    for k, n in enumerate(ns): p = pluck(note(n), 1.0) * .5; i = int(k * d / len(ns) * SR); s[i:i + len(p)] += p
+    return s
+def timp_roll(d):
+    t = tt(d); s = lp(noise(d), 180, 4) * (.3 + .7 * (t / d) ** 2) * 2.0; return s + np.sin(2 * np.pi * 65 * t) * .2 * (t / d) ** 2
+CHN = {'C': (60, 64, 67), 'Am': (57, 60, 64), 'F': (53, 57, 60), 'G': (55, 59, 62), 'Em': (52, 55, 59), 'Dm': (50, 53, 57)}
+def natal_section(kind, d, bpm):
+    out = np.zeros((2, int(d * SR) + 3 * SR))
+    def P(sig, t, g=1., pan=0.):
+        if t * SR >= out.shape[1]: return
+        if sig.ndim == 1: sig = np.vstack([sig * (1 - max(0, pan)), sig * (1 + min(0, pan))])
+        i = int(t * SR); j = min(out.shape[1], i + sig.shape[1]); out[:, i:j] += sig[:, :j - i] * g
+    if kind == 'n_mystery':
+        P(timp_roll(d) * .5, 0, .6)
+        t = tt(d); trem = sum(osc(note(n), d, 'saw') for n in (45, 52, 57)) * (1 + np.sin(2 * np.pi * 12 * t)) / 6
+        P(lp(trem, 900) * (t / d), 0, .4)
+        for k, n in enumerate((88, 86, 83, 81, 79, 76, 74, 72)): P(celesta(note(n)), .2 + k * .32, .5, (-.4, .4)[k % 2])
+    elif kind == 'n_cozy':
+        B = 60 / 84; prog_ = ['C', 'Am', 'F', 'G']; mel = [76, 79, 81, 79, 76, 74, 72, 74, 76, 77, 76, 74]
+        for m in range(int(d / (3 * B)) + 1):
+            ch = CHN[prog_[m % 4]]; t0 = m * 3 * B
+            P(pizz(note(ch[0] - 24)), t0, .7); P(pad([note(n - 12) for n in ch], 3 * B, 900, .3), t0, .35)
+            for b in (1, 2): P(pizz(note(ch[1] - 12), .3), t0 + b * B, .3); P(sleighbells(.12, .6), t0 + b * B, .5, .4)
+            for b in range(3): P(mbox(note(mel[(m * 3 + b) % 12])), t0 + b * B, .55, (-.3, .3)[b % 2])
+    elif kind == 'n_bounce':
+        B = 60 / 110; line = [48, 55, 52, 55, 50, 57, 53, 57]
+        for k in range(int(d / B) + 1):
+            t0 = k * B; P(pizz(note(line[k % 8]), .3), t0, .7); P(np.sin(2 * np.pi * 1800 * tt(.05)) * np.exp(-tt(.05) * 90) * .4, t0 + B / 2, .5, -.4)
+            if k % 2: P(mbox(note([79, 81, 83, 84][(k // 2) % 4]), .6), t0, .4, .3)
+    elif kind == 'n_wonder':
+        prog_ = ['F', 'G', 'Em', 'Am']; L = 2.4
+        for m in range(int(d / L) + 1):
+            ch = CHN[prog_[m % 4]]; t0 = m * L; P(choir([note(n) for n in ch], L + .6, 'o', .8), t0, .4)
+            for j in range(8): P(celesta(note(ch[j % 3] + 12 + 12 * (j // 3 % 2))), t0 + j * L / 8, .4, (-.5, .5)[j % 2])
+            if m % 2 == 0: P(harp_gliss([60, 62, 64, 67, 69, 72, 74, 76, 79, 81], .8), t0, .4)
+    elif kind == 'n_fly':
+        B = 60 / 132; prog_ = ['C', 'G', 'Am', 'F']; mel = [72, 76, 79, 76, 74, 77, 81, 79, 76, 72, 74, 76, 77, 76, 74, 79]
+        for k in range(int(d / B) + 1):
+            t0 = k * B; ch = CHN[prog_[(k // 4) % 4]]
+            P(kick(.9) * .6, t0, .5 if k % 2 == 0 else 0)
+            if k % 2: P(snare() * .6, t0, .4)
+            for h in range(2): P(sleighbells(.12), t0 + h * B / 2, .8, .4)
+            P(pizz(note(ch[0] - 24 + (0 if k % 2 == 0 else 7))), t0, .7)
+            if k % 2 == 0: P(mbox(note(mel[(k // 2) % 16]), .8) * 1.2, t0, .5, -.2)
+            if k % 4 == 0: P(pad([note(n) for n in ch], 4 * B, 2200, .05), t0, .3)
+    elif kind == 'n_tender':
+        prog_ = ['Am', 'F', 'C', 'G']; L = 2.6
+        for m in range(int(d / L) + 1):
+            ch = CHN[prog_[m % 4]]; t0 = m * L; P(pad([note(n - 12) for n in ch], L + .8, 800, .8), t0, .45)
+            for j, n in enumerate((ch[0], ch[1], ch[2], ch[1] + 12)): P(piano(note(n), 2.2, .8), t0 + j * .65, .5, (-.3, .3)[j % 2])
+    elif kind == 'n_magic':
+        prog_ = ['C', 'F', 'G', 'C', 'Am', 'F', 'G', 'C']; L = 1.65
+        P(choir([note(60), note(64), note(67), note(72)], d, 'a', .2), 0, .5); P(harp_gliss(list(range(60, 90, 2)), .9), 0, .6)
+        for m in range(int(d / L) + 1):
+            ch = CHN[prog_[m % 8]]; t0 = m * L; P(pad([note(n) for n in ch] + [note(ch[0] + 12)], L + .3, 2600, .05), t0, .4)
+            P(taiko() * .6, t0, .5); P(sleighbells(.3), t0, .7)
+            for j in range(4): P(mbox(note(ch[j % 3] + 24)), t0 + j * L / 4, .45, (-.4, .4)[j % 2]); P(sleighbells(.1), t0 + j * L / 4 + L / 8, .5, .3)
+    elif kind == 'n_finale':
+        P(choir([note(60), note(64), note(67)], d, 'o', 1.0), 0, .45)
+        for k, n in enumerate((72, 76, 79, 84, 79, 76, 72, 84)): P(celesta(note(n), 2.0), .3 + k * .45, .5, (-.4, .4)[k % 2])
+        P(bell(note(84), 3.0) * .5, 3.2, .6)
+    return out
+def natal_amb(kind, d):
+    t = tt(d)
+    if kind == 'wind_out':
+        s = sweep_bp(noise(d), 300, 900, .5, 16) * (.6 + .4 * np.sin(2 * np.pi * .15 * t)) * .35
+        for k in range(int(d / 3)): o = rng.uniform(0, max(.1, d - 1.5)); b = bell(note(rng.choice([84, 88, 91])), 1.5) * .05; i = int(o * SR); s[i:i + len(b)] += b[:len(s) - i]
+        return s
+    if kind == 'fire':
+        s = lp(noise(d), 400) * .25; cr = (rng.random(len(t)) < .0012).astype(float); s += bp(np.convolve(cr, np.exp(-np.arange(200) / 30), 'same') * rng.uniform(-1, 1, len(t)), 1500, 6000) * 2.5
+        return s
+    if kind == 'room': return lp(noise(d), 300) * .08 + np.sin(2 * np.pi * 60 * t) * .01
+    return amb(kind, d)
+def jingle(): 
+    s = np.zeros(int(1.4 * SR))
+    for k in range(10): b = sleighbells(.18); i = int(k * .12 * SR); s[i:i + len(b)] += b * (1 - k / 12)
+    return s * 1.4
+def falling(d=2.2):
+    t = tt(d); f = 1600 * np.exp(-t * 1.0) + 300; return np.sin(2 * np.pi * np.cumsum(f) / SR) * .25 * adsr(len(t), .05, None, r=.1)
+def crash_snow():
+    t = tt(1.6); th = np.tanh(np.sin(2 * np.pi * np.cumsum(50 + 60 * np.exp(-t * 20)) / SR) * np.exp(-t * 5) * 2)
+    return th * .9 + bp(noise(1.6), 1500, 8000) * np.exp(-t * 4) * .5 + lp(noise(1.6), 900) * np.exp(-t * 7) * .6
+def boing():
+    t = tt(.7); f = 220 * (1 + .5 * np.sin(2 * np.pi * 14 * t) * np.exp(-t * 4)) * (1 + t); return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 4) * .5
+def twinkle():
+    s = np.zeros(int(1.4 * SR))
+    for k, n in enumerate((84, 88, 91, 96, 100)): b = celesta(note(n), 1.0) * .6; i = int(k * .06 * SR); s[i:i + len(b)] += b
+    return s
+def sting_cute():
+    s = np.zeros(int(1.0 * SR))
+    for k, n in enumerate((60, 64, 67, 72)): p = pizz(note(n)); i = int(k * .05 * SR); s[i:i + len(p)] += p
+    return s
+def pencil():
+    d = 3.6; t = tt(d); g = (np.sin(2 * np.pi * 7 * t) > 0) * (np.sin(2 * np.pi * .9 * t) > -.6); return bp(noise(d), 2500, 7000) * g * .25
+def magic_up(): return harp_gliss(list(range(60, 96, 2)), 1.0) * .8 + np.pad(hp(sweep_bp(noise(1.2), 2000, 9000, .3), 1500) * adsr(int(1.2 * SR), .6, None, r=.3) * .15, (0, int(1.0 * SR)))
+def snow_steps():
+    s = np.zeros(int(2.6 * SR))
+    for k in range(7): c = bp(noise(.16), 800, 5000) * np.exp(-tt(.16) * 22) * (rng.random(int(.16 * SR)) > .5) * .7; i = int(k * .34 * SR); s[i:i + len(c)] += c
+    return s
+def tick_tock():
+    s = np.zeros(int(3.8 * SR))
+    for k in range(8): f = 2400 if k % 2 == 0 else 1800; c = np.sin(2 * np.pi * f * tt(.04)) * np.exp(-tt(.04) * 120) * .5; i = int(k * .48 * SR); s[i:i + len(c)] += c
+    return s
+def page_flip():
+    t = tt(.25); return bp(noise(.25), 1200, 6000) * np.sin(np.pi * t / .25) ** 2 * .35
+def chime_big():
+    s = np.zeros(int(3.2 * SR))
+    for k, n in enumerate((72, 76, 79, 84)): b = bell(note(n), 3.0) * .5; i = int(k * .04 * SR); s[i:i + len(b)] += b
+    return s
+def magic_swirl():
+    t = tt(1.6); return (hp(sweep_bp(noise(1.6), 600, 8000, .3, 24), 500) * .3 + osc(400 * 4 ** (t / 1.6), 1.6, 'tri') * .08) * (t / 1.6) ** 1.5
+def slurp():
+    t = tt(.4); return formant(osc(300 + 300 * t / .4, .4, 'saw'), 'u') * np.sin(np.pi * t / .4) * .4 + bp(noise(.4), 2000, 6000) * np.sin(np.pi * t / .4) * .1
+def giggle():
+    s = np.zeros(int(1.0 * SR))
+    for k in range(5): sl = .1; v = formant(osc(520 - k * 20, sl, 'saw'), 'i') * adsr(int(sl * SR), .01, None, r=.04) * .5; i = int(k * .14 * SR); s[i:i + len(v)] += v
+    return s
+def poof():
+    t = tt(.8); return lp(noise(.8), 1200) * np.exp(-t * 5) * .8 + np.sin(2 * np.pi * 90 * t) * np.exp(-t * 10) * .4
+def meow():
+    d = .6; t = tt(d); f = 600 + 250 * np.sin(np.pi * t / d); s = osc(f, d, 'saw'); out = np.zeros_like(s); seg = 6
+    for k, v in enumerate('iiaauu'): a, b = k * len(s) // seg, (k + 1) * len(s) // seg; out[a:b] = formant(s, v)[a:b]
+    return out * np.sin(np.pi * t / d) * .35
+def sizzle():
+    t = tt(1.5); return hp(noise(1.5), 3000) * (.5 + .5 * np.sin(2 * np.pi * 3 * t)) * .15 * adsr(len(t), .2, None, r=.4)
+def tiptoe():
+    s = np.zeros(int(1.4 * SR))
+    for k in range(5): c = pizz(note(84 - k * 2), .15) * .5; i = int(k * .25 * SR); s[i:i + len(c)] += c
+    return s
+def empty_sack():
+    t = tt(1.4); f = 300 * np.exp(-t * .6); s = osc(f, 1.4, 'saw'); s = formant(s, 'o') * (1 + .3 * np.sin(2 * np.pi * 6 * t)) * adsr(len(t), .05, None, r=.3) * .3
+    return s + bp(noise(1.4), 400, 2500) * np.exp(-t * 8) * .3
+def magic_burst():
+    n = int(3.0 * SR); s = np.zeros(n)
+    def addm(x, g):
+        m = min(n, len(x)); s[:m] += x[:m] * g
+    addm(crash_snow(), .4); addm(harp_gliss(list(range(60, 100, 2)), .8), .8); addm(chime_big(), .4)
+    return s
+def crash_soft():
+    t = tt(.6); return lp(noise(.6), 800) * np.exp(-t * 9) * .7 + np.sin(2 * np.pi * 70 * t) * np.exp(-t * 12) * .5
+def bell_ring():
+    b = bell(note(91), 1.0); t = tt(1.0); return b * (1 + .5 * np.sin(2 * np.pi * 14 * t)) * .7
+NATAL_SFX = {'jingle': (jingle, .55, .2), 'whoosh_long': (lambda: whoosh(1.2, 300, 3000), .5, .2), 'falling': (falling, .5, .2), 'falling_short': (lambda: falling(.5), .5, .1),
+  'crash_snow': (crash_snow, 1.0, .25), 'boing': (boing, .5, .15), 'twinkle': (twinkle, .45, .35), 'sting_cute': (sting_cute, .5, .2), 'ding_soft': (lambda: celesta(note(84), 1.2), .5, .3),
+  'pencil': (pencil, .5, .05), 'magic_up': (magic_up, .55, .35), 'snow_steps': (snow_steps, .6, .05), 'tick_tock': (tick_tock, .5, .1), 'page_flip': (page_flip, .5, .1),
+  'chime_big': (chime_big, .5, .4), 'magic_swirl': (magic_swirl, .55, .3), 'slurp': (slurp, .5, .05), 'giggle': (giggle, .45, .15), 'poof': (poof, .7, .15), 'meow': (meow, .45, .15),
+  'sizzle': (sizzle, .5, .05), 'tiptoe': (tiptoe, .45, .2), 'empty_sack': (empty_sack, .5, .2), 'magic_burst': (magic_burst, .75, .35), 'crash_soft': (crash_soft, .6, .15), 'bell_ring': (bell_ring, .6, .35)}
+
 # ---------- build ----------
 for kind, a, b, bpm in TL.get('score', []):
     na, nb = M(a), M(b); d = nb - na
-    put(MUS, section(kind, d, bpm)[:, :int((d + (2.0 if kind in ('sad', 'sadlp', 'drone') else .4)) * SR)], na, .8, rev=.25)
+    put(MUS, (natal_section if kind.startswith('n_') else section)(kind, d, bpm)[:, :int((d + (2.0 if kind in ('sad', 'sadlp', 'drone', 'n_tender', 'n_finale', 'n_cozy', 'n_wonder', 'n_magic') else .4)) * SR)], na, .8, rev=.25)
 for kind, a, b in TL.get('amb', []):
-    na, nb = M(a), M(b); d = nb - na; s = amb(kind, d); fl = int(.25 * SR); s[:fl] *= np.linspace(0, 1, fl); s[-fl:] *= np.linspace(1, 0, fl)
+    na, nb = M(a), M(b); d = nb - na; s = natal_amb(kind, d); fl = int(.25 * SR); s[:fl] *= np.linspace(0, 1, fl); s[-fl:] *= np.linspace(1, 0, fl)
     put(AMB, s, na, .45 if kind != 'crowd_stadium' else .6)
 
 SFXF = {'impact_big': (impact_big, 1.0, .35), 'impact': (impact, .8, .25), 'slam': (slam, .7, .2), 'shockwave': (shockwave, .7, .3), 'sub_drop': (sub_drop, .8, .1),
@@ -379,6 +546,7 @@ SFXF = {'impact_big': (impact_big, 1.0, .35), 'impact': (impact, .8, .25), 'slam
         'wind_soft': (lambda: wind(3.0), .3, .1), 'fly_by': (fly_by, .6, .2), 'fade_shimmer': (fade_shimmer, .4, .4), 'zoom_out': (zoom_out, .55, .2),
         'glitch': (glitch_fx, .45, .05), 'glitch_small': (lambda: glitch_fx(.15), .3, .05), 'whoosh': (whoosh, .55, .15), 'whoosh_soft': (lambda: whoosh(.7, 200, 1500), .35, .15),
         'crowd_laugh': (laugh, .55, .25), 'crowd_gasp': (gasp, .6, .25), 'choir_swell': (lambda: choir([note(57), note(61), note(64), note(69)], 3.0, 'a', 1.2), .5, .4)}
+SFXF.update(NATAL_SFX)
 duck = np.ones(N)
 for name, t in TL['sfx']:
     nt = M(t)
