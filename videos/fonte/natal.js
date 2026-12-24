@@ -86,7 +86,7 @@ function goldBook(c,x,y,s,t,o={}){c.save();c.translate(x,y);c.scale(s,s);glowDot
   c.strokeStyle=OL;c.lineWidth=5;c.beginPath();c.moveTo(0,-300);c.lineTo(0,300);c.stroke();
   const names=o.names||['Sofia ✓','Miguel ✓','Ana Clara ✓','Pedro ✓','Helena ✓'];names.forEach((n,i)=>txt(c,n,-230,-200+i*80,46,'#6a5a3a',OL,0,'Caveat',700));
   if(o.flip!==undefined&&o.flip<1){const p=o.flip;c.save();c.scale(Math.cos(p*Math.PI),1);c.beginPath();c.moveTo(0,-300);c.quadraticCurveTo(200,-340,440,-300);c.lineTo(440,300);c.quadraticCurveTo(200,270,0,300);c.closePath();fs(c,'#fff1c8',6,'#8a6a2a');c.restore();}
-  if(o.hl){c.save();c.globalAlpha=o.hl;glowDot(c,230,-40,320,'#ffd23f',.9);rr(c,40,-100,380,110,18);c.fillStyle='rgba(255,230,120,.5)';c.fill();txt(c,'BENTO ★',230,-44,70,'#b03020',OL,0,'Caveat',700);c.globalAlpha=1;}
+  if(o.hl){c.save();c.globalAlpha=o.hl;glowDot(c,230,-40,320,'#ffd23f',.9);rr(c,40,-100,380,110,18);c.fillStyle='rgba(255,230,120,.5)';c.fill();txt(c,'JESA ★',230,-44,70,'#b03020',OL,0,'Caveat',700);c.globalAlpha=1;}
   txt(c,'Carta: "pra minha vó..."',230,90,36,'#6a5a3a',OL,0,'Caveat',700);
   c.restore();}
 function bigClock(c,x,y,r,h,m){c.save();c.translate(x,y);circ(c,0,0,r,'#fffaf0',10);circ(c,0,0,r*.9,'#fff',0);for(let i=0;i<12;i++){const a=i/12*Math.PI*2;c.fillStyle=OL;c.save();c.rotate(a);rr(c,-5,-r*.86,10,r*.12,4);c.fill();c.restore();}

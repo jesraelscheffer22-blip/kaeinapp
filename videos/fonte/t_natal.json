@@ -10,224 +10,297 @@
  "preset": "slow",
  "jpegq": 0.94,
  "bloom": 0.25,
- "duration": 178.9,
- "capEnd": 177.20000000000002,
+ "duration": 181.5,
+ "capEnd": 179.8,
  "shakeMap": {
   "crash_snow": 28,
   "crash_soft": 10,
   "magic_burst": 12,
-  "thunder": 14
+  "thunder": 14,
+  "impact": 14
  },
  "captions": [
   {
    "t": 0.2,
    "e": 3.35,
-   "text": "Na véspera de Natal, o Papai Noel caiu... *no *meu *quintal."
+   "text": "Na véspera de Natal, o Papai Noel caiu... *NO *MEU *QUINTAL!",
+   "who": "J"
   },
   {
-   "t": 3.75,
+   "t": 3.7,
    "e": 6.35,
-   "text": "E eu tinha só *nove *anos."
+   "text": "VÓ! O *PAPAI *NOEL CAIU LÁ FORA!",
+   "who": "J"
   },
   {
-   "t": 6.75,
-   "e": 10.55,
-   "text": "Eu moro com a minha *vó *Dita. Ela costura pros vizinhos *a *noite *inteira."
+   "t": 6.7,
+   "e": 9.0,
+   "text": "Jesa, volta pra cama, menino! *Já *passou *da *meia-noite!",
+   "who": "D"
   },
   {
-   "t": 10.95,
-   "e": 14.75,
-   "text": "Os óculos dela são colados com *fita. Ela nunca compra nada *pra *ela."
+   "t": 9.3,
+   "e": 11.55,
+   "text": "Minha vó costura pros vizinhos *a *noite *inteira.",
+   "who": "J"
   },
   {
-   "t": 15.15,
-   "e": 19.35,
-   "text": "Na minha carta, eu pedi *óculos *novos pra ela... e presentes pras crianças do *hospital."
+   "t": 11.9,
+   "e": 15.75,
+   "text": "Os óculos dela são colados com *FITA. Ela nunca compra nada *pra *ela.",
+   "who": "J"
   },
   {
-   "t": 19.75,
-   "e": 22.75,
-   "text": "Pra mim, eu não pedi *nada."
+   "t": 16.1,
+   "e": 20.35,
+   "text": "Por isso, eu pedi *óculos *novos pra ela... e presentes pras crianças do *hospital.",
+   "who": "J"
   },
   {
-   "t": 23.15,
-   "e": 26.75,
-   "text": "Naquela noite, apareceu no céu uma nevasca *cinza... e *gelada."
+   "t": 20.7,
+   "e": 23.75,
+   "text": "Pra mim? Eu não pedi *NADA.",
+   "who": "J"
   },
   {
-   "t": 27.15,
-   "e": 30.35,
-   "text": "Um raio acertou o trenó *em *cheio."
+   "t": 24.1,
+   "e": 27.75,
+   "text": "Mas naquela noite, uma nevasca *cinza apareceu no céu...",
+   "who": "J"
   },
   {
-   "t": 30.75,
-   "e": 34.35,
-   "text": "Eu corri pro quintal. O trenó tava *quebrado, e a rena *Pipoca, tonta."
+   "t": 28.1,
+   "e": 31.35,
+   "text": "NÃÃÃO! A *NEVASCA *CINZENTA!",
+   "who": "N"
   },
   {
-   "t": 34.75,
-   "e": 38.55,
-   "text": "E o Papai Noel tava com o pé *torcido. Ele não conseguia *nem *levantar."
+   "t": 31.7,
+   "e": 35.35,
+   "text": "Eu corri pro quintal. O trenó tava *DESTRUÍDO!",
+   "who": "J"
   },
   {
-   "t": 38.95,
-   "e": 42.55,
-   "text": "A nevasca rasgou o saco, e as cartas voaram *pra *todo *lado."
+   "t": 35.7,
+   "e": 39.55,
+   "text": "AI! Meu tornozelo! Eu não consigo *nem *levantar!",
+   "who": "N"
   },
   {
-   "t": 42.95,
-   "e": 46.95,
-   "text": "Eu peguei uma do chão. Era de um menino chamado *Davi."
+   "t": 39.9,
+   "e": 43.55,
+   "text": "E a nevasca rasgou o saco! As cartas voaram *PRA *TODO *LADO!",
+   "who": "J"
   },
   {
-   "t": 47.35,
-   "e": 51.95,
-   "text": "Ele disse: se eu não entregar até o sol nascer, as crianças do mundo inteiro vão ficar *sem *presente."
+   "t": 43.9,
+   "e": 47.95,
+   "text": "Eu peguei uma do chão. Era de um menino chamado *Davi.",
+   "who": "J"
   },
   {
-   "t": 52.35,
-   "e": 56.15,
-   "text": "Vão acordar achando que *ninguém *lembrou *delas."
+   "t": 48.3,
+   "e": 53.35,
+   "text": "Se eu não entregar até o sol nascer, *NENHUMA *CRIANÇA do mundo vai ganhar presente!",
+   "who": "N"
   },
   {
-   "t": 56.55,
-   "e": 59.75,
-   "text": "E faltavam só *oito *horas."
+   "t": 53.7,
+   "e": 57.55,
+   "text": "Elas vão acordar achando que *ninguém *lembrou *delas!",
+   "who": "N"
   },
   {
-   "t": 60.15,
-   "e": 63.75,
-   "text": "Aí o livro dourado dele começou a *brilhar..."
+   "t": 57.9,
+   "e": 61.15,
+   "text": "E faltavam só *OITO *HORAS!",
+   "who": "J"
   },
   {
-   "t": 64.15,
-   "e": 67.35,
-   "text": "em cima da *minha *carta."
+   "t": 61.5,
+   "e": 65.15,
+   "text": "Aí o livro dourado dele começou a *BRILHAR...",
+   "who": "J"
   },
   {
-   "t": 67.75,
-   "e": 71.75,
-   "text": "Só quem pede pros outros pode usar o gorro dele. E eu *podia."
+   "t": 65.5,
+   "e": 68.75,
+   "text": "Espera... essa carta é *SUA?!",
+   "who": "N"
   },
   {
-   "t": 72.15,
-   "e": 75.95,
-   "text": "Ele colocou o gorro na minha cabeça... e eu *virei *o *Papai *Noel."
+   "t": 69.1,
+   "e": 73.55,
+   "text": "Só quem pede pros outros pode usar o meu gorro. Jesa... *VOCÊ *PODE!",
+   "who": "N"
   },
   {
-   "t": 76.35,
-   "e": 80.15,
-   "text": "Mas o gorro tinha regras. Primeira: entregar tudo antes do *sol *nascer."
+   "t": 73.9,
+   "e": 77.75,
+   "text": "Eu... eu virei o *PAPAI *NOEL?!",
+   "who": "J"
   },
   {
-   "t": 80.55,
-   "e": 84.55,
-   "text": "Segunda: *ninguém *pode *te *ver. Terceira: *um *presente pra cada criança."
+   "t": 78.1,
+   "e": 81.95,
+   "text": "Regra número um: entregar tudo antes do *SOL *NASCER!",
+   "who": "N"
   },
   {
-   "t": 84.95,
-   "e": 89.15,
-   "text": "A elfa *Nina saiu da neve e consertou o trenó. A Pipoca me deu uma *lambida."
+   "t": 82.3,
+   "e": 86.35,
+   "text": "Dois: *ninguém *pode *te *ver! Três: *um *presente pra cada criança!",
+   "who": "N"
   },
   {
-   "t": 89.55,
-   "e": 93.15,
-   "text": "E a gente decolou! Primeiro, a minha cidade."
+   "t": 86.7,
+   "e": 88.9,
+   "text": "Bora, chefe! O trenó tá *NOVINHO!",
+   "who": "NI"
   },
   {
-   "t": 93.55,
-   "e": 97.15,
-   "text": "Descer pela chaminé é bem mais *apertado do que parece."
+   "t": 89.2,
+   "e": 91.35,
+   "text": "Eca, Pipoca! Para de me *LAMBER!",
+   "who": "J"
   },
   {
-   "t": 97.55,
-   "e": 101.15,
-   "text": "Depois, o mundo. No Rio, tava *quarenta *graus!"
+   "t": 91.7,
+   "e": 95.35,
+   "text": "SEGURA FIRME! Primeiro, a *minha *cidade!",
+   "who": "J"
   },
   {
-   "t": 101.55,
-   "e": 105.35,
-   "text": "Mas a nevasca *voltou. Ela queria *apagar *o *Natal."
+   "t": 95.7,
+   "e": 99.35,
+   "text": "Ai! É bem mais *APERTADO do que parece!",
+   "who": "J"
   },
   {
-   "t": 105.75,
-   "e": 109.75,
-   "text": "Eu gritei: *vai, *Pipoca! E a gente atravessou *a *tempestade."
+   "t": 99.7,
+   "e": 103.35,
+   "text": "Chefe! Aqui no Rio tá *QUARENTA *GRAUS!",
+   "who": "NI"
   },
   {
-   "t": 110.15,
-   "e": 113.95,
-   "text": "Casa por casa, o mundo inteiro foi *acendendo."
+   "t": 103.7,
+   "e": 107.55,
+   "text": "A nevasca voltou! Ela quer *APAGAR *O *NATAL!",
+   "who": "NI"
   },
   {
-   "t": 114.35,
-   "e": 118.15,
-   "text": "No hospital, uma menina *acordou... e *me *viu."
+   "t": 107.9,
+   "e": 109.7,
+   "text": "VAI, *PIPOCAAAA!",
+   "who": "J"
   },
   {
-   "t": 118.55,
-   "e": 122.35,
-   "text": "A Nina gritou. Se alguém me visse, *a *magia *sumia."
+   "t": 110.0,
+   "e": 111.95,
+   "text": "A gente atravessou *a *tempestade!",
+   "who": "J"
   },
   {
-   "t": 122.75,
-   "e": 127.35,
-   "text": "Mas a Lia só pediu que a mãe dela *não *ficasse *triste. E o gorro *brilhou *mais *forte."
+   "t": 112.3,
+   "e": 116.15,
+   "text": "Casa por casa, o mundo inteiro foi *acendendo.",
+   "who": "J"
   },
   {
-   "t": 127.75,
-   "e": 131.75,
-   "text": "O sol já tava nascendo. O saco, *vazio. E ainda faltava *o *Davi."
+   "t": 116.5,
+   "e": 120.35,
+   "text": "Papai Noel...? Você é *PEQUENININHO!",
+   "who": "L"
   },
   {
-   "t": 132.15,
-   "e": 135.75,
-   "text": "Só sobrou um presente... *com *o *meu *nome."
+   "t": 120.7,
+   "e": 124.55,
+   "text": "Ela te viu! *A *MAGIA *VAI *SUMIR!",
+   "who": "NI"
   },
   {
-   "t": 136.15,
-   "e": 139.95,
-   "text": "O Davi tava sozinho, esperando alguém *lembrar *dele."
+   "t": 124.9,
+   "e": 127.5,
+   "text": "Eu só queria que a minha mãe *não *ficasse *triste...",
+   "who": "L"
   },
   {
-   "t": 140.35,
-   "e": 144.35,
-   "text": "Eu deixei o meu presente pra ele, com um bilhete: *eu *lembrei *de *você."
+   "t": 127.8,
+   "e": 129.75,
+   "text": "E o gorro *brilhou *mais *forte!",
+   "who": "J"
   },
   {
-   "t": 144.75,
-   "e": 148.95,
-   "text": "Na mesma hora, o saco *brilhou... e o céu inteiro *acendeu."
+   "t": 130.1,
+   "e": 134.15,
+   "text": "O sol tá nascendo, chefe! E ainda falta *O *DAVI!",
+   "who": "NI"
   },
   {
-   "t": 149.35,
-   "e": 153.15,
-   "text": "A gente pousou em casa no *último *segundo, com o sol nascendo."
+   "t": 134.5,
+   "e": 138.15,
+   "text": "Só sobrou um presente... com o *MEU *NOME.",
+   "who": "J"
   },
   {
-   "t": 153.55,
-   "e": 158.55,
-   "text": "O Papai Noel me abraçou e disse: o Natal nunca foi sobre *ganhar. É sobre *lembrar *dos *outros."
+   "t": 138.5,
+   "e": 142.35,
+   "text": "Será que alguém... *lembra *de *mim?",
+   "who": "DV"
   },
   {
-   "t": 158.95,
-   "e": 163.15,
-   "text": "De manhã, a minha vó ganhou *óculos *novos. E chorou *de *alegria."
+   "t": 142.7,
+   "e": 144.5,
+   "text": "Eu lembrei de você, *Davi.",
+   "who": "J"
   },
   {
-   "t": 163.55,
-   "e": 167.55,
-   "text": "E no meu bolso tinha um *sininho dourado... que *toca *sozinho."
+   "t": 144.8,
+   "e": 146.95,
+   "text": "E deixei o meu presente *pra *ele.",
+   "who": "J"
   },
   {
-   "t": 167.95,
-   "e": 171.95,
-   "text": "Dizem que ele só toca quando o Natal *precisa *de *alguém."
+   "t": 147.3,
+   "e": 151.55,
+   "text": "Na mesma hora, o saco brilhou... e o céu inteiro *ACENDEU!",
+   "who": "J"
   },
   {
-   "t": 172.35,
-   "e": 177.15,
-   "text": "Então, se hoje à noite você ouvir um sininho... talvez seja *a *sua *vez."
+   "t": 151.9,
+   "e": 155.75,
+   "text": "Você conseguiu, garoto! No *ÚLTIMO *SEGUNDO!",
+   "who": "N"
+  },
+  {
+   "t": 156.1,
+   "e": 161.15,
+   "text": "O Natal nunca foi sobre *ganhar, Jesa. É sobre *lembrar *dos *outros.",
+   "who": "N"
+  },
+  {
+   "t": 161.5,
+   "e": 165.75,
+   "text": "Óculos novos?! Jesa... *quem *te *deu *isso?!",
+   "who": "D"
+  },
+  {
+   "t": 166.1,
+   "e": 170.15,
+   "text": "E no meu bolso tinha um *sininho... que *toca *sozinho.",
+   "who": "J"
+  },
+  {
+   "t": 170.5,
+   "e": 174.55,
+   "text": "Dizem que ele só toca quando o Natal *precisa *de *alguém.",
+   "who": "J"
+  },
+  {
+   "t": 174.9,
+   "e": 179.75,
+   "text": "Então, se hoje à noite você ouvir um sininho... talvez seja *A *SUA *VEZ.",
+   "who": "J"
   }
  ],
  "sfx": [
@@ -269,155 +342,155 @@
   ],
   [
    "whoosh_soft",
-   14.85
+   15.85
   ],
   [
    "whoosh_soft",
-   19.45
+   20.45
   ],
   [
    "whoosh_soft",
-   22.85
+   23.85
   ],
   [
    "whoosh_soft",
-   26.85
+   27.85
   ],
   [
    "whoosh_soft",
-   30.45
+   31.45
   ],
   [
    "whoosh_soft",
-   34.45
+   35.45
   ],
   [
    "whoosh_soft",
-   38.65
+   39.65
   ],
   [
    "whoosh_soft",
-   42.65
+   43.65
   ],
   [
    "whoosh_soft",
-   47.05
+   48.05
   ],
   [
    "whoosh_soft",
-   52.05
+   53.05
   ],
   [
    "whoosh_soft",
-   56.25
+   57.65
   ],
   [
    "whoosh_soft",
-   59.85
+   61.25
   ],
   [
    "whoosh_soft",
-   63.85
+   65.25
   ],
   [
    "whoosh_soft",
-   67.45
+   68.85
   ],
   [
    "whoosh_soft",
-   71.85
+   73.25
   ],
   [
    "whoosh_soft",
-   76.05
+   77.85
   ],
   [
    "whoosh_soft",
-   80.25
+   82.05
   ],
   [
    "whoosh_soft",
-   84.65
+   86.45
   ],
   [
    "whoosh_soft",
-   89.25
+   91.05
   ],
   [
    "whoosh_soft",
-   93.25
+   95.45
   ],
   [
    "whoosh_soft",
-   97.25
+   99.45
   ],
   [
    "whoosh_soft",
-   101.25
+   103.45
   ],
   [
    "whoosh_soft",
-   105.45
+   107.65
   ],
   [
    "whoosh_soft",
-   109.85
+   112.05
   ],
   [
    "whoosh_soft",
-   114.05
+   116.25
   ],
   [
    "whoosh_soft",
-   118.25
+   120.45
   ],
   [
    "whoosh_soft",
-   122.45
+   124.65
   ],
   [
    "whoosh_soft",
-   127.45
+   129.65
   ],
   [
    "whoosh_soft",
-   131.85
+   134.25
   ],
   [
    "whoosh_soft",
-   135.85
+   138.25
   ],
   [
    "whoosh_soft",
-   140.05
+   142.45
   ],
   [
    "whoosh_soft",
-   144.45
+   146.85
   ],
   [
    "whoosh_soft",
-   149.05
+   151.65
   ],
   [
    "whoosh_soft",
-   153.25
+   155.85
   ],
   [
    "whoosh_soft",
-   158.65
+   161.25
   ],
   [
    "whoosh_soft",
-   163.25
+   165.85
   ],
   [
    "whoosh_soft",
-   167.65
+   170.25
   ],
   [
    "whoosh_soft",
-   172.05
+   174.65
   ],
   [
    "sting_cute",
@@ -437,411 +510,403 @@
   ],
   [
    "pop",
-   11.25
+   12.25
   ],
   [
    "ding_soft",
-   13.0
+   14.0
   ],
   [
    "pencil",
-   15.2
+   16.2
   ],
   [
    "magic_up",
-   19.7
+   20.7
   ],
   [
    "wind_soft",
-   22.9
+   23.9
   ],
   [
    "thunder",
-   24.7
+   25.7
   ],
   [
    "thunder",
-   28.1
+   29.1
   ],
   [
    "crash_snow",
-   28.1
+   29.1
   ],
   [
    "falling",
-   28.2
+   29.2
   ],
   [
    "snow_steps",
-   30.6
+   31.6
   ],
   [
    "boing",
-   34.8
+   35.8
   ],
   [
    "pop",
-   36.6
+   37.6
   ],
   [
    "wind_soft",
-   38.7
+   39.7
   ],
   [
    "page_flip",
-   39.3
+   40.3
   ],
   [
    "page_flip",
-   40.1
+   41.1
   ],
   [
    "page_flip",
-   40.9
+   41.9
   ],
   [
    "ding_soft",
-   43.0
+   44.0
   ],
   [
    "sting_sad",
-   45.7
+   46.7
   ],
   [
    "pop",
-   47.3
+   48.3
   ],
   [
    "sting_sad",
-   49.6
+   50.6
   ],
   [
    "empty_sack",
-   52.5
+   53.9
   ],
   [
    "tick_tock",
-   56.3
+   57.7
   ],
   [
    "magic_up",
-   60.0
+   61.4
   ],
   [
    "page_flip",
-   60.1
+   61.5
   ],
   [
    "page_flip",
-   60.43
+   61.83
   ],
   [
    "page_flip",
-   60.76
+   62.16
   ],
   [
    "page_flip",
-   61.09
+   62.49
   ],
   [
    "page_flip",
-   61.42
+   62.82
   ],
   [
    "page_flip",
-   61.75
+   63.15
   ],
   [
    "page_flip",
-   62.08
+   63.48
   ],
   [
    "page_flip",
-   62.41
+   63.81
   ],
   [
    "page_flip",
-   62.74
+   64.14
   ],
   [
    "chime_big",
-   63.2
+   64.6
   ],
   [
    "twinkle",
-   64.0
+   65.4
   ],
   [
    "pop",
-   67.7
+   69.1
   ],
   [
    "pop",
-   69.7
+   71.1
   ],
   [
    "magic_swirl",
-   72.0
+   73.8
   ],
   [
    "chime_big",
-   73.5
+   75.3
   ],
   [
    "jingle",
-   73.55
+   75.35
   ],
   [
    "magic_up",
-   76.1
+   77.9
   ],
   [
    "ding_soft",
-   77.5
+   79.3
   ],
   [
    "ding_soft",
-   80.6
+   82.4
   ],
   [
    "ding_soft",
-   81.7
+   83.5
   ],
   [
    "poof",
-   84.7
+   86.5
   ],
   [
    "boing",
-   84.8
+   86.6
   ],
   [
    "pop",
-   85.5
+   87.3
   ],
   [
    "slurp",
-   85.9
+   87.7
   ],
   [
    "giggle",
-   86.1
+   87.9
   ],
   [
    "magic_up",
-   86.9
+   88.7
   ],
   [
    "whoosh_long",
-   88.3
+   90.1
   ],
   [
    "jingle",
-   89.3
+   91.5
   ],
   [
    "twinkle",
-   90.8
+   93.0
   ],
   [
    "twinkle",
-   91.4
+   93.6
   ],
   [
    "twinkle",
-   92.0
+   94.2
   ],
   [
    "falling_short",
-   93.3
+   95.5
   ],
   [
    "poof",
-   93.8
-  ],
-  [
-   "meow",
-   94.1
-  ],
-  [
-   "pop",
    96.0
   ],
   [
+   "meow",
+   96.3
+  ],
+  [
+   "pop",
+   98.2
+  ],
+  [
    "jingle",
-   97.5
+   99.7
   ],
   [
    "sizzle",
-   98.3
+   100.5
   ],
   [
    "thunder",
-   101.4
+   103.6
   ],
   [
    "wind_soft",
-   101.3
+   103.5
   ],
   [
    "thunder",
-   103.3
-  ],
-  [
-   "pop",
-   102.7
-  ],
-  [
-   "riser",
    105.5
   ],
   [
+   "pop",
+   104.9
+  ],
+  [
+   "riser",
+   107.7
+  ],
+  [
    "magic_burst",
-   107.5
+   109.7
   ],
   [
    "jingle",
-   107.6
+   109.8
   ],
   [
    "twinkle",
-   110.3
+   112.5
   ],
   [
    "twinkle",
-   111.1
+   113.3
   ],
   [
    "twinkle",
-   111.9
+   114.1
   ],
   [
    "tiptoe",
-   114.2
+   116.4
   ],
   [
    "pop",
-   115.6
+   117.8
   ],
   [
    "giggle",
-   117.0
+   119.2
   ],
   [
    "glitch",
-   118.4
+   120.6
   ],
   [
    "pop",
-   118.6
+   120.8
   ],
   [
    "glitch",
-   120.5
+   122.7
   ],
   [
    "chime_big",
-   125.4
+   127.6
   ],
   [
    "magic_up",
-   125.9
+   128.1
   ],
   [
    "empty_sack",
-   127.7
-  ],
-  [
-   "pop",
-   128.9
-  ],
-  [
-   "sting_sad",
    130.1
   ],
   [
+   "pop",
+   131.3
+  ],
+  [
+   "sting_sad",
+   132.5
+  ],
+  [
    "twinkle",
-   133.1
+   135.5
   ],
   [
    "wind_soft",
-   135.9
+   138.3
   ],
   [
    "ding_soft",
-   141.9
+   144.3
   ],
   [
    "pop",
-   142.1
-  ],
-  [
-   "magic_burst",
    144.5
   ],
   [
-   "chime_big",
-   144.55
-  ],
-  [
-   "jingle",
-   144.7
-  ],
-  [
-   "twinkle",
-   145.5
-  ],
-  [
-   "twinkle",
-   146.3
-  ],
-  [
-   "twinkle",
+   "magic_burst",
    147.1
   ],
   [
+   "chime_big",
+   147.15
+  ],
+  [
+   "jingle",
+   147.3
+  ],
+  [
    "twinkle",
-   147.9
+   148.1
+  ],
+  [
+   "twinkle",
+   148.9
+  ],
+  [
+   "twinkle",
+   149.7
+  ],
+  [
+   "twinkle",
+   150.5
   ],
   [
    "whoosh_long",
-   149.1
+   151.7
   ],
   [
    "jingle",
-   149.3
+   151.9
   ],
   [
    "crash_soft",
-   151.5
+   154.1
   ],
   [
    "magic_up",
-   155.9
+   158.5
   ],
   [
    "pop",
-   160.1
+   162.7
   ],
   [
    "twinkle",
-   160.2
+   162.8
   ],
   [
    "bell_ring",
-   164.5
+   167.1
   ],
   [
    "bell_ring",
-   165.1
-  ],
-  [
-   "bell_ring",
-   165.7
-  ],
-  [
-   "jingle",
-   165.9
+   167.7
   ],
   [
    "bell_ring",
@@ -849,19 +914,51 @@
   ],
   [
    "jingle",
-   168.7
+   168.5
+  ],
+  [
+   "bell_ring",
+   170.9
   ],
   [
    "jingle",
-   172.3
+   171.3
+  ],
+  [
+   "jingle",
+   174.9
   ],
   [
    "chime_big",
-   173.5
+   176.1
   ],
   [
    "twinkle",
-   173.7
+   176.3
+  ],
+  [
+   "impact",
+   3.8
+  ],
+  [
+   "impact",
+   50.7
+  ],
+  [
+   "impact",
+   65.6
+  ],
+  [
+   "impact",
+   72.1
+  ],
+  [
+   "impact",
+   120.8
+  ],
+  [
+   "impact",
+   134.6
   ]
  ],
  "score": [
@@ -874,67 +971,67 @@
   [
    "n_cozy",
    3.5,
-   22.9,
+   23.9,
    0
   ],
   [
    "n_storm",
-   22.9,
-   42.7,
+   23.9,
+   43.7,
    0
   ],
   [
    "n_tender",
-   42.7,
-   59.9,
+   43.7,
+   61.3,
    0
   ],
   [
    "n_wonder",
-   59.9,
-   84.7,
+   61.3,
+   86.5,
    0
   ],
   [
    "n_fly",
-   84.7,
-   101.3,
+   86.5,
+   103.5,
    0
   ],
   [
    "n_storm",
-   101.3,
-   105.5,
+   103.5,
+   107.7,
    0
   ],
   [
    "n_fly",
-   105.5,
-   114.1,
+   107.7,
+   116.3,
    0
   ],
   [
    "n_tender",
-   114.1,
-   144.5,
+   116.3,
+   147.1,
    0
   ],
   [
    "n_magic",
-   144.5,
-   158.7,
+   147.1,
+   161.3,
    0
   ],
   [
    "n_cozy",
-   158.7,
-   167.7,
+   161.3,
+   170.3,
    0
   ],
   [
    "n_finale",
-   167.7,
-   177.5,
+   170.3,
+   180.1,
    0
   ]
  ],
@@ -947,62 +1044,88 @@
   [
    "fire",
    6.5,
-   19.5
+   20.5
   ],
   [
    "storm",
-   19.5,
-   42.7
+   20.5,
+   43.7
   ],
   [
    "wind_out",
-   42.7,
-   89.3
+   43.7,
+   91.5
   ],
   [
    "fire",
-   93.3,
-   97.3
+   95.5,
+   99.5
   ],
   [
    "wind_out",
-   97.3,
-   101.3
+   99.5,
+   103.5
   ],
   [
    "storm",
-   101.3,
-   109.9
+   103.5,
+   112.1
   ],
   [
    "room",
-   114.1,
-   127.5
+   116.3,
+   129.9
   ],
   [
    "wind_out",
-   127.5,
-   140.1
+   129.9,
+   142.5
   ],
   [
    "room",
-   140.1,
-   144.5
+   142.5,
+   147.1
   ],
   [
    "wind_out",
-   144.5,
-   158.7
+   147.1,
+   161.3
   ],
   [
    "fire",
-   158.7,
-   167.7
+   161.3,
+   170.3
   ],
   [
    "wind_out",
-   167.7,
-   177.3
+   170.3,
+   179.9
   ]
- ]
+ ],
+ "who": {
+  "J": [
+   "Jesa",
+   "#d6303a"
+  ],
+  "N": [
+   "Papai Noel",
+   "#b0202a"
+  ],
+  "NI": [
+   "Nina",
+   "#2f8f4a"
+  ],
+  "D": [
+   "Vó Dita",
+   "#7a5aa8"
+  ],
+  "L": [
+   "Lia",
+   "#4aa3df"
+  ],
+  "DV": [
+   "Davi",
+   "#8a6a3a"
+  ]
+ }
 }
