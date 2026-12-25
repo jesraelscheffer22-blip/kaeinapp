@@ -6,9 +6,9 @@
   "n1.js"
  ],
  "fps": 30,
- "crf": 19,
+ "crf": 17,
  "preset": "slow",
- "jpegq": 0.94,
+ "jpegq": 0.97,
  "bloom": 0.25,
  "duration": 181.5,
  "capEnd": 179.8,
@@ -2103,5 +2103,7 @@
    179.9,
    "off"
   ]
- ]
+ ],
+ "ss": 1.5,
+ "tune": "animation"
 }

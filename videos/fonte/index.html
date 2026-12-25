@@ -12,7 +12,7 @@ canvas{display:block}
 const W=1080,H=1920,OL='#2a2135';
 const cv=document.getElementById('cv'),X=cv.getContext('2d');
 const off=document.createElement('canvas');off.width=W;off.height=H;const C=off.getContext('2d');
-let TL=null;
+let TL=null,SS=1;
 
 // ---------- helpers ----------
 const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
@@ -47,7 +47,10 @@ function person(c,o){
   if(o.hs==='long'){rr(c,-112,hy-40,224,330,60);fs(c,o.hair);}
   // legs
   const la=o.walk!==null?Math.sin(o.walk)*.35:0;
-  for(const [sx,a] of [[-36,la],[36,-la]]){
+  if(o.sit==='hide'||window.SIT_HIDE){}
+  else if(o.sit){for(const sx of[-40,40]){c.save();c.translate(sx,-150);rr(c,-30,-10,60,64,26);fs(c,o.pants);rr(c,-23,34,46,86,18);fs(c,o.pants);
+    c.beginPath();c.ellipse(sx<0?-6:6,124,32,17,0,0,Math.PI*2);fs(c,'#3a2e3f');c.restore();}}
+  else for(const [sx,a] of [[-36,la],[36,-la]]){
     c.save();c.translate(sx,-150);c.rotate(a);rr(c,-24,0,48,140,20);fs(c,o.pants);
     c.beginPath();c.ellipse(sx<0?-8:8,142,34,18,0,0,Math.PI*2);fs(c,'#3a2e3f');c.restore();}
   // arms behind for back view
@@ -337,14 +340,14 @@ window.draw=function(t,T){if(T===undefined)T=t;
   let wx=0,blur=0;const nx=SC[i+1];
   if(S.whip&&lt<.22){const p=1-eo(lt/.22);wx=S.whip*900*p;blur=24*p;}
   if(nx&&nx.whip&&dur-lt<.18){const p=ei(1-(dur-lt)/.18);wx=-nx.whip*900*p;blur=24*p;}
-  C.setTransform(1,0,0,1,0,0);C.filter='none';C.globalAlpha=1;C.fillStyle='#000';C.fillRect(0,0,W,H);
+  C.setTransform(SS,0,0,SS,0,0);C.filter='none';C.globalAlpha=1;C.fillStyle='#000';C.fillRect(0,0,W,H);
   C.save();C.translate(W/2+sx+wx,H/2+sy);C.rotate(cam.r);C.scale(cam.z,cam.z);C.translate(-cam.x,-cam.y);
   S.draw(C,lt,t);C.restore();
   if(S.post){C.save();S.post(C,lt);C.restore();}
   const fx=S.fx?S.fx(lt):{};
-  X.setTransform(1,0,0,1,0,0);X.filter=`${blur>0.5?`blur(${blur}px)`:''} ${fx.grey?`grayscale(${fx.grey})`:''}`.trim()||'none';
-  X.drawImage(off,0,0);X.filter='none';
-  if(fx.ghost){const g=fx.ghost;X.globalCompositeOperation='screen';X.globalAlpha=.42;X.filter='sepia(1) saturate(6) hue-rotate(-50deg)';X.drawImage(off,-g,0);X.filter='sepia(1) saturate(6) hue-rotate(150deg)';X.drawImage(off,g,0);X.filter='none';X.globalAlpha=1;X.globalCompositeOperation='source-over';}
+  X.setTransform(SS,0,0,SS,0,0);X.filter=`${blur>0.5?`blur(${blur*SS}px)`:''} ${fx.grey?`grayscale(${fx.grey})`:''}`.trim()||'none';
+  X.drawImage(off,0,0,W,H);X.filter='none';
+  if(fx.ghost){const g=fx.ghost;X.globalCompositeOperation='screen';X.globalAlpha=.42;X.filter='sepia(1) saturate(6) hue-rotate(-50deg)';X.drawImage(off,-g,0,W,H);X.filter='sepia(1) saturate(6) hue-rotate(150deg)';X.drawImage(off,g,0,W,H);X.filter='none';X.globalAlpha=1;X.globalCompositeOperation='source-over';}
   const bl=fx.bloom!==undefined?fx.bloom:(TL.bloom||0);
   if(bl>0){if(!window.SMB){window.SMB=document.createElement('canvas');SMB.width=270;SMB.height=480;window.SMC=SMB.getContext('2d');}
     SMC.filter='brightness(.75) contrast(2.4) saturate(1.4) blur(6px)';SMC.clearRect(0,0,270,480);SMC.drawImage(off,0,0,270,480);SMC.filter='none';
@@ -363,5 +366,5 @@ window.draw=function(t,T){if(T===undefined)T=t;
   X.globalAlpha=.05;for(let k=0;k<160;k++){X.fillStyle=k%2?'#fff':'#000';X.fillRect(rnd(k+t*97)*W,rnd(k*3+t*31)*H,3,3);}X.globalAlpha=1;
   if(t<(TL.capEnd||71))drawCaps(X,T);
 };
-window.init=async function(tl){TL=tl;if(tl.script){for(const src of [].concat(tl.script)){await new Promise((ok,er)=>{const e=document.createElement('script');e.src=src;e.onload=ok;e.onerror=er;document.body.appendChild(e);});}}buildCaps();await document.fonts.load('700 80px Fredoka');await document.fonts.load('700 80px Caveat');return true;};
+window.init=async function(tl){TL=tl;SS=tl.ss||1;cv.width=W*SS;cv.height=H*SS;off.width=W*SS;off.height=H*SS;if(tl.script){for(const src of [].concat(tl.script)){await new Promise((ok,er)=>{const e=document.createElement('script');e.src=src;e.onload=ok;e.onerror=er;document.body.appendChild(e);});}}buildCaps();await document.fonts.load('700 80px Fredoka');await document.fonts.load('700 80px Caveat');return true;};
 </script></body></html>
