@@ -45,6 +45,8 @@ function person(c,o){
   const hy=-410;
   // long hair back
   if(o.hs==='long'){rr(c,-112,hy-40,224,330,60);fs(c,o.hair);}
+  if(o.hs==='pony'){const sw=Math.sin((o.t||0)*3)*.12;c.save();c.translate(o.back?0:62,hy-60);c.rotate(.35+sw);c.beginPath();c.moveTo(-20,-10);c.quadraticCurveTo(90,10,70,150);c.quadraticCurveTo(50,200,20,190);c.quadraticCurveTo(50,80,-30,30);c.closePath();fs(c,o.hair);c.restore();}
+  if(o.hs==='curly'&&o.back){for(let k=0;k<14;k++){const a=Math.PI*(.85+k*.095);circ(c,Math.cos(a)*92,hy+Math.sin(a)*92,36,o.hair);}}
   // legs
   const la=o.walk!==null?Math.sin(o.walk)*.35:0;
   if(o.sit==='hide'||window.SIT_HIDE){}
@@ -78,6 +80,9 @@ function person(c,o){
     c.closePath();fs(c,o.hair);
     if(o.hs==='spiky')spikes(c,o.hair,hy);
     if(o.hs==='bun'){circ(c,0,hy-108,38,o.hair);circ(c,0,hy-76,11,o.tie);}
+    if(o.hs==='curly'){for(let k=0;k<11;k++){const a=Math.PI*(1.0+k*.1);circ(c,Math.cos(a)*96,hy-6+Math.sin(a)*96,34,o.hair);}for(let k=0;k<7;k++){const a=Math.PI*(1.12+k*.127);circ(c,Math.cos(a)*62,hy-30+Math.sin(a)*70,32,o.hair);}
+      c.strokeStyle='rgba(255,255,255,.12)';c.lineWidth=4;for(let k=0;k<6;k++){const a=Math.PI*(1.15+k*.14);c.beginPath();c.arc(Math.cos(a)*80,hy-10+Math.sin(a)*82,14,3.6,5.6);c.stroke();}}
+    if(o.hs==='pony'){rr(c,40,hy-92,34,20,8);fs(c,o.tie||'#ffd23f',5);}
   } else { circ(c,-88,hy-24,28,'#d7d4de');circ(c,88,hy-24,28,'#d7d4de'); }
   if(!o.back) face(c,o,hy);
   c.restore();

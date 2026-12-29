@@ -553,10 +553,11 @@ SONG_G = {  # caixinha, lead, piano, pad, kick, clap, hat, guizo, baixo, taiko, 
  'end':   (1, 0, 0, .5, 0, 0, 0, .3, .3, 0, .3, 0),
  'off':   (0,) * 12}
 HOOK = [76, 79, 81, 79, 76, 74, 72, 74, 76, None, 79, 81, 84, None, 81, 79, 76, 79, 81, 79, 76, 74, 72, 74, 76, None, 74, None, 72, None, None, None]
+HOOK_T = [76, None, 74, 76, 79, None, 76, 74, 72, None, 74, 72, 69, None, None, 72, 76, None, 74, 76, 79, None, 81, 79, 76, None, 74, 72, 74, None, None, None]
 PROGS = {'maj': [(48, (60, 64, 67)), (43, (59, 62, 67)), (45, (57, 60, 64)), (41, (57, 60, 65))],
          'min': [(45, (57, 60, 64)), (41, (57, 60, 65)), (48, (60, 64, 67)), (43, (59, 62, 67))],
          'ten': [(45, (57, 60, 64)), (41, (57, 60, 65)), (50, (62, 65, 69)), (40, (56, 59, 64))]}
-def natal_song(plan, total, bpm=104):
+def natal_song(plan, total, bpm=104, style='natal'):
     B = 60 / bpm; S16 = B / 4; BAR = 4 * B; n = int((total + 3) * SR)
     out = np.zeros((2, n))
     def mode_at(t):
@@ -569,7 +570,7 @@ def natal_song(plan, total, bpm=104):
     for (t0, md), t1 in zip(plan, times[1:]):
         i0, i1 = int(t0 * SR), int(min(t1, total) * SR); env[:, i0:i1] = np.array(SONG_G[md])[:, None]
     sm = int(.25 * SR); ker = np.ones(sm) / sm
-    env = np.array([np.convolve(e, ker, 'same') for e in env])
+    env = np.array([fftconvolve(e, ker, 'same') for e in env])
     def P(layer, sig, t, g=1., pan=0.):
         i = int(t * SR)
         if i >= n or i < 0 or env[layer, i:i + int(.3 * SR)].max() < .01: return
@@ -580,6 +581,7 @@ def natal_song(plan, total, bpm=104):
         tb = b * BAR; md = mode_at(tb + .01)
         pk = 'ten' if md == 'tense' else 'min' if md == 'sad' else 'maj'
         root, ch = PROGS[pk][b % 4]
+        if style == 'teen' and pk == 'maj': root, ch = PROGS['min'][b % 4]
         P(3, pad([note(x) for x in ch] + [note(ch[0] + 12)], BAR + .4, 1600 if md != 'sad' else 900, .2), tb, .45)
         if md in ('soft', 'intro', 'end', 'sad'): P(8, sub(note(root - 12), BAR * .95), tb, .55)
         else:
@@ -589,23 +591,54 @@ def natal_song(plan, total, bpm=104):
             if s in (0, 7, 8) or (b % 2 and s == 14): P(4, kick(1.0), t, .75)
             if s in (4, 12): P(5, clap(), t, .55, .1); P(5, snare() * .5, t, .3)
             if s % 2 == 0 or (b % 4 == 3 and s >= 12): P(6, hat(s % 8 == 6), t, .22 if s % 4 else .3, .3)
-            P(7, sleighbells(.1, .8 if s % 4 == 0 else .45), t, .5, -.35)
+            P(7, (hp(noise(.06), 5000) * np.exp(-tt(.06) * 60) * (.5 if s % 2 else .3)) if style == 'teen' else sleighbells(.1, .8 if s % 4 == 0 else .45), t, .5, -.35)
             if s % 8 == 0: P(9, taiko() * (1 if s == 0 else .6), t, .6)
         for s in range(8):
-            hn = HOOK[(b % 4) * 8 + s]
+            hn = (HOOK_T if style == 'teen' else HOOK)[(b % 4) * 8 + s]
             if hn is None: continue
             if pk == 'ten' and hn % 12 == 7: hn += 1
             t = tb + s * 2 * S16
-            P(0, mbox(note(hn + 12), 1.0), t, .55, -.2)
+            P(0, celesta(note(hn + 12), 1.2) * 1.3 if style == 'teen' else mbox(note(hn + 12), 1.0), t, .55, -.2)
             P(1, pluck(note(hn), .45) * .9 + pluck(note(hn + 12), .45) * .25, t, .55, .2)
             if s % 2 == 0: P(2, piano(note(hn), 1.8, .8), t, .55)
         if b % 2 == 0: P(10, choir([note(x) for x in ch], 2 * BAR, 'a', .4), tb, .4)
     t = tt(total + 3)[:n]; dr = lp(sum(osc(note(x), total + 3, 'saw')[:n] for x in (33, 40, 45)), 500) * (1 + np.sin(2 * np.pi * 8 * t)) * .12
     m = min(len(dr), n); out[:, :m] += dr[None, :m] * env[11, :m][None, :]
     return out
+
+def vibrate():
+    t = tt(.9); g = ((t % .45) < .32).astype(float); return (np.sin(2 * np.pi * 150 * t) * .6 + bp(noise(.9), 100, 400) * .5) * g * .7
+def msg_in():
+    s = np.zeros(int(.5 * SR))
+    for k, f in enumerate((1318, 1760)): b = np.sin(2 * np.pi * f * tt(.25)) * np.exp(-tt(.25) * 18) * .4; i = int(k * .08 * SR); s[i:i + len(b)] += b
+    return s
+def msg_out():
+    t = tt(.25); f = 600 + 1400 * t / .25; return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 10) * .35 + bp(noise(.25), 2000, 6000) * np.exp(-t * 30) * .1
+def typing():
+    s = np.zeros(int(1.2 * SR))
+    for k in range(9): c = bp(noise(.03), 2000, 7000) * np.exp(-tt(.03) * 150) * .4; i = int((k * .12 + rng.uniform(0, .04)) * SR); s[i:i + len(c)] += c
+    return s
+def rewind():
+    t = tt(1.0); f = 300 + 2500 * (t / 1.0) ** 2; s = np.sin(2 * np.pi * np.cumsum(f) / SR) * .25 + bp(noise(1.0), 1500, 6000) * .25 * (1 + np.sin(2 * np.pi * 30 * t))
+    return s * adsr(len(t), .05, None, r=.1)
+def school_bell():
+    t = tt(1.6); s = np.sin(2 * np.pi * 2200 * t) * (np.sin(2 * np.pi * 28 * t) > 0) * .25 + np.sin(2 * np.pi * 1100 * t) * .1
+    return s * adsr(len(t), .01, None, r=.3)
+def bus_pass():
+    t = tt(2.6); return (lp(noise(2.6), 300) * .8 + np.sin(2 * np.pi * (55 + 10 * np.sin(2 * np.pi * 3 * t)) * t) * .3) * np.sin(np.pi * t / 2.6) ** 2 * .8
+def heart_pop():
+    t = tt(.35); return np.sin(2 * np.pi * np.cumsum(500 + 900 * t / .35) / SR) * np.exp(-t * 9) * .4
+def paper_toss():
+    t = tt(.6); return bp(noise(.6), 1500, 7000) * np.sin(np.pi * t / .6) ** 3 * .3
+def record_scratch():
+    t = tt(.5); f = 900 * (1 - t / .5) + 200; return (np.sin(2 * np.pi * np.cumsum(f) / SR) * .3 + bp(noise(.5), 800, 5000) * .35) * adsr(len(t), .005, None, r=.05)
+def crack():
+    t = tt(.5); return hp(noise(.5), 2500) * np.exp(-t * 16) * .6 + np.sin(2 * np.pi * 180 * t) * np.exp(-t * 20) * .3
+TEEN_SFX = {'vibrate': (vibrate, .7, .05), 'msg_in': (msg_in, .55, .15), 'msg_out': (msg_out, .5, .1), 'typing': (typing, .5, .05), 'rewind': (rewind, .6, .2),
+  'school_bell': (school_bell, .35, .2), 'bus_pass': (bus_pass, .7, .1), 'heart_pop': (heart_pop, .5, .2), 'paper_toss': (paper_toss, .55, .1), 'record_scratch': (record_scratch, .6, .1), 'crack': (crack, .6, .2)}
 # ---------- build ----------
 if TL.get('song'):
-    put(MUS, natal_song([[M(t0), md] for t0, md in TL['song']], DUR), 0, .9, rev=.15)
+    put(MUS, natal_song([[M(t0), md] for t0, md in TL['song']], DUR, TL.get('bpm', 104), TL.get('songStyle', 'natal')), 0, .9, rev=.15)
 for kind, a, b, bpm in ([] if TL.get('song') else TL.get('score', [])):
     na, nb = M(a), M(b); d = nb - na
     put(MUS, (natal_section if kind.startswith('n_') else section)(kind, d, bpm)[:, :int((d + (2.0 if kind in ('sad', 'sadlp', 'drone', 'n_tender', 'n_finale', 'n_cozy', 'n_wonder', 'n_magic') else .4)) * SR)], na, .8, rev=.25)
@@ -624,6 +657,7 @@ SFXF = {'impact_big': (impact_big, 1.0, .35), 'impact': (impact, .8, .25), 'slam
         'glitch': (glitch_fx, .45, .05), 'glitch_small': (lambda: glitch_fx(.15), .3, .05), 'whoosh': (whoosh, .55, .15), 'whoosh_soft': (lambda: whoosh(.7, 200, 1500), .35, .15),
         'crowd_laugh': (laugh, .55, .25), 'crowd_gasp': (gasp, .6, .25), 'choir_swell': (lambda: choir([note(57), note(61), note(64), note(69)], 3.0, 'a', 1.2), .5, .4)}
 SFXF.update(NATAL_SFX)
+SFXF.update(TEEN_SFX)
 duck = np.ones(N)
 for name, t in TL['sfx']:
     nt = M(t)
@@ -653,7 +687,7 @@ if vp and SY:
     for s0, f0, n0 in SY['voice']:
         a0, b0 = int(max(0, s0 - .05) * SR), int((f0 + .2) * SR); seg = v[a0:b0].copy(); fl = int(.03 * SR); seg[:fl] *= np.linspace(0, 1, fl); seg[-fl:] *= np.linspace(1, 0, fl)
         put(VO, seg, max(0, n0 - .05), 1.0, 0, .08); i = int(max(0, n0 - .1) * SR); venv[i:i + len(seg) + int(.2 * SR)] = 1
-    venv = np.convolve(venv, np.ones(int(.15 * SR)) / int(.15 * SR), 'same'); g = 1 - .5 * venv; MUS *= g; AMB *= g; FX *= (1 - .2 * venv)
+    venv = fftconvolve(venv, np.ones(int(.15 * SR)) / int(.15 * SR), 'same'); g = 1 - .5 * venv; MUS *= g; AMB *= g; FX *= (1 - .2 * venv)
 
 # reverb
 ir_t = tt(2.4); IR = np.vstack([noise(2.4) * np.exp(-ir_t * 2.6), noise(2.4) * np.exp(-ir_t * 2.6)]); IR[:, :int(.01 * SR)] = 0; IR /= np.abs(IR).sum(axis=1, keepdims=True) ** .5 * 4

@@ -1,0 +1,821 @@
+{
+ "chapter": "esc1",
+ "script": [
+  "eco.js",
+  "natal.js",
+  "escola.js",
+  "es1.js"
+ ],
+ "fps": 30,
+ "crf": 17,
+ "preset": "slow",
+ "tune": "animation",
+ "ss": 1.5,
+ "jpegq": 0.97,
+ "bloom": 0.2,
+ "duration": 110.4,
+ "capEnd": 108.9,
+ "shakeMap": {
+  "impact": 18,
+  "impact_big": 30,
+  "sub_drop": 0,
+  "crack": 10,
+  "record_scratch": 8,
+  "vibrate": 6
+ },
+ "captions": [
+  {
+   "t": 0.2,
+   "e": 3.25,
+   "text": "Ela nunca mais falou com ele...",
+   "who": "N"
+  },
+  {
+   "t": 3.6,
+   "e": 6.65,
+   "text": "E ele não fazia *ideia do *porquê.",
+   "who": "N"
+  },
+  {
+   "t": 7.0,
+   "e": 10.25,
+   "text": "Depois daquele dia, o Jesa *guardou *tudo pra ele.",
+   "who": "N"
+  },
+  {
+   "t": 10.6,
+   "e": 14.05,
+   "text": "Sorria no grupo. *Fazia *piada.",
+   "who": "N"
+  },
+  {
+   "t": 14.4,
+   "e": 17.45,
+   "text": "Fingia que tava *tudo *bem.",
+   "who": "N"
+  },
+  {
+   "t": 17.8,
+   "e": 20.85,
+   "text": "E os meses foram *passando.",
+   "who": "N"
+  },
+  {
+   "t": 21.2,
+   "e": 24.25,
+   "text": "Até que, numa noite... o celular dele *vibrou.",
+   "who": "N"
+  },
+  {
+   "t": 24.6,
+   "e": 27.45,
+   "text": "Oiii! Tu é o *Jesa, né?",
+   "who": "A"
+  },
+  {
+   "t": 27.8,
+   "e": 31.05,
+   "text": "Era a Ana. A *melhor *amiga *da *Lívia.",
+   "who": "N"
+  },
+  {
+   "t": 31.4,
+   "e": 35.05,
+   "text": "No começo, era só *conversa *boba.",
+   "who": "N"
+  },
+  {
+   "t": 35.4,
+   "e": 37.1,
+   "text": "Jaaa? Fica *mais *um *pouco...",
+   "who": "A"
+  },
+  {
+   "t": 37.4,
+   "e": 39.05,
+   "text": "Ela puxava assunto *todo *dia.",
+   "who": "N"
+  },
+  {
+   "t": 39.4,
+   "e": 42.85,
+   "text": "E na escola, sempre dava um jeito de sentar *do *lado *dele.",
+   "who": "N"
+  },
+  {
+   "t": 43.2,
+   "e": 46.85,
+   "text": "Diferente da Lívia... a Ana *não *escondia *nada.",
+   "who": "N"
+  },
+  {
+   "t": 47.2,
+   "e": 50.25,
+   "text": "E deixava isso *bem *claro.",
+   "who": "N"
+  },
+  {
+   "t": 50.6,
+   "e": 53.85,
+   "text": "Ela gosta... *de *mim?",
+   "who": "J"
+  },
+  {
+   "t": 54.2,
+   "e": 57.45,
+   "text": "Pela primeira vez... *alguém *escolhia *ele.",
+   "who": "N"
+  },
+  {
+   "t": 57.8,
+   "e": 61.05,
+   "text": "E o Jesa começou a *gostar *disso.",
+   "who": "N"
+  },
+  {
+   "t": 61.4,
+   "e": 64.85,
+   "text": "Até que chegou o dia do *passeio *da *escola.",
+   "who": "N"
+  },
+  {
+   "t": 65.2,
+   "e": 66.9,
+   "text": "Posso sentar *aqui?",
+   "who": "A"
+  },
+  {
+   "t": 67.3,
+   "e": 69.05,
+   "text": "Pode sentar, *ué.",
+   "who": "J"
+  },
+  {
+   "t": 69.4,
+   "e": 72.85,
+   "text": "Os dois passaram o passeio inteiro *juntos.",
+   "who": "N"
+  },
+  {
+   "t": 73.2,
+   "e": 76.65,
+   "text": "Dividiram o lanche... *riram *de *tudo.",
+   "who": "N"
+  },
+  {
+   "t": 77.0,
+   "e": 80.65,
+   "text": "Fazia tempo que ele não se sentia assim... *Leve.",
+   "who": "N"
+  },
+  {
+   "t": 81.0,
+   "e": 84.65,
+   "text": "Mas ele não percebeu... que *alguém *tava *olhando.",
+   "who": "N"
+  },
+  {
+   "t": 85.0,
+   "e": 87.85,
+   "text": "A *Lívia.",
+   "who": "N"
+  },
+  {
+   "t": 88.2,
+   "e": 91.85,
+   "text": "Na volta, ela foi o caminho inteiro olhando *pela *janela.",
+   "who": "N"
+  },
+  {
+   "t": 92.2,
+   "e": 94.3,
+   "text": "Lívia? Tá *tudo *bem?",
+   "who": "J"
+  },
+  {
+   "t": 94.7,
+   "e": 96.05,
+   "text": "Ela *não *respondeu.",
+   "who": "N"
+  },
+  {
+   "t": 96.4,
+   "e": 100.05,
+   "text": "Nem naquele dia... *nem *nos *outros.",
+   "who": "N"
+  },
+  {
+   "t": 100.4,
+   "e": 103.65,
+   "text": "E o Jesa não fazia ideia *do *porquê.",
+   "who": "N"
+  },
+  {
+   "t": 104.0,
+   "e": 108.85,
+   "text": "Até que, na sala de aula... caiu um *bilhete *na *mesa *dele.",
+   "who": "N"
+  }
+ ],
+ "sfx": [
+  [
+   "impact",
+   0.0
+  ],
+  [
+   "sub_drop",
+   0.05
+  ],
+  [
+   "heartbeat",
+   0.4
+  ],
+  [
+   "sting_sad",
+   1.0
+  ],
+  [
+   "msg_out",
+   3.6
+  ],
+  [
+   "msg_out",
+   4.3
+  ],
+  [
+   "msg_out",
+   5.0
+  ],
+  [
+   "glitch_small",
+   5.6
+  ],
+  [
+   "impact",
+   5.6
+  ],
+  [
+   "rewind",
+   5.8
+  ],
+  [
+   "record_scratch",
+   6.75
+  ],
+  [
+   "whoosh_soft",
+   6.75
+  ],
+  [
+   "whoosh_soft",
+   10.35
+  ],
+  [
+   "whoosh_soft",
+   14.15
+  ],
+  [
+   "whoosh_soft",
+   17.55
+  ],
+  [
+   "whoosh_soft",
+   20.95
+  ],
+  [
+   "whoosh_soft",
+   24.35
+  ],
+  [
+   "whoosh_soft",
+   27.55
+  ],
+  [
+   "whoosh_soft",
+   31.15
+  ],
+  [
+   "whoosh_soft",
+   35.15
+  ],
+  [
+   "whoosh_soft",
+   39.15
+  ],
+  [
+   "whoosh_soft",
+   42.95
+  ],
+  [
+   "whoosh_soft",
+   46.95
+  ],
+  [
+   "whoosh_soft",
+   50.35
+  ],
+  [
+   "whoosh_soft",
+   53.95
+  ],
+  [
+   "whoosh_soft",
+   57.55
+  ],
+  [
+   "whoosh_soft",
+   61.15
+  ],
+  [
+   "whoosh_soft",
+   64.95
+  ],
+  [
+   "whoosh_soft",
+   69.15
+  ],
+  [
+   "whoosh_soft",
+   72.95
+  ],
+  [
+   "whoosh_soft",
+   76.75
+  ],
+  [
+   "whoosh_soft",
+   80.75
+  ],
+  [
+   "whoosh_soft",
+   84.75
+  ],
+  [
+   "whoosh_soft",
+   87.95
+  ],
+  [
+   "whoosh_soft",
+   91.95
+  ],
+  [
+   "whoosh_soft",
+   96.15
+  ],
+  [
+   "whoosh_soft",
+   100.15
+  ],
+  [
+   "whoosh_soft",
+   103.75
+  ],
+  [
+   "whoosh_soft",
+   108.95
+  ],
+  [
+   "school_bell",
+   6.9
+  ],
+  [
+   "crowd_laugh",
+   7.3
+  ],
+  [
+   "crowd_laugh",
+   12.3
+  ],
+  [
+   "pop",
+   12.3
+  ],
+  [
+   "crack",
+   16.2
+  ],
+  [
+   "sting_sad",
+   16.3
+  ],
+  [
+   "page_flip",
+   18.6
+  ],
+  [
+   "page_flip",
+   19.7
+  ],
+  [
+   "tick_tock",
+   17.6
+  ],
+  [
+   "vibrate",
+   22.6
+  ],
+  [
+   "vibrate",
+   23.5
+  ],
+  [
+   "msg_in",
+   25.3
+  ],
+  [
+   "impact",
+   25.4
+  ],
+  [
+   "sting_cute",
+   27.8
+  ],
+  [
+   "twinkle",
+   27.9
+  ],
+  [
+   "pop",
+   29.0
+  ],
+  [
+   "msg_out",
+   31.5
+  ],
+  [
+   "msg_in",
+   32.3
+  ],
+  [
+   "msg_out",
+   33.1
+  ],
+  [
+   "typing",
+   33.5
+  ],
+  [
+   "msg_in",
+   34.2
+  ],
+  [
+   "msg_out",
+   35.3
+  ],
+  [
+   "msg_in",
+   35.8
+  ],
+  [
+   "msg_in",
+   36.5
+  ],
+  [
+   "msg_out",
+   37.6
+  ],
+  [
+   "msg_in",
+   38.3
+  ],
+  [
+   "heart_pop",
+   37.9
+  ],
+  [
+   "heart_pop",
+   38.4
+  ],
+  [
+   "footsteps",
+   39.4
+  ],
+  [
+   "boing",
+   40.9
+  ],
+  [
+   "heart_pop",
+   41.1
+  ],
+  [
+   "heart_pop",
+   44.3
+  ],
+  [
+   "heart_pop",
+   44.8
+  ],
+  [
+   "sting_sad",
+   43.3
+  ],
+  [
+   "heart_pop",
+   47.2
+  ],
+  [
+   "twinkle",
+   48.5
+  ],
+  [
+   "giggle",
+   48.6
+  ],
+  [
+   "heartbeat",
+   50.8
+  ],
+  [
+   "heartbeat",
+   51.8
+  ],
+  [
+   "riser_short",
+   52.4
+  ],
+  [
+   "impact",
+   55.8
+  ],
+  [
+   "chime_big",
+   55.8
+  ],
+  [
+   "twinkle",
+   56.0
+  ],
+  [
+   "msg_out",
+   58.2
+  ],
+  [
+   "heart_pop",
+   58.6
+  ],
+  [
+   "bus_pass",
+   61.2
+  ],
+  [
+   "school_bell",
+   63.8
+  ],
+  [
+   "footsteps",
+   65.2
+  ],
+  [
+   "pop",
+   67.2
+  ],
+  [
+   "giggle",
+   70.0
+  ],
+  [
+   "camera",
+   73.2
+  ],
+  [
+   "camera",
+   74.0
+  ],
+  [
+   "camera",
+   74.9
+  ],
+  [
+   "camera",
+   75.8
+  ],
+  [
+   "crowd_laugh",
+   74.9
+  ],
+  [
+   "magic_up",
+   79.1
+  ],
+  [
+   "twinkle",
+   79.4
+  ],
+  [
+   "heartbeat",
+   83.0
+  ],
+  [
+   "sub_drop",
+   83.4
+  ],
+  [
+   "impact",
+   83.4
+  ],
+  [
+   "sting_sad",
+   85.0
+  ],
+  [
+   "heartbeat",
+   85.8
+  ],
+  [
+   "footsteps",
+   94.6
+  ],
+  [
+   "sting_sad",
+   94.5
+  ],
+  [
+   "msg_out",
+   96.5
+  ],
+  [
+   "msg_out",
+   98.4
+  ],
+  [
+   "msg_out",
+   99.2
+  ],
+  [
+   "glitch_small",
+   96.2
+  ],
+  [
+   "glitch_small",
+   98.2
+  ],
+  [
+   "tick_tock",
+   100.4
+  ],
+  [
+   "school_bell",
+   103.8
+  ],
+  [
+   "paper_toss",
+   104.6
+  ],
+  [
+   "heartbeat",
+   106.0
+  ],
+  [
+   "impact_big",
+   106.4
+  ],
+  [
+   "sub_drop",
+   106.4
+  ],
+  [
+   "heartbeat",
+   107.4
+  ],
+  [
+   "heartbeat",
+   108.1
+  ],
+  [
+   "stinger",
+   108.7
+  ]
+ ],
+ "song": [
+  [
+   0,
+   "sad"
+  ],
+  [
+   6.8,
+   "soft"
+  ],
+  [
+   21.0,
+   "build"
+  ],
+  [
+   27.6,
+   "full"
+  ],
+  [
+   43.0,
+   "soft"
+  ],
+  [
+   47.0,
+   "full"
+  ],
+  [
+   50.4,
+   "soft"
+  ],
+  [
+   55.8,
+   "drop"
+  ],
+  [
+   61.2,
+   "full"
+  ],
+  [
+   79.1,
+   "drop"
+  ],
+  [
+   83.39999999999999,
+   "tense"
+  ],
+  [
+   84.8,
+   "sad"
+  ],
+  [
+   103.8,
+   "tense"
+  ],
+  [
+   109.0,
+   "off"
+  ]
+ ],
+ "songStyle": "teen",
+ "bpm": 96,
+ "amb": [
+  [
+   "rain_in",
+   0,
+   3.4
+  ],
+  [
+   "room",
+   3.4,
+   6.8
+  ],
+  [
+   "hall",
+   6.8,
+   10.4
+  ],
+  [
+   "park",
+   10.4,
+   17.6
+  ],
+  [
+   "room",
+   21.0,
+   39.2
+  ],
+  [
+   "park",
+   39.2,
+   43.0
+  ],
+  [
+   "city",
+   61.2,
+   65.0
+  ],
+  [
+   "park",
+   69.2,
+   88.0
+  ],
+  [
+   "rain_in",
+   88.0,
+   92.0
+  ],
+  [
+   "hall",
+   92.0,
+   96.2
+  ],
+  [
+   "hall",
+   100.2,
+   109.0
+  ]
+ ],
+ "who": {
+  "J": [
+   "Jesa",
+   "#2c3a5e"
+  ],
+  "A": [
+   "Ana",
+   "#3aa17e"
+  ],
+  "L": [
+   "Lívia",
+   "#a0784a"
+  ]
+ }
+}
