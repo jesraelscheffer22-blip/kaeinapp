@@ -1,6 +1,6 @@
 # Roteiro narração — A Casa do Fim da Rua, Parte 1
 
-Duração do vídeo: ~1min32. Os tempos abaixo são do vídeo sem voz; quando a voz chegar eu ajusto as cenas no ritmo dela.
+Duração do vídeo: ~1min35. Os tempos abaixo são do vídeo sem voz; quando a voz chegar eu ajusto as cenas no ritmo dela.
 
 ## Como gerar no ElevenLabs (v3)
 

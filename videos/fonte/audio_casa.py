@@ -118,6 +118,13 @@ def music_box_wrong():  # caixinha de música desafinada e lenta (lembrança)
     for k, n in enumerate(notes):
         f = 440 * 2 ** ((n - 69) / 12) * (1 - .015 * k); t = tt(1.2); b = (np.sin(2 * np.pi * f * t) + .3 * np.sin(2 * np.pi * 2 * f * t)) * np.exp(-t * 4) * .12; i = int(k * .38 * SR); s[i:i + len(b)] += b[:len(s) - i]
     return s
+def wet_breath():  # respiração molhada e rouca, grave
+    t = tt(1.6); s = bp(noise(1.6), 120, 900) * (np.sin(np.pi * t / 1.6) ** 1.5) * (1 + .8 * np.sin(2 * np.pi * 31 * t)) * .7
+    s += bp(noise(1.6), 1500, 4000) * (rng.random(len(t)) < .01) * 2 * np.sin(np.pi * t / 1.6)
+    return s
+def shriek():  # guincho distorcido, curto
+    t = tt(1.1); f = 900 + 500 * np.sin(2 * np.pi * 7 * t) + 300 * t; s = np.tanh(np.sin(2 * np.pi * np.cumsum(f) / SR) * 4) * .25 + bp(noise(1.1), 1500, 6000) * .35
+    return fade(s * np.exp(-t * 1.8), .02, .3)
 SFX = {k: v for k, v in globals().items() if callable(v) and k in [x[0] for x in TL['sfx']]}
 
 # ---------------- ambientes ----------------

@@ -2,18 +2,18 @@
  "page": "horror.html",
  "script": [
   "casa_env.js",
+  "casa_real.js",
   "casa1.js"
  ],
  "fps": 30,
  "crf": 18,
  "preset": "slow",
  "jpegq": 0.92,
- "duration": 92.4,
- "capEnd": 90.6,
+ "duration": 94.1,
+ "capEnd": 92.3,
  "shakeMap": {
   "knock": 14,
-  "door_creak_long": 0,
-  "sub_hit": 0
+  "sub_hit": 22
  },
  "capY": 1590,
  "capSize": 84,
@@ -517,8 +517,20 @@
    87.0
   ],
   [
+   "sting_low",
+   89.3
+  ],
+  [
    "sub_hit",
    90.6
+  ],
+  [
+   "wet_breath",
+   90.65
+  ],
+  [
+   "shriek",
+   91.2
   ]
  ],
  "amb": [

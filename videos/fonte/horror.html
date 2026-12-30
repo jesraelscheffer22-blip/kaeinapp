@@ -136,7 +136,7 @@ function drawCaps(c,t){const cp=CAPS.find(k=>t>=k.t&&t<k.e);if(!cp)return;const 
   c.font=`900 ${sz}px Mont`;const sp=26;const wd=cp.ws.map(w=>c.measureText(w.w.toUpperCase()).width);let tot=wd.reduce((a,b)=>a+b,0)+sp*(wd.length-1);let sc0=Math.min(1,980/tot);
   c.save();c.translate(540,y);c.scale(sc0,sc0);let x=-tot/2;
   if(cp.who){const nm=(TL.who||{})[cp.who]||cp.who;c.font='900 40px Mont';const w2=c.measureText(nm).width+50;rr(c,-w2/2,-sz*.5-78,w2,58,12);c.fillStyle='#000';c.fill();c.lineWidth=4;c.strokeStyle='#ffd400';c.stroke();txt(c,nm,0,-sz*.5-48,40,'#ffd400');}
-  cp.ws.forEach((w,i)=>{const p=prog(t,w.t,w.t+.1);c.save();c.translate(x+wd[i]/2,0);c.globalAlpha=t>=w.t?1:0;c.scale(lerp(1.08,1,eo(p)),lerp(1.08,1,eo(p)));txt(c,w.w.toUpperCase(),0,0,sz,w.k?'#ffd400':'#fff','Mont',900,'center','#000',22);c.restore();x+=wd[i]+sp;});
+  const p=prog(t,cp.t,cp.t+.12);c.scale(lerp(1.1,1,eo(p)),lerp(1.1,1,eo(p)));cp.ws.forEach((w,i)=>{c.save();c.translate(x+wd[i]/2,0);txt(c,w.w.toUpperCase(),0,0,sz,w.k?'#ffd400':'#fff','Mont',900,'center','#000',22);c.restore();x+=wd[i]+sp;});
   c.restore();}
 
 // ======================= QUADRO =======================
