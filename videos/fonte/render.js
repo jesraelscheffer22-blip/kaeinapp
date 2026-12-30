@@ -8,6 +8,7 @@ const tl = JSON.parse(fs.readFileSync(path.join(dir, process.env.TLFILE || 'time
   p.on('pageerror', e => console.error('PAGEERR', e.message));
   p.on('console', m => console.log('console:', m.text()));
   await p.goto('file://' + path.join(dir, tl.page || 'index.html'));
+  if (tl.images) for (const [k, f] of Object.entries(tl.images)) if (!f.startsWith('data:')) tl.images[k] = 'data:image/png;base64,' + fs.readFileSync(path.join(dir, f)).toString('base64');
   await p.evaluate(t => window.init(t), tl);
   const mode = process.argv[2];
   if (mode === 'preview') {

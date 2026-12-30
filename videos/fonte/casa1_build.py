@@ -50,9 +50,9 @@ sfx+= [["drone",0.0],["clock_tick",0.1]]+k3(1.2)+[["heartbeat",S(2)+.2],["wind",
  [["digital_beep",S(16)+x] for x in (0,1,2)]+[["drip",S(17)+x] for x in (.2,.9,1.6,2.3)]+[["wall_breath",S(18)+1.4],["heartbeat",S(18)+2.0],["floor_creak",S(19)+.2],["flashlight",S(19)+.1],
  ["board_pry",S(20)+.2],["dust_fall",S(20)+1.2],["book_thump",S(21)],["page_turn",S(22)],["pencil_scratch",S(22)+.3],["music_box_wrong",S(23)],["page_turn",S(24)],["pencil_scratch",S(24)+.2],
  ["page_turn",S(25)],["scratch_fast",S(25)+.1],["page_turn",S(26)],["drone",S(26)],["sting_low",S(27)+1.2],["heartbeat",S(28)],["digital_beep",S(29)+.1]]+k3(S(30)+.3)+\
- [["heartbeat",S(31)+.3],["heartbeat",S(31)+1.3],["sting_low",S(32)+.2],["breath",S(33)],["door_creak_long",S(34)+.3],["drone",S(34)],["sting_low",S(34)+2.3],["sub_hit",S(35)],["wet_breath",S(35)+.05],["shriek",S(35)+.6]]
+ [["heartbeat",S(31)+.3],["heartbeat",S(31)+1.3],["sting_low",S(32)+.2],["breath",S(33)],["door_creak_long",S(34)+.3],["drone",S(34)],["sting_low",S(34)+2.3],["sub_hit",S(35)],["wet_breath",S(35)+.05],["shriek",S(35)+.5],["footsteps_slow",S(3)+1.5],["sting_low",S(4)+.6],["heartbeat",S(6)+1.5]]
 amb=[["night_room",0,S(3)],["wind_out",S(3),S(8)],["house",S(8),S(12)],["night_room",S(12),S(17)],["house",S(17),S(19)],["closet",S(19),S(22)],["night_room",S(22),S(35)]]
-tl={"page":"horror.html","script":["casa_env.js","casa_real.js","casa1.js"],"fps":30,"crf":18,"preset":"slow","jpegq":.92,"duration":B[-1],"capEnd":A[-1],
+tl={"page":"horror.html","script":["casa_env.js","casa_real.js","casa_ext.js","casa1.js"],"images":{"rua1":"img/rua1.png","rua2":"img/rua2.png","rua3":"img/rua3.png","m_frente":"img/monstro_frente.png","m_lado":"img/monstro_lado.png","m_costas":"img/monstro_costas.png"},"fps":30,"crf":18,"preset":"slow","jpegq":.92,"duration":B[-1],"capEnd":A[-1],
  "shakeMap":{"knock":14,"sub_hit":22},"capY":1590,"capSize":84,"who":{"T":"THEO"},"captions":C,"sfx":[[n,round(x,2)] for n,x in sfx],"amb":amb}
 json.dump(tl,open('t_casa1.json','w'),ensure_ascii=False,indent=1)
 print(B[-1]);print(' '.join(str(round(A[i]+ds[i]*.6,2)) for i in range(len(A))))

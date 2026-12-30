@@ -12,23 +12,31 @@ const knockFx=(lt,st)=>knockT.reduce((a,k)=>a+(lt>st+k&&lt<st+k+.15?.08:0),0);
 add(3.6,{z:[1.0,1.12],draw:(c,lt,T)=>{bedroom(c,T,{});shade(c,'rgba(2,3,10,.75)');alarmClock(c,540,920,1.5,T);dust(c,0,0,1080,1920,T,30);}});
 // 2 Theo acordado
 add(2.4,{z:[1.55,1.65],cx:300,cy:1000,draw:(c,lt,T)=>{bedroom(c,T,{});theoBed(c,T,{expr:'fear',look:1,lookY:-.2});dark(c,250,900,150,800,.8);}});
-// 3 rua, a casa do fim
-add(3.4,{z:[1.0,1.18],cy:960,cy2:1000,draw:(c,lt,T)=>{street(c,T,{dusk:true,flicker:true});}});
-// 4 a casa mais barata
-add(2.4,{z:[1.0,1.07],draw:(c,lt,T)=>{yard(c,T,{face:prog(lt,1.0,2.2)*.8});if(0){
-  c.save();c.translate(940,1450);c.rotate(-.08);c.strokeStyle='#0d0d10';c.lineCap='round';c.lineWidth=30;c.beginPath();c.moveTo(0,0);c.lineTo(10,-500);c.stroke();c.lineWidth=12;for(let k=0;k<5;k++){c.beginPath();c.moveTo(6,-260-k*50);c.quadraticCurveTo(-60-k*20,-340-k*40,-130+k*10,-420-k*50);c.stroke();}c.restore();
-  }}});
-// 5 barata demais (placa)
-add(1.8,{z:[1.25,1.32],cy:1180,draw:(c,lt,T)=>{yard(c,T,{face:.8});c.save();c.translate(540,1180);c.rotate(Math.sin(T*1.5)*.04-.05);c.strokeStyle='#222';c.lineWidth=4;c.beginPath();c.moveTo(-120,-120);c.lineTo(-90,-40);c.moveTo(120,-120);c.lineTo(90,-40);c.stroke();
-  rr(c,-200,-40,400,180,8);fs(c,'#c9bfa0',8);txt(c,'ALUGA-SE',0,10,52,'#7a1a1a');txt(c,'R$ 300',0,80,62,'#2a1a1a');c.restore();}});
-// 6 vizinhos evitam olhar (cortina)
-add(2.6,{z:[1.0,1.06],draw:(c,lt,T)=>{c.fillStyle='#262a34';c.fillRect(-2000,-2000,5000,6000);for(let i=-400;i<1500;i+=60){c.fillStyle='rgba(0,0,0,.15)';c.fillRect(i,-400,4,2600);}
-  rr(c,240,520,600,760,10);fs(c,'#e0b870',12);glow(c,540,900,500,'rgba(255,200,120,.35)');
-  chibi(c,Vz({x:540,y:1640,s:1.15,T,expr:'serious',look:lt<1.2?1:0,headTilt:lt>1.2?-.1:0}));
-  const cu=eio(prog(lt,1.0,2.2));c.fillStyle='#7a3a3a';c.fillRect(240,520,300*cu,760);c.fillRect(840-300*cu,520,300*cu,760);c.fillStyle='rgba(0,0,0,.2)';for(let k=0;k<6;k++){c.fillRect(240+k*50*cu,520,8,760);c.fillRect(840-k*50*cu,520,8,760);}
-  c.strokeStyle=OL;c.lineWidth=12;c.strokeRect(240,520,600,760);c.beginPath();c.moveTo(540,520);c.lineTo(540,1280);c.stroke();rr(c,200,1280,680,40,6);fs(c,'#3a3a44',8);}});
-// 7 sinal da cruz
-add(2.8,{z:[1.1,1.2],cy:1050,draw:(c,lt,T)=>{street(c,T,{flicker:true});shade(c,'rgba(0,0,0,.35)');const a=kf(lt,[[0,.2],[.5,2.9],[1.0,2.2],[1.4,2.6],[1.8,2.0],[2.8,2.0]]);chibi(c,Vz({x:560,y:1620,s:1.15,T,expr:'fear',armR:a,bendR:1.5,look:-1}));dark(c,560,1100,200,800,.7);}});
+// 3 a mudança: aérea com os dois minúsculos subindo a rua, depois nível do chão andando de costas
+const pair=(c,T,Z,t0,o={})=>{const w=T*6.2;const th=walkerPos(Z,-115),ma=walkerPos(Z+.02,120);
+  for(const p of [th,ma])longShadow(c,p.x,p.y,p.s,p===th?-.4:.4);
+  nightDraw(c,.42,c=>{suitcase(c,ma.x+78*ma.s,ma.y,ma.s*1.05);
+  chibi(c,Ma({x:ma.x,y:ma.y-Math.abs(Math.sin(w+1))*6*ma.s,s:ma.s,T,back:true,walk:o.stop?null:w+1,armR:.35}));
+  chibi(c,Th({x:th.x,y:th.y-Math.abs(Math.sin(w))*6*th.s,s:th.s,T,back:true,walk:o.stop?null:w,backpack:'#3d4a3a',headTilt:o.look?-.15:0}));});};
+add(3.4,{z:[1.0,1.06],draw:(c,lt,T)=>{if(lt<1.5){const M=cover(c,'rua2');const k=lt/1.5;for(const [dx,col] of [[-10,'th'],[10,'ma']]){const [x,y]=M.P(512+dx*.6,1290-k*60);const s=.11;
+    c.fillStyle='rgba(0,0,0,.45)';c.beginPath();c.ellipse(x,y,9,3,0,0,7);c.fill();nightDraw(c,.42,c=>chibi(c,(col==='th'?Th:Ma)({x,y,s,T,back:true,walk:T*7+(col==='th'?0:1),shadow:false})));}
+    lampOff(c,M,448,820,60,flick(T,1));}
+  else{const M=cover(c,'rua1');lampOff(c,M,330,370,110,flick(T,2));const k=(lt-1.5)/1.9;pair(c,T,1.75+k*.45,lt);}}});
+// 4 a casa mais barata — vulto na porta
+add(2.4,{z:[1.0,2.1],cx:600,cy:1060,cx2:560,cy2:860,draw:(c,lt,T)=>{const M=cover(c,'rua1');lampOff(c,M,655,600,80,flick(T,5)*.6);pair(c,T,1.6+lt*.12,lt);
+  const [dx,dy]=M.P(512,868);const a=prog(lt,.5,1.3)*(1-prog(lt,2.2,2.32));if(a>0)monster(c,'frente',dx,dy,150,T,{alpha:a,filter:'brightness(.6)',eyeGlow:30});}});
+// 5 barata demais — placa na escada
+add(1.8,{z:[1.85,1.95],cx:585,cy:960,draw:(c,lt,T)=>{const M=cover(c,'rua1');const [sx,sy]=M.P(452,905);c.save();c.translate(sx,sy);c.rotate(Math.sin(T*1.6)*.05-.06);c.strokeStyle='#111';c.lineWidth=2;c.beginPath();c.moveTo(-26,-30);c.lineTo(-20,-10);c.moveTo(26,-30);c.lineTo(20,-10);c.stroke();
+  rr(c,-44,-10,88,46,3);fs(c,'#c9bfa0',2,'#222');txt(c,'ALUGA-SE',0,4,13,'#7a1a1a');txt(c,'R$ 300',0,24,16,'#2a1a1a');c.restore();}});
+// 6 vizinhos evitam olhar: as janelas acesas apagam uma por uma; lá no alto da escada, alguém parado
+add(2.6,{z:[1.0,1.08],cx:540,cy:900,draw:(c,lt,T)=>{const M=cover(c,'rua3',{dx:-60});
+  const off=(ix,iy,w,h,t0)=>{const k=prog(lt,t0,t0+.12);if(k<=0)return;const [x,y]=M.P(ix-3,iy-3);c.fillStyle=`rgba(12,10,12,${.92*k})`;c.fillRect(x,y,(w+6)*M.sc,(h+6)*M.sc);};
+  off(395,418,9,17,.5);off(426,283,9,8,1.0);off(219,573,20,28,1.5);
+  const [mx,my]=M.P(902,382);monster(c,'frente',mx,my,130,T,{alpha:.95,filter:'brightness(.7)',eyeGlow:26});}});
+// 7 a vizinha faz o sinal da cruz enquanto eles passam
+add(2.8,{z:[1.32,1.4],cx:430,cy:1230,draw:(c,lt,T)=>{const M=cover(c,'rua1');lampOff(c,M,330,370,110,flick(T,7));
+  const vz=walkerPos(1.75,-780);const a=kf(lt,[[0,.2],[.5,2.9],[1.0,2.2],[1.4,2.6],[1.8,2.0],[2.8,2.0]]);longShadow(c,vz.x,vz.y,vz.s,.3);
+  nightDraw(c,.3,c=>chibi(c,Vz({x:vz.x,y:vz.y,s:vz.s,T,expr:'fear',armR:a,bendR:1.5,look:1})));pair(c,T,1.8+lt*.15,lt,{look:1});}});
 // 8 papel de parede descascando
 add(2.8,{z:[1.0,1.1],draw:(c,lt,T)=>{room(c,T,{peel:7});box(c,120,1420,260,200,'cozinha');box(c,700,1460,300,220,'Theo');box(c,760,1300,200,160);
   chibi(c,Th({x:430,y:1600,s:.8,T,expr:'worried',look:-1,lookY:-.4}));chibi(c,Ma({x:620,y:1590,s:.8,T,expr:'tired',look:1,armL:.6,armR:.6}));dark(c,540,600,200,1100,.65);dust(c,0,300,1080,1300,T,50);}});
@@ -39,7 +47,7 @@ add(2.4,{z:[1.45,1.52],cy:1080,draw:(c,lt,T)=>{room(c,T,{bx0:300,bx1:780,by0:520
 // 11 Dona Marta cansada
 add(2.6,{z:[1.4,1.46],cy:1080,draw:(c,lt,T)=>{room(c,T,{bulbOn:true});box(c,700,1300,300,240,'frágil');chibi(c,Ma({x:480,y:1700,s:1.2,T,expr:'tired',lookY:.4,look:-.4,headTilt:.06}));dark(c,480,1000,250,900,.55);}});
 // 12 primeira noite, sem dormir
-add(2.6,{z:[1.0,1.08],draw:(c,lt,T)=>{bedroom(c,T,{});theoBed(c,T,{expr:'worried',lookY:-1,look:.3});dark(c,250,500,300,1300,.72);dust(c,100,300,700,1500,T,40,'190,210,255');}});
+add(2.6,{z:[1.0,1.08],draw:(c,lt,T)=>{bedroom(c,T,{});c.save();c.beginPath();c.rect(80,300,300,380);c.clip();monster(c,'frente',290,700,170,T,{alpha:prog(lt,.6,1.4),filter:'brightness(.55)',eyeGlow:18});c.restore();theoBed(c,T,{expr:'worried',lookY:-1,look:.3});dark(c,250,500,300,1300,.72);dust(c,100,300,700,1500,T,40,'190,210,255');}});
 // 13 3:33
 add(2.0,{z:[3.0,3.2],cx:560,cy:1120,draw:(c,lt,T)=>{bedroom(c,T,{});dark(c,560,1120,60,500,.92);}});
 // 14 TOC TOC TOC (dentro da parede)
@@ -89,9 +97,10 @@ add(2.4,{z:[1.1,1.28],cx:1030,cy:930,draw:(c,lt,T)=>{bedroom(c,T,{});dark(c,1030
 // 33 THEO: ...Mãe?
 add(1.8,{z:[1.7,1.75],cx:200,cy:1000,draw:(c,lt,T)=>{bedroom(c,T,{wx:700});theoBed(c,T,{expr:'scared',look:1,lookY:.1});dark(c,140,980,120,560,.9);}});
 // 34 a porta abre sozinha
-add(3.6,{z:[1.2,1.55],cx:1000,cy:900,draw:(c,lt,T)=>{bedroom(c,T,{door:eio(prog(lt,.3,3.0))*.55,fingers:prog(lt,1.0,3.5)});if(lt>2.3){const p=eo(prog(lt,2.3,3.4));c.save();c.beginPath();c.rect(1056,490,160,880);c.clip();moradorHead(c,1200-p*90,760,.42,T,{mouth:.15+p*.35,tilt:-1.3,twitch:1});c.restore();}glow(c,940,880,420,'rgba(170,190,230,.12)');dark(c,980,900,200,800,.85);}});
-// 34b o rosto dele
-add(1.7,{z:[1.05,1.18],fx:lt=>({flash:lt<.08?.5:0}),draw:(c,lt,T)=>{c.fillStyle='#050506';c.fillRect(-2000,-2000,5000,6000);glow(c,540,900,700,'rgba(120,140,170,.18)');moradorHead(c,540,940,1.55,T,{mouth:.35+eo(prog(lt,0,1.5))*.6,tilt:-.18+Math.sin(T*9)*.01,twitch:1});for(let k=0;k<4;k++)finger(c,150+k*36,1850,.15+k*.08,320,28,.6,T);dark(c,540,900,350,1000,.8);}});
+add(3.6,{z:[1.2,1.55],cx:1000,cy:900,draw:(c,lt,T)=>{bedroom(c,T,{door:eio(prog(lt,.3,3.0))*.55,fingers:prog(lt,1.0,3.5)});if(lt>1.6){const p=eo(prog(lt,1.6,3.2));c.save();c.beginPath();c.rect(1056,490,160,890);c.clip();monster(c,'lado',1260-p*110,1390,1250,T,{filter:'brightness(.55)',eyeGlow:30});c.restore();}glow(c,940,880,420,'rgba(170,190,230,.12)');dark(c,980,900,200,800,.85);}});
+// 34b ele, inteiro, dentro do quarto
+add(2.0,{z:[1.0,1.55],cy:960,cy2:560,fx:lt=>({flash:lt<.06?.45:0}),draw:(c,lt,T)=>{bedroom(c,T,{door:.55});shade(c,'rgba(2,3,8,.7)');const fl=Math.sin(T*31)>.6?.25:0;
+  glow(c,540,700,900,`rgba(140,160,200,${.12+fl})`);monster(c,'frente',540+Math.sin(T*23)*2,2010,1880,T,{filter:`brightness(${.62+fl}) contrast(1.15)`,eyeGlow:34});dark(c,540,700,300,1100,.75);}});
 // 35 preto
 add(1.8,{draw:(c)=>{c.fillStyle='#000';c.fillRect(-2000,-2000,5000,6000);}});
 

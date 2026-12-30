@@ -180,9 +180,9 @@ function moradorHead(c,x,y,s,T,o={}){const mo=o.mouth??.4,tilt=o.tilt??0;c.save(
 function finger(c,x,y,ang,len,w,curl,T){c.save();c.translate(x,y);c.rotate(ang);let px=0,py=0,a=0;const seg=4;
   for(let i=0;i<seg;i++){const l=len/seg,na=a+curl*(i+1)/seg+Math.sin(T*2.4+i)*.04,nx=px+Math.sin(na)*l,ny=py-Math.cos(na)*l,ww=w*(1-i*.12);
     c.lineCap='round';c.lineWidth=ww+5;c.strokeStyle='#0d0e0b';c.beginPath();c.moveTo(px,py);c.lineTo(nx,ny);c.stroke();
-    c.lineWidth=ww;c.strokeStyle='#6e7163';c.beginPath();c.moveTo(px,py);c.lineTo(nx,ny);c.stroke();
-    c.lineWidth=ww*.35;c.strokeStyle='rgba(200,205,190,.35)';c.beginPath();c.moveTo(px-Math.cos(na)*ww*.2,py-Math.sin(na)*ww*.2);c.lineTo(nx-Math.cos(na)*ww*.2,ny-Math.sin(na)*ww*.2);c.stroke();
-    c.save();c.translate(nx,ny);c.rotate(na);c.fillStyle='#8a8c7c';c.beginPath();c.ellipse(0,0,ww*.62,ww*.5,0,0,7);c.fill();c.strokeStyle='rgba(30,28,24,.7)';c.lineWidth=1.6;for(let k=-1;k<=1;k++){c.beginPath();c.moveTo(-ww*.4,k*4);c.quadraticCurveTo(0,k*4-3,ww*.4,k*4);c.stroke();}c.restore();px=nx;py=ny;a=na;}
+    c.lineWidth=ww;c.strokeStyle='#33333c';c.beginPath();c.moveTo(px,py);c.lineTo(nx,ny);c.stroke();
+    c.lineWidth=ww*.35;c.strokeStyle='rgba(160,165,185,.22)';c.beginPath();c.moveTo(px-Math.cos(na)*ww*.2,py-Math.sin(na)*ww*.2);c.lineTo(nx-Math.cos(na)*ww*.2,ny-Math.sin(na)*ww*.2);c.stroke();
+    c.save();c.translate(nx,ny);c.rotate(na);c.fillStyle='#3e3e48';c.beginPath();c.ellipse(0,0,ww*.62,ww*.5,0,0,7);c.fill();c.strokeStyle='rgba(30,28,24,.7)';c.lineWidth=1.6;for(let k=-1;k<=1;k++){c.beginPath();c.moveTo(-ww*.4,k*4);c.quadraticCurveTo(0,k*4-3,ww*.4,k*4);c.stroke();}c.restore();px=nx;py=ny;a=na;}
   c.save();c.translate(px,py);c.rotate(a);const ng=c.createLinearGradient(0,0,0,-w*1.4);ng.addColorStop(0,'#5a4a30');ng.addColorStop(1,'#cfc29a');c.fillStyle=ng;c.beginPath();c.moveTo(-w*.38,0);c.quadraticCurveTo(-w*.4,-w*.9,0,-w*1.5);c.quadraticCurveTo(w*.4,-w*.9,w*.38,0);c.closePath();c.fill();c.strokeStyle='#1a1408';c.lineWidth=2;c.stroke();
   c.beginPath();c.moveTo(-2,-w*.2);c.lineTo(3,-w*.8);c.lineTo(-1,-w*1.1);c.stroke();c.fillStyle='rgba(20,14,8,.6)';c.fillRect(-w*.3,-w*.12,w*.6,w*.12);c.restore();c.restore();}
 function morador(c,x,y,s,T,o={}){c.save();c.translate(x,y);c.scale(s,s);c.fillStyle='#08090a';c.beginPath();c.moveTo(-50,0);c.lineTo(-30,-760);c.quadraticCurveTo(0,-800,30,-760);c.lineTo(50,0);c.fill();c.restore();moradorHead(c,x+10*s,y-900*s,s*.35,T,{mouth:o.mouth??.3,tilt:o.tilt??.4});}

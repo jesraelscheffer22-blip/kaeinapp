@@ -3,14 +3,23 @@
  "script": [
   "casa_env.js",
   "casa_real.js",
+  "casa_ext.js",
   "casa1.js"
  ],
+ "images": {
+  "rua1": "img/rua1.png",
+  "rua2": "img/rua2.png",
+  "rua3": "img/rua3.png",
+  "m_frente": "img/monstro_frente.png",
+  "m_lado": "img/monstro_lado.png",
+  "m_costas": "img/monstro_costas.png"
+ },
  "fps": 30,
  "crf": 18,
  "preset": "slow",
  "jpegq": 0.92,
- "duration": 94.1,
- "capEnd": 92.3,
+ "duration": 94.4,
+ "capEnd": 92.6,
  "shakeMap": {
   "knock": 14,
   "sub_hit": 22
@@ -530,7 +539,19 @@
   ],
   [
    "shriek",
-   91.2
+   91.1
+  ],
+  [
+   "footsteps_slow",
+   7.5
+  ],
+  [
+   "sting_low",
+   10.0
+  ],
+  [
+   "heartbeat",
+   15.1
   ]
  ],
  "amb": [
