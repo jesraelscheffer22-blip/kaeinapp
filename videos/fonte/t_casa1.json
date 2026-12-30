@@ -1,0 +1,561 @@
+{
+ "page": "horror.html",
+ "script": [
+  "casa_env.js",
+  "casa1.js"
+ ],
+ "fps": 30,
+ "crf": 18,
+ "preset": "slow",
+ "jpegq": 0.92,
+ "duration": 92.4,
+ "capEnd": 90.6,
+ "shakeMap": {
+  "knock": 14,
+  "door_creak_long": 0,
+  "sub_hit": 0
+ },
+ "capY": 1590,
+ "capSize": 84,
+ "who": {
+  "T": "THEO"
+ },
+ "captions": [
+  {
+   "t": 0.15,
+   "e": 3.52,
+   "text": "Às *3:33, alguma coisa bate na parede do quarto do Theo.",
+   "say": "Às três e trinta e três... alguma coisa bate na parede do quarto do Theo.",
+   "emo": "[sussurrando, tenso]"
+  },
+  {
+   "t": 3.75,
+   "e": 5.92,
+   "text": "*Três *vezes. Sempre *três.",
+   "say": "Três vezes. Sempre três.",
+   "emo": "[devagar, sombrio]"
+  },
+  {
+   "t": 6.15,
+   "e": 9.32,
+   "text": "Tudo começou quando ele e a mãe se mudaram pra casa do *fim *da *rua.",
+   "say": "Tudo começou quando ele e a mãe se mudaram pra casa do fim da rua.",
+   "emo": "[narrando, misterioso]"
+  },
+  {
+   "t": 9.55,
+   "e": 11.72,
+   "text": "A casa mais *barata do bairro.",
+   "say": "A casa mais barata do bairro.",
+   "emo": "[tenso]"
+  },
+  {
+   "t": 11.95,
+   "e": 13.52,
+   "text": "Barata *demais.",
+   "say": "Barata demais.",
+   "emo": "[sussurrando, sinistro]"
+  },
+  {
+   "t": 13.75,
+   "e": 16.12,
+   "text": "Os vizinhos evitavam *olhar pra ela.",
+   "say": "Os vizinhos evitavam olhar pra ela.",
+   "emo": "[tenso, devagar]"
+  },
+  {
+   "t": 16.35,
+   "e": 18.92,
+   "text": "Uma senhora fez o *sinal *da *cruz quando eles passaram.",
+   "say": "Uma senhora fez o sinal da cruz quando eles passaram.",
+   "emo": "[sombrio]"
+  },
+  {
+   "t": 19.15,
+   "e": 21.72,
+   "text": "Por dentro, o papel de parede *descascava em tiras.",
+   "say": "Por dentro, o papel de parede descascava em tiras.",
+   "emo": "[narrando, frio]"
+  },
+  {
+   "t": 21.95,
+   "e": 24.52,
+   "text": "E todos os *espelhos estavam *cobertos com lençóis.",
+   "say": "E todos os espelhos estavam cobertos com lençóis.",
+   "emo": "[tenso, pausado]"
+  },
+  {
+   "t": 24.75,
+   "e": 26.92,
+   "text": "Mãe... por que cobriram os *espelhos?",
+   "say": "Mãe... por que cobriram os espelhos?",
+   "emo": "[assustado, baixinho]",
+   "who": "T"
+  },
+  {
+   "t": 27.15,
+   "e": 29.52,
+   "text": "A Dona Marta não respondeu. Tava *cansada demais.",
+   "say": "A Dona Marta não respondeu. Tava cansada demais.",
+   "emo": "[cansado, devagar]"
+  },
+  {
+   "t": 29.75,
+   "e": 32.12,
+   "text": "Na primeira noite, o Theo não conseguiu *dormir.",
+   "say": "Na primeira noite, o Theo não conseguiu dormir.",
+   "emo": "[sussurrando]"
+  },
+  {
+   "t": 32.35,
+   "e": 34.12,
+   "text": "*3:33.",
+   "say": "Três e trinta e três.",
+   "emo": "[sussurrando, tenso]"
+  },
+  {
+   "t": 34.35,
+   "e": 36.52,
+   "text": "*Toc. *Toc. *Toc.",
+   "say": "Toc. Toc. Toc.",
+   "emo": "[sussurrando, devagar]"
+  },
+  {
+   "t": 36.75,
+   "e": 38.72,
+   "text": "Vinha de *dentro da *parede.",
+   "say": "Vinha de dentro da parede.",
+   "emo": "[assustado]"
+  },
+  {
+   "t": 38.95,
+   "e": 41.72,
+   "text": "Na noite seguinte. E na outra. Sempre na *mesma *hora.",
+   "say": "Na noite seguinte. E na outra. Sempre na mesma hora.",
+   "emo": "[tenso, ritmado]"
+  },
+  {
+   "t": 41.95,
+   "e": 44.32,
+   "text": "A mãe dizia que era o *encanamento.",
+   "say": "A mãe dizia que era o encanamento.",
+   "emo": "[descrente]"
+  },
+  {
+   "t": 44.55,
+   "e": 47.32,
+   "text": "Mas cano nenhum bate três vezes... e *espera *resposta.",
+   "say": "Mas cano nenhum bate três vezes... e espera resposta.",
+   "emo": "[sinistro, devagar]"
+  },
+  {
+   "t": 47.55,
+   "e": 50.72,
+   "text": "Até que, no fundo do armário, o Theo achou uma *tábua *solta.",
+   "say": "Até que, no fundo do armário, o Theo achou uma tábua solta.",
+   "emo": "[curioso, tenso]"
+  },
+  {
+   "t": 50.95,
+   "e": 53.52,
+   "text": "Embaixo dela... um *diário de capa azul.",
+   "say": "Embaixo dela... um diário de capa azul.",
+   "emo": "[sussurrando]"
+  },
+  {
+   "t": 53.75,
+   "e": 55.72,
+   "text": "*Clara. *1998.",
+   "say": "Clara. Mil novecentos e noventa e oito.",
+   "emo": "[sombrio, pausado]"
+  },
+  {
+   "t": 55.95,
+   "e": 58.72,
+   "text": "Toda noite, às *3:33, ele bate na parede.",
+   "say": "Toda noite, às três e trinta e três... ele bate na parede.",
+   "emo": "[lendo, voz baixa]"
+  },
+  {
+   "t": 58.95,
+   "e": 61.12,
+   "text": "A mamãe diz que é o *cano.",
+   "say": "A mamãe diz que é o cano.",
+   "emo": "[lendo, triste]"
+  },
+  {
+   "t": 61.35,
+   "e": 63.92,
+   "text": "Mas ontem... ele bateu de dentro do *armário.",
+   "say": "Mas ontem... ele bateu de dentro do armário.",
+   "emo": "[lendo, com medo]"
+  },
+  {
+   "t": 64.15,
+   "e": 66.72,
+   "text": "Depois disso, só *riscos. Um pra cada *noite.",
+   "say": "Depois disso, só riscos. Um pra cada noite.",
+   "emo": "[sombrio, devagar]"
+  },
+  {
+   "t": 66.95,
+   "e": 70.12,
+   "text": "Se você está lendo isso, ele já sabe que você está *aqui.",
+   "say": "Se você está lendo isso... ele já sabe que você está aqui.",
+   "emo": "[sussurrando, arrepiante]"
+  },
+  {
+   "t": 70.35,
+   "e": 72.92,
+   "text": "Quando bater três vezes... *não *abra.",
+   "say": "Quando bater três vezes... não abra.",
+   "emo": "[sussurrando, muito tenso]"
+  },
+  {
+   "t": 73.15,
+   "e": 75.12,
+   "text": "Isso é *brincadeira... né?",
+   "say": "Isso é brincadeira... né?",
+   "emo": "[nervoso, rindo de medo]",
+   "who": "T"
+  },
+  {
+   "t": 75.35,
+   "e": 77.12,
+   "text": "*3:33.",
+   "say": "Três e trinta e três.",
+   "emo": "[sussurrando]"
+  },
+  {
+   "t": 77.35,
+   "e": 80.12,
+   "text": "*Toc. *Toc. *Toc.",
+   "say": "Toc. Toc. Toc.",
+   "emo": "[sussurrando, devagar]"
+  },
+  {
+   "t": 80.35,
+   "e": 82.72,
+   "text": "Mas dessa vez... não veio da *parede.",
+   "say": "Mas dessa vez... não veio da parede.",
+   "emo": "[tenso, devagar]"
+  },
+  {
+   "t": 82.95,
+   "e": 85.12,
+   "text": "Veio de dentro do *armário.",
+   "say": "Veio de dentro do armário.",
+   "emo": "[sussurrando, arrepiante]"
+  },
+  {
+   "t": 85.35,
+   "e": 86.92,
+   "text": "*...Mãe?",
+   "say": "Mãe?",
+   "emo": "[sussurrando, apavorado]",
+   "who": "T"
+  },
+  {
+   "t": 87.15,
+   "e": 90.52,
+   "text": "E a porta do armário... começou a abrir *sozinha.",
+   "say": "E a porta do armário... começou a abrir sozinha.",
+   "emo": "[muito devagar, sussurrando]"
+  }
+ ],
+ "sfx": [
+  [
+   "drone",
+   0.0
+  ],
+  [
+   "clock_tick",
+   0.1
+  ],
+  [
+   "knock",
+   1.2
+  ],
+  [
+   "knock",
+   1.65
+  ],
+  [
+   "knock",
+   2.1
+  ],
+  [
+   "heartbeat",
+   3.8
+  ],
+  [
+   "wind",
+   6.0
+  ],
+  [
+   "streetlight_buzz",
+   6.4
+  ],
+  [
+   "wind",
+   9.4
+  ],
+  [
+   "crow",
+   10.0
+  ],
+  [
+   "sign_creak",
+   11.8
+  ],
+  [
+   "curtain",
+   14.6
+  ],
+  [
+   "footsteps_slow",
+   16.2
+  ],
+  [
+   "drone",
+   16.7
+  ],
+  [
+   "floor_creak",
+   19.4
+  ],
+  [
+   "box_drop",
+   20.4
+  ],
+  [
+   "cloth",
+   22.1
+  ],
+  [
+   "sting_low",
+   24.7
+  ],
+  [
+   "sigh",
+   27.6
+  ],
+  [
+   "clock_tick",
+   29.6
+  ],
+  [
+   "wind_in",
+   29.6
+  ],
+  [
+   "digital_beep",
+   32.3
+  ],
+  [
+   "knock",
+   34.4
+  ],
+  [
+   "knock",
+   34.85
+  ],
+  [
+   "knock",
+   35.3
+  ],
+  [
+   "dust_fall",
+   34.6
+  ],
+  [
+   "heartbeat",
+   36.6
+  ],
+  [
+   "sting_low",
+   36.6
+  ],
+  [
+   "digital_beep",
+   38.8
+  ],
+  [
+   "digital_beep",
+   39.8
+  ],
+  [
+   "digital_beep",
+   40.8
+  ],
+  [
+   "drip",
+   42.0
+  ],
+  [
+   "drip",
+   42.7
+  ],
+  [
+   "drip",
+   43.4
+  ],
+  [
+   "drip",
+   44.1
+  ],
+  [
+   "wall_breath",
+   45.8
+  ],
+  [
+   "heartbeat",
+   46.4
+  ],
+  [
+   "floor_creak",
+   47.6
+  ],
+  [
+   "flashlight",
+   47.5
+  ],
+  [
+   "board_pry",
+   51.0
+  ],
+  [
+   "dust_fall",
+   52.0
+  ],
+  [
+   "book_thump",
+   53.6
+  ],
+  [
+   "page_turn",
+   55.8
+  ],
+  [
+   "pencil_scratch",
+   56.1
+  ],
+  [
+   "music_box_wrong",
+   58.8
+  ],
+  [
+   "page_turn",
+   61.2
+  ],
+  [
+   "pencil_scratch",
+   61.4
+  ],
+  [
+   "page_turn",
+   64.0
+  ],
+  [
+   "scratch_fast",
+   64.1
+  ],
+  [
+   "page_turn",
+   66.8
+  ],
+  [
+   "drone",
+   66.8
+  ],
+  [
+   "sting_low",
+   71.4
+  ],
+  [
+   "heartbeat",
+   73.0
+  ],
+  [
+   "digital_beep",
+   75.3
+  ],
+  [
+   "knock",
+   77.5
+  ],
+  [
+   "knock",
+   77.95
+  ],
+  [
+   "knock",
+   78.4
+  ],
+  [
+   "heartbeat",
+   80.5
+  ],
+  [
+   "heartbeat",
+   81.5
+  ],
+  [
+   "sting_low",
+   83.0
+  ],
+  [
+   "breath",
+   85.2
+  ],
+  [
+   "door_creak_long",
+   87.3
+  ],
+  [
+   "drone",
+   87.0
+  ],
+  [
+   "sub_hit",
+   90.6
+  ]
+ ],
+ "amb": [
+  [
+   "night_room",
+   0,
+   6.0
+  ],
+  [
+   "wind_out",
+   6.0,
+   19.0
+  ],
+  [
+   "house",
+   19.0,
+   29.6
+  ],
+  [
+   "night_room",
+   29.6,
+   41.8
+  ],
+  [
+   "house",
+   41.8,
+   47.4
+  ],
+  [
+   "closet",
+   47.4,
+   55.8
+  ],
+  [
+   "night_room",
+   55.8,
+   90.6
+  ]
+ ]
+}

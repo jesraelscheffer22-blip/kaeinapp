@@ -7,7 +7,7 @@ const tl = JSON.parse(fs.readFileSync(path.join(dir, process.env.TLFILE || 'time
   const p = await b.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
   p.on('pageerror', e => console.error('PAGEERR', e.message));
   p.on('console', m => console.log('console:', m.text()));
-  await p.goto('file://' + path.join(dir, 'index.html'));
+  await p.goto('file://' + path.join(dir, tl.page || 'index.html'));
   await p.evaluate(t => window.init(t), tl);
   const mode = process.argv[2];
   if (mode === 'preview') {
